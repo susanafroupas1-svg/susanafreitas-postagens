@@ -1,0 +1,2069 @@
+{
+ "taxas_confirmadas": "NAO (estimativa)",
+ "pecas": [
+  {
+   "sku": "SF-BLU-001",
+   "nome": "Vestido Estampado Marrom",
+   "categoria": "Vestidos",
+   "preco_site": 209.9,
+   "mercadolivre": {
+    "preco": 260.9,
+    "taxa_rs": 50.49,
+    "liquido": 210.41,
+    "acrescimo_pct": 24.3
+   },
+   "magalu": {
+    "preco": 266.9,
+    "taxa_rs": 56.21,
+    "liquido": 210.69,
+    "acrescimo_pct": 27.2
+   },
+   "shopee": {
+    "preco": 274.9,
+    "taxa_rs": 64.49,
+    "liquido": 210.41,
+    "acrescimo_pct": 31.0
+   }
+  },
+  {
+   "sku": "SF-BLU-002",
+   "nome": "Regata Gola Retilínea",
+   "categoria": "Blusas",
+   "preco_site": 169.9,
+   "mercadolivre": {
+    "preco": 212.9,
+    "taxa_rs": 42.81,
+    "liquido": 170.09,
+    "acrescimo_pct": 25.3
+   },
+   "magalu": {
+    "preco": 216.9,
+    "taxa_rs": 46.71,
+    "liquido": 170.19,
+    "acrescimo_pct": 27.7
+   },
+   "shopee": {
+    "preco": 227.9,
+    "taxa_rs": 57.91,
+    "liquido": 169.99,
+    "acrescimo_pct": 34.1
+   }
+  },
+  {
+   "sku": "SF-BLU-004",
+   "nome": "Blusa Nula Manga",
+   "categoria": "Blusas",
+   "preco_site": 159.9,
+   "mercadolivre": {
+    "preco": 200.9,
+    "taxa_rs": 40.89,
+    "liquido": 160.01,
+    "acrescimo_pct": 25.6
+   },
+   "magalu": {
+    "preco": 204.9,
+    "taxa_rs": 44.43,
+    "liquido": 160.47,
+    "acrescimo_pct": 28.1
+   },
+   "shopee": {
+    "preco": 216.9,
+    "taxa_rs": 56.37,
+    "liquido": 160.53,
+    "acrescimo_pct": 35.6
+   }
+  },
+  {
+   "sku": "SF-BLU-005",
+   "nome": "Blusa Manga Chifon",
+   "categoria": "Blusas",
+   "preco_site": 149.9,
+   "mercadolivre": {
+    "preco": 188.9,
+    "taxa_rs": 38.97,
+    "liquido": 149.93,
+    "acrescimo_pct": 26.0
+   },
+   "magalu": {
+    "preco": 191.9,
+    "taxa_rs": 41.96,
+    "liquido": 149.94,
+    "acrescimo_pct": 28.0
+   },
+   "shopee": {
+    "preco": 197.9,
+    "taxa_rs": 47.71,
+    "liquido": 150.19,
+    "acrescimo_pct": 32.0
+   }
+  },
+  {
+   "sku": "SF-BLU-006",
+   "nome": "Blusa Amelie",
+   "categoria": "Blusas",
+   "preco_site": 318.0,
+   "mercadolivre": {
+    "preco": 389.9,
+    "taxa_rs": 71.13,
+    "liquido": 318.77,
+    "acrescimo_pct": 22.6
+   },
+   "magalu": {
+    "preco": 399.9,
+    "taxa_rs": 81.48,
+    "liquido": 318.42,
+    "acrescimo_pct": 25.8
+   },
+   "shopee": {
+    "preco": 400.9,
+    "taxa_rs": 82.13,
+    "liquido": 318.77,
+    "acrescimo_pct": 26.1
+   }
+  },
+  {
+   "sku": "SF-BLU-009",
+   "nome": "Blusa Edwina Marinho",
+   "categoria": "Blusas",
+   "preco_site": 119.9,
+   "mercadolivre": {
+    "preco": 153.9,
+    "taxa_rs": 33.37,
+    "liquido": 120.53,
+    "acrescimo_pct": 28.4
+   },
+   "magalu": {
+    "preco": 154.9,
+    "taxa_rs": 34.93,
+    "liquido": 119.97,
+    "acrescimo_pct": 29.2
+   },
+   "shopee": {
+    "preco": 162.9,
+    "taxa_rs": 42.81,
+    "liquido": 120.09,
+    "acrescimo_pct": 35.9
+   }
+  },
+  {
+   "sku": "SF-BLU-010",
+   "nome": "Blusa Gloria Marinho",
+   "categoria": "Blusas",
+   "preco_site": 139.9,
+   "mercadolivre": {
+    "preco": 177.9,
+    "taxa_rs": 37.21,
+    "liquido": 140.69,
+    "acrescimo_pct": 27.2
+   },
+   "magalu": {
+    "preco": 179.9,
+    "taxa_rs": 39.68,
+    "liquido": 140.22,
+    "acrescimo_pct": 28.6
+   },
+   "shopee": {
+    "preco": 186.9,
+    "taxa_rs": 46.17,
+    "liquido": 140.73,
+    "acrescimo_pct": 33.6
+   }
+  },
+  {
+   "sku": "SF-BLU-011",
+   "nome": "Blusa Elis",
+   "categoria": "Blusas",
+   "preco_site": 339.9,
+   "mercadolivre": {
+    "preco": 415.9,
+    "taxa_rs": 75.29,
+    "liquido": 340.61,
+    "acrescimo_pct": 22.4
+   },
+   "magalu": {
+    "preco": 426.9,
+    "taxa_rs": 86.61,
+    "liquido": 340.29,
+    "acrescimo_pct": 25.6
+   },
+   "shopee": {
+    "preco": 425.9,
+    "taxa_rs": 85.63,
+    "liquido": 340.27,
+    "acrescimo_pct": 25.3
+   }
+  },
+  {
+   "sku": "SF-BLU-012",
+   "nome": "Blusa Magriet",
+   "categoria": "Blusas",
+   "preco_site": 359.9,
+   "mercadolivre": {
+    "preco": 438.9,
+    "taxa_rs": 78.97,
+    "liquido": 359.93,
+    "acrescimo_pct": 22.0
+   },
+   "magalu": {
+    "preco": 451.9,
+    "taxa_rs": 91.36,
+    "liquido": 360.54,
+    "acrescimo_pct": 25.6
+   },
+   "shopee": {
+    "preco": 448.9,
+    "taxa_rs": 88.85,
+    "liquido": 360.05,
+    "acrescimo_pct": 24.7
+   }
+  },
+  {
+   "sku": "SF-BLU-013",
+   "nome": "Blusa Hollyday",
+   "categoria": "Blusas",
+   "preco_site": 109.9,
+   "mercadolivre": {
+    "preco": 141.9,
+    "taxa_rs": 31.45,
+    "liquido": 110.45,
+    "acrescimo_pct": 29.1
+   },
+   "magalu": {
+    "preco": 142.9,
+    "taxa_rs": 32.65,
+    "liquido": 110.25,
+    "acrescimo_pct": 30.0
+   },
+   "shopee": {
+    "preco": 151.9,
+    "taxa_rs": 41.27,
+    "liquido": 110.63,
+    "acrescimo_pct": 38.2
+   }
+  },
+  {
+   "sku": "SF-BLU-014",
+   "nome": "Blusa Polo Listrada Manga Curta",
+   "categoria": "Blusas",
+   "preco_site": 189.9,
+   "mercadolivre": {
+    "preco": 236.9,
+    "taxa_rs": 46.65,
+    "liquido": 190.25,
+    "acrescimo_pct": 24.7
+   },
+   "magalu": {
+    "preco": 241.9,
+    "taxa_rs": 51.46,
+    "liquido": 190.44,
+    "acrescimo_pct": 27.4
+   },
+   "shopee": {
+    "preco": 251.9,
+    "taxa_rs": 61.27,
+    "liquido": 190.63,
+    "acrescimo_pct": 32.6
+   }
+  },
+  {
+   "sku": "SF-BLU-015",
+   "nome": "Cropped Detalhe Renda",
+   "categoria": "Blusas",
+   "preco_site": 229.9,
+   "mercadolivre": {
+    "preco": 284.9,
+    "taxa_rs": 54.33,
+    "liquido": 230.57,
+    "acrescimo_pct": 23.9
+   },
+   "magalu": {
+    "preco": 290.9,
+    "taxa_rs": 60.77,
+    "liquido": 230.13,
+    "acrescimo_pct": 26.5
+   },
+   "shopee": {
+    "preco": 297.9,
+    "taxa_rs": 67.71,
+    "liquido": 230.19,
+    "acrescimo_pct": 29.6
+   }
+  },
+  {
+   "sku": "SF-BLU-017",
+   "nome": "Regata Bicolor",
+   "categoria": "Blusas",
+   "preco_site": 99.9,
+   "mercadolivre": {
+    "preco": 129.9,
+    "taxa_rs": 29.53,
+    "liquido": 100.37,
+    "acrescimo_pct": 30.0
+   },
+   "magalu": {
+    "preco": 130.9,
+    "taxa_rs": 30.37,
+    "liquido": 100.53,
+    "acrescimo_pct": 31.0
+   },
+   "shopee": {
+    "preco": 139.9,
+    "taxa_rs": 39.59,
+    "liquido": 100.31,
+    "acrescimo_pct": 40.0
+   }
+  },
+  {
+   "sku": "SF-BLU-018",
+   "nome": "Blusa Zoe",
+   "categoria": "Blusas",
+   "preco_site": 228.0,
+   "mercadolivre": {
+    "preco": 281.9,
+    "taxa_rs": 53.85,
+    "liquido": 228.05,
+    "acrescimo_pct": 23.6
+   },
+   "magalu": {
+    "preco": 288.9,
+    "taxa_rs": 60.39,
+    "liquido": 228.51,
+    "acrescimo_pct": 26.7
+   },
+   "shopee": {
+    "preco": 295.9,
+    "taxa_rs": 67.43,
+    "liquido": 228.47,
+    "acrescimo_pct": 29.8
+   }
+  },
+  {
+   "sku": "SF-BLU-019",
+   "nome": "Blusa Tricoline Karina Azul",
+   "categoria": "Blusas",
+   "preco_site": 239.0,
+   "mercadolivre": {
+    "preco": 295.9,
+    "taxa_rs": 56.09,
+    "liquido": 239.81,
+    "acrescimo_pct": 23.8
+   },
+   "magalu": {
+    "preco": 301.9,
+    "taxa_rs": 62.86,
+    "liquido": 239.04,
+    "acrescimo_pct": 26.3
+   },
+   "shopee": {
+    "preco": 308.9,
+    "taxa_rs": 69.25,
+    "liquido": 239.65,
+    "acrescimo_pct": 29.2
+   }
+  },
+  {
+   "sku": "SF-BLU-020",
+   "nome": "Regata Decote V",
+   "categoria": "Blusas",
+   "preco_site": 99.9,
+   "mercadolivre": {
+    "preco": 129.9,
+    "taxa_rs": 29.53,
+    "liquido": 100.37,
+    "acrescimo_pct": 30.0
+   },
+   "magalu": {
+    "preco": 130.9,
+    "taxa_rs": 30.37,
+    "liquido": 100.53,
+    "acrescimo_pct": 31.0
+   },
+   "shopee": {
+    "preco": 139.9,
+    "taxa_rs": 39.59,
+    "liquido": 100.31,
+    "acrescimo_pct": 40.0
+   }
+  },
+  {
+   "sku": "SF-BLU-021",
+   "nome": "T-Shirt Malha Básica",
+   "categoria": "Blusas",
+   "preco_site": 139.9,
+   "mercadolivre": {
+    "preco": 177.9,
+    "taxa_rs": 37.21,
+    "liquido": 140.69,
+    "acrescimo_pct": 27.2
+   },
+   "magalu": {
+    "preco": 179.9,
+    "taxa_rs": 39.68,
+    "liquido": 140.22,
+    "acrescimo_pct": 28.6
+   },
+   "shopee": {
+    "preco": 186.9,
+    "taxa_rs": 46.17,
+    "liquido": 140.73,
+    "acrescimo_pct": 33.6
+   }
+  },
+  {
+   "sku": "SF-BLU-022",
+   "nome": "Blusa Julie Azul",
+   "categoria": "Blusas",
+   "preco_site": 139.9,
+   "mercadolivre": {
+    "preco": 177.9,
+    "taxa_rs": 37.21,
+    "liquido": 140.69,
+    "acrescimo_pct": 27.2
+   },
+   "magalu": {
+    "preco": 179.9,
+    "taxa_rs": 39.68,
+    "liquido": 140.22,
+    "acrescimo_pct": 28.6
+   },
+   "shopee": {
+    "preco": 186.9,
+    "taxa_rs": 46.17,
+    "liquido": 140.73,
+    "acrescimo_pct": 33.6
+   }
+  },
+  {
+   "sku": "SF-BLU-023",
+   "nome": "Blusa Julie Bege",
+   "categoria": "Blusas",
+   "preco_site": 139.9,
+   "mercadolivre": {
+    "preco": 177.9,
+    "taxa_rs": 37.21,
+    "liquido": 140.69,
+    "acrescimo_pct": 27.2
+   },
+   "magalu": {
+    "preco": 179.9,
+    "taxa_rs": 39.68,
+    "liquido": 140.22,
+    "acrescimo_pct": 28.6
+   },
+   "shopee": {
+    "preco": 186.9,
+    "taxa_rs": 46.17,
+    "liquido": 140.73,
+    "acrescimo_pct": 33.6
+   }
+  },
+  {
+   "sku": "SF-BLU-024",
+   "nome": "Blusa June Off White",
+   "categoria": "Blusas",
+   "preco_site": 169.9,
+   "mercadolivre": {
+    "preco": 212.9,
+    "taxa_rs": 42.81,
+    "liquido": 170.09,
+    "acrescimo_pct": 25.3
+   },
+   "magalu": {
+    "preco": 216.9,
+    "taxa_rs": 46.71,
+    "liquido": 170.19,
+    "acrescimo_pct": 27.7
+   },
+   "shopee": {
+    "preco": 227.9,
+    "taxa_rs": 57.91,
+    "liquido": 169.99,
+    "acrescimo_pct": 34.1
+   }
+  },
+  {
+   "sku": "SF-BLU-025",
+   "nome": "Blusa Siena",
+   "categoria": "Blusas",
+   "preco_site": 379.9,
+   "mercadolivre": {
+    "preco": 462.9,
+    "taxa_rs": 82.81,
+    "liquido": 380.09,
+    "acrescimo_pct": 21.8
+   },
+   "magalu": {
+    "preco": 475.9,
+    "taxa_rs": 95.92,
+    "liquido": 379.98,
+    "acrescimo_pct": 25.3
+   },
+   "shopee": {
+    "preco": 472.9,
+    "taxa_rs": 92.21,
+    "liquido": 380.69,
+    "acrescimo_pct": 24.5
+   }
+  },
+  {
+   "sku": "SF-BLU-026",
+   "nome": "Blusa Uzula Preto",
+   "categoria": "Blusas",
+   "preco_site": 129.9,
+   "mercadolivre": {
+    "preco": 165.9,
+    "taxa_rs": 35.29,
+    "liquido": 130.61,
+    "acrescimo_pct": 27.7
+   },
+   "magalu": {
+    "preco": 167.9,
+    "taxa_rs": 37.4,
+    "liquido": 130.5,
+    "acrescimo_pct": 29.3
+   },
+   "shopee": {
+    "preco": 174.9,
+    "taxa_rs": 44.49,
+    "liquido": 130.41,
+    "acrescimo_pct": 34.6
+   }
+  },
+  {
+   "sku": "SF-BLU-027",
+   "nome": "Polo Listrada Gola Tricoline",
+   "categoria": "Blusas",
+   "preco_site": 229.9,
+   "mercadolivre": {
+    "preco": 284.9,
+    "taxa_rs": 54.33,
+    "liquido": 230.57,
+    "acrescimo_pct": 23.9
+   },
+   "magalu": {
+    "preco": 290.9,
+    "taxa_rs": 60.77,
+    "liquido": 230.13,
+    "acrescimo_pct": 26.5
+   },
+   "shopee": {
+    "preco": 297.9,
+    "taxa_rs": 67.71,
+    "liquido": 230.19,
+    "acrescimo_pct": 29.6
+   }
+  },
+  {
+   "sku": "SF-BLU-028",
+   "nome": "Blusa Ursa Azul",
+   "categoria": "Blusas",
+   "preco_site": 109.9,
+   "mercadolivre": {
+    "preco": 141.9,
+    "taxa_rs": 31.45,
+    "liquido": 110.45,
+    "acrescimo_pct": 29.1
+   },
+   "magalu": {
+    "preco": 142.9,
+    "taxa_rs": 32.65,
+    "liquido": 110.25,
+    "acrescimo_pct": 30.0
+   },
+   "shopee": {
+    "preco": 151.9,
+    "taxa_rs": 41.27,
+    "liquido": 110.63,
+    "acrescimo_pct": 38.2
+   }
+  },
+  {
+   "sku": "SF-BLU-029",
+   "nome": "Blusa de Laise",
+   "categoria": "Blusas",
+   "preco_site": 298.9,
+   "mercadolivre": {
+    "preco": 366.9,
+    "taxa_rs": 67.45,
+    "liquido": 299.45,
+    "acrescimo_pct": 22.8
+   },
+   "magalu": {
+    "preco": 375.9,
+    "taxa_rs": 76.92,
+    "liquido": 298.98,
+    "acrescimo_pct": 25.8
+   },
+   "shopee": {
+    "preco": 377.9,
+    "taxa_rs": 78.91,
+    "liquido": 298.99,
+    "acrescimo_pct": 26.4
+   }
+  },
+  {
+   "sku": "SF-BLU-030",
+   "nome": "Blusa Ester",
+   "categoria": "Blusas",
+   "preco_site": 129.9,
+   "mercadolivre": {
+    "preco": 165.9,
+    "taxa_rs": 35.29,
+    "liquido": 130.61,
+    "acrescimo_pct": 27.7
+   },
+   "magalu": {
+    "preco": 167.9,
+    "taxa_rs": 37.4,
+    "liquido": 130.5,
+    "acrescimo_pct": 29.3
+   },
+   "shopee": {
+    "preco": 174.9,
+    "taxa_rs": 44.49,
+    "liquido": 130.41,
+    "acrescimo_pct": 34.6
+   }
+  },
+  {
+   "sku": "SF-BLU-031",
+   "nome": "Blusa Gorgorão",
+   "categoria": "Blusas",
+   "preco_site": 359.0,
+   "mercadolivre": {
+    "preco": 437.9,
+    "taxa_rs": 78.81,
+    "liquido": 359.09,
+    "acrescimo_pct": 22.0
+   },
+   "magalu": {
+    "preco": 450.9,
+    "taxa_rs": 91.17,
+    "liquido": 359.73,
+    "acrescimo_pct": 25.6
+   },
+   "shopee": {
+    "preco": 447.9,
+    "taxa_rs": 88.71,
+    "liquido": 359.19,
+    "acrescimo_pct": 24.8
+   }
+  },
+  {
+   "sku": "SF-BLU-032",
+   "nome": "Blusa Juçara Verde",
+   "categoria": "Blusas",
+   "preco_site": 129.9,
+   "mercadolivre": {
+    "preco": 165.9,
+    "taxa_rs": 35.29,
+    "liquido": 130.61,
+    "acrescimo_pct": 27.7
+   },
+   "magalu": {
+    "preco": 167.9,
+    "taxa_rs": 37.4,
+    "liquido": 130.5,
+    "acrescimo_pct": 29.3
+   },
+   "shopee": {
+    "preco": 174.9,
+    "taxa_rs": 44.49,
+    "liquido": 130.41,
+    "acrescimo_pct": 34.6
+   }
+  },
+  {
+   "sku": "SF-BLU-033",
+   "nome": "Top Amélia Espresso",
+   "categoria": "Blusas",
+   "preco_site": 459.0,
+   "mercadolivre": {
+    "preco": 556.9,
+    "taxa_rs": 97.85,
+    "liquido": 459.05,
+    "acrescimo_pct": 21.3
+   },
+   "magalu": {
+    "preco": 573.9,
+    "taxa_rs": 114.54,
+    "liquido": 459.36,
+    "acrescimo_pct": 25.0
+   },
+   "shopee": {
+    "preco": 564.9,
+    "taxa_rs": 105.09,
+    "liquido": 459.81,
+    "acrescimo_pct": 23.1
+   }
+  },
+  {
+   "sku": "SF-BLU-034",
+   "nome": "Blusa Lenir",
+   "categoria": "Blusas",
+   "preco_site": 129.9,
+   "mercadolivre": {
+    "preco": 165.9,
+    "taxa_rs": 35.29,
+    "liquido": 130.61,
+    "acrescimo_pct": 27.7
+   },
+   "magalu": {
+    "preco": 167.9,
+    "taxa_rs": 37.4,
+    "liquido": 130.5,
+    "acrescimo_pct": 29.3
+   },
+   "shopee": {
+    "preco": 174.9,
+    "taxa_rs": 44.49,
+    "liquido": 130.41,
+    "acrescimo_pct": 34.6
+   }
+  },
+  {
+   "sku": "SF-BLU-035",
+   "nome": "Blusa Lisete Off-White",
+   "categoria": "Blusas",
+   "preco_site": 109.9,
+   "mercadolivre": {
+    "preco": 141.9,
+    "taxa_rs": 31.45,
+    "liquido": 110.45,
+    "acrescimo_pct": 29.1
+   },
+   "magalu": {
+    "preco": 142.9,
+    "taxa_rs": 32.65,
+    "liquido": 110.25,
+    "acrescimo_pct": 30.0
+   },
+   "shopee": {
+    "preco": 151.9,
+    "taxa_rs": 41.27,
+    "liquido": 110.63,
+    "acrescimo_pct": 38.2
+   }
+  },
+  {
+   "sku": "SF-BLU-036",
+   "nome": "Blusa Maya",
+   "categoria": "Blusas",
+   "preco_site": 129.9,
+   "mercadolivre": {
+    "preco": 165.9,
+    "taxa_rs": 35.29,
+    "liquido": 130.61,
+    "acrescimo_pct": 27.7
+   },
+   "magalu": {
+    "preco": 167.9,
+    "taxa_rs": 37.4,
+    "liquido": 130.5,
+    "acrescimo_pct": 29.3
+   },
+   "shopee": {
+    "preco": 174.9,
+    "taxa_rs": 44.49,
+    "liquido": 130.41,
+    "acrescimo_pct": 34.6
+   }
+  },
+  {
+   "sku": "SF-BLU-037",
+   "nome": "Top Alças Gorgorão Marinho",
+   "categoria": "Blusas",
+   "preco_site": 209.9,
+   "mercadolivre": {
+    "preco": 260.9,
+    "taxa_rs": 50.49,
+    "liquido": 210.41,
+    "acrescimo_pct": 24.3
+   },
+   "magalu": {
+    "preco": 266.9,
+    "taxa_rs": 56.21,
+    "liquido": 210.69,
+    "acrescimo_pct": 27.2
+   },
+   "shopee": {
+    "preco": 274.9,
+    "taxa_rs": 64.49,
+    "liquido": 210.41,
+    "acrescimo_pct": 31.0
+   }
+  },
+  {
+   "sku": "SF-CAL-001",
+   "nome": "Calça Barrel Alta Lue",
+   "categoria": "Calças",
+   "preco_site": 489.0,
+   "mercadolivre": {
+    "preco": 592.9,
+    "taxa_rs": 103.61,
+    "liquido": 489.29,
+    "acrescimo_pct": 21.2
+   },
+   "magalu": {
+    "preco": 610.9,
+    "taxa_rs": 121.57,
+    "liquido": 489.33,
+    "acrescimo_pct": 24.9
+   },
+   "shopee": {
+    "preco": 598.9,
+    "taxa_rs": 109.85,
+    "liquido": 489.05,
+    "acrescimo_pct": 22.5
+   }
+  },
+  {
+   "sku": "SF-CAL-002",
+   "nome": "Calça Alfaiataria Risca de Giz",
+   "categoria": "Calças",
+   "preco_site": 319.9,
+   "mercadolivre": {
+    "preco": 391.9,
+    "taxa_rs": 71.45,
+    "liquido": 320.45,
+    "acrescimo_pct": 22.5
+   },
+   "magalu": {
+    "preco": 401.9,
+    "taxa_rs": 81.86,
+    "liquido": 320.04,
+    "acrescimo_pct": 25.6
+   },
+   "shopee": {
+    "preco": 402.9,
+    "taxa_rs": 82.41,
+    "liquido": 320.49,
+    "acrescimo_pct": 25.9
+   }
+  },
+  {
+   "sku": "SF-CAL-003",
+   "nome": "Calça Hermione Marrom",
+   "categoria": "Calças",
+   "preco_site": 199.9,
+   "mercadolivre": {
+    "preco": 248.9,
+    "taxa_rs": 48.57,
+    "liquido": 200.33,
+    "acrescimo_pct": 24.5
+   },
+   "magalu": {
+    "preco": 253.9,
+    "taxa_rs": 53.74,
+    "liquido": 200.16,
+    "acrescimo_pct": 27.0
+   },
+   "shopee": {
+    "preco": 262.9,
+    "taxa_rs": 62.81,
+    "liquido": 200.09,
+    "acrescimo_pct": 31.5
+   }
+  },
+  {
+   "sku": "SF-CAL-004",
+   "nome": "Calça Reta Alta Jade Ricci",
+   "categoria": "Calças",
+   "preco_site": 439.0,
+   "mercadolivre": {
+    "preco": 533.9,
+    "taxa_rs": 94.17,
+    "liquido": 439.73,
+    "acrescimo_pct": 21.6
+   },
+   "magalu": {
+    "preco": 548.9,
+    "taxa_rs": 109.79,
+    "liquido": 439.11,
+    "acrescimo_pct": 25.0
+   },
+   "shopee": {
+    "preco": 540.9,
+    "taxa_rs": 101.73,
+    "liquido": 439.17,
+    "acrescimo_pct": 23.2
+   }
+  },
+  {
+   "sku": "SF-CAL-005",
+   "nome": "Calça Hermione",
+   "categoria": "Calças",
+   "preco_site": 199.9,
+   "mercadolivre": {
+    "preco": 248.9,
+    "taxa_rs": 48.57,
+    "liquido": 200.33,
+    "acrescimo_pct": 24.5
+   },
+   "magalu": {
+    "preco": 253.9,
+    "taxa_rs": 53.74,
+    "liquido": 200.16,
+    "acrescimo_pct": 27.0
+   },
+   "shopee": {
+    "preco": 262.9,
+    "taxa_rs": 62.81,
+    "liquido": 200.09,
+    "acrescimo_pct": 31.5
+   }
+  },
+  {
+   "sku": "SF-CAL-006",
+   "nome": "Shorts Sarja Alana",
+   "categoria": "Calças",
+   "preco_site": 389.9,
+   "mercadolivre": {
+    "preco": 474.9,
+    "taxa_rs": 84.73,
+    "liquido": 390.17,
+    "acrescimo_pct": 21.8
+   },
+   "magalu": {
+    "preco": 488.9,
+    "taxa_rs": 98.39,
+    "liquido": 390.51,
+    "acrescimo_pct": 25.4
+   },
+   "shopee": {
+    "preco": 483.9,
+    "taxa_rs": 93.75,
+    "liquido": 390.15,
+    "acrescimo_pct": 24.1
+   }
+  },
+  {
+   "sku": "SF-CAL-007",
+   "nome": "Calça Reta Alfaiataria Cannes",
+   "categoria": "Calças",
+   "preco_site": 429.9,
+   "mercadolivre": {
+    "preco": 522.9,
+    "taxa_rs": 92.41,
+    "liquido": 430.49,
+    "acrescimo_pct": 21.6
+   },
+   "magalu": {
+    "preco": 537.9,
+    "taxa_rs": 107.7,
+    "liquido": 430.2,
+    "acrescimo_pct": 25.1
+   },
+   "shopee": {
+    "preco": 530.9,
+    "taxa_rs": 100.33,
+    "liquido": 430.57,
+    "acrescimo_pct": 23.5
+   }
+  },
+  {
+   "sku": "SF-CAL-008",
+   "nome": "Calça Uxia Preto",
+   "categoria": "Calças",
+   "preco_site": 179.9,
+   "mercadolivre": {
+    "preco": 224.9,
+    "taxa_rs": 44.73,
+    "liquido": 180.17,
+    "acrescimo_pct": 25.0
+   },
+   "magalu": {
+    "preco": 228.9,
+    "taxa_rs": 48.99,
+    "liquido": 179.91,
+    "acrescimo_pct": 27.2
+   },
+   "shopee": {
+    "preco": 239.9,
+    "taxa_rs": 59.59,
+    "liquido": 180.31,
+    "acrescimo_pct": 33.4
+   }
+  },
+  {
+   "sku": "SF-CAL-009",
+   "nome": "Calça Jeans Mariah",
+   "categoria": "Calças",
+   "preco_site": 489.9,
+   "mercadolivre": {
+    "preco": 593.9,
+    "taxa_rs": 103.77,
+    "liquido": 490.13,
+    "acrescimo_pct": 21.2
+   },
+   "magalu": {
+    "preco": 611.9,
+    "taxa_rs": 121.76,
+    "liquido": 490.14,
+    "acrescimo_pct": 24.9
+   },
+   "shopee": {
+    "preco": 599.9,
+    "taxa_rs": 109.99,
+    "liquido": 489.91,
+    "acrescimo_pct": 22.5
+   }
+  },
+  {
+   "sku": "SF-CAL-011",
+   "nome": "Calça Jeans Barrel Cropped Rebeca",
+   "categoria": "Calças",
+   "preco_site": 489.0,
+   "mercadolivre": {
+    "preco": 592.9,
+    "taxa_rs": 103.61,
+    "liquido": 489.29,
+    "acrescimo_pct": 21.2
+   },
+   "magalu": {
+    "preco": 610.9,
+    "taxa_rs": 121.57,
+    "liquido": 489.33,
+    "acrescimo_pct": 24.9
+   },
+   "shopee": {
+    "preco": 598.9,
+    "taxa_rs": 109.85,
+    "liquido": 489.05,
+    "acrescimo_pct": 22.5
+   }
+  },
+  {
+   "sku": "SF-CAL-012",
+   "nome": "Calça Jennifer Bege",
+   "categoria": "Calças",
+   "preco_site": 219.9,
+   "mercadolivre": {
+    "preco": 272.9,
+    "taxa_rs": 52.41,
+    "liquido": 220.49,
+    "acrescimo_pct": 24.1
+   },
+   "magalu": {
+    "preco": 278.9,
+    "taxa_rs": 58.49,
+    "liquido": 220.41,
+    "acrescimo_pct": 26.8
+   },
+   "shopee": {
+    "preco": 286.9,
+    "taxa_rs": 66.17,
+    "liquido": 220.73,
+    "acrescimo_pct": 30.5
+   }
+  },
+  {
+   "sku": "SF-CJT-001",
+   "nome": "Conjunto Branco Lacinho",
+   "categoria": "Conjuntos & Coletes",
+   "preco_site": 419.9,
+   "mercadolivre": {
+    "preco": 510.9,
+    "taxa_rs": 90.49,
+    "liquido": 420.41,
+    "acrescimo_pct": 21.7
+   },
+   "magalu": {
+    "preco": 525.9,
+    "taxa_rs": 105.42,
+    "liquido": 420.48,
+    "acrescimo_pct": 25.2
+   },
+   "shopee": {
+    "preco": 518.9,
+    "taxa_rs": 98.65,
+    "liquido": 420.25,
+    "acrescimo_pct": 23.6
+   }
+  },
+  {
+   "sku": "SF-CJT-002",
+   "nome": "Colete Alongado Risca de Giz",
+   "categoria": "Conjuntos & Coletes",
+   "preco_site": 369.9,
+   "mercadolivre": {
+    "preco": 450.9,
+    "taxa_rs": 80.89,
+    "liquido": 370.01,
+    "acrescimo_pct": 21.9
+   },
+   "magalu": {
+    "preco": 463.9,
+    "taxa_rs": 93.64,
+    "liquido": 370.26,
+    "acrescimo_pct": 25.4
+   },
+   "shopee": {
+    "preco": 460.9,
+    "taxa_rs": 90.53,
+    "liquido": 370.37,
+    "acrescimo_pct": 24.6
+   }
+  },
+  {
+   "sku": "SF-CJT-003",
+   "nome": "Conjunto Formentera",
+   "categoria": "Conjuntos & Coletes",
+   "preco_site": 519.9,
+   "mercadolivre": {
+    "preco": 629.9,
+    "taxa_rs": 109.53,
+    "liquido": 520.37,
+    "acrescimo_pct": 21.2
+   },
+   "magalu": {
+    "preco": 648.9,
+    "taxa_rs": 128.79,
+    "liquido": 520.11,
+    "acrescimo_pct": 24.8
+   },
+   "shopee": {
+    "preco": 634.9,
+    "taxa_rs": 114.89,
+    "liquido": 520.01,
+    "acrescimo_pct": 22.1
+   }
+  },
+  {
+   "sku": "SF-CJT-004",
+   "nome": "Conjunto Málaga",
+   "categoria": "Conjuntos & Coletes",
+   "preco_site": 419.9,
+   "mercadolivre": {
+    "preco": 510.9,
+    "taxa_rs": 90.49,
+    "liquido": 420.41,
+    "acrescimo_pct": 21.7
+   },
+   "magalu": {
+    "preco": 525.9,
+    "taxa_rs": 105.42,
+    "liquido": 420.48,
+    "acrescimo_pct": 25.2
+   },
+   "shopee": {
+    "preco": 518.9,
+    "taxa_rs": 98.65,
+    "liquido": 420.25,
+    "acrescimo_pct": 23.6
+   }
+  },
+  {
+   "sku": "SF-CJT-006",
+   "nome": "Casaco Trench Manga Curta",
+   "categoria": "Conjuntos & Coletes",
+   "preco_site": 419.9,
+   "mercadolivre": {
+    "preco": 510.9,
+    "taxa_rs": 90.49,
+    "liquido": 420.41,
+    "acrescimo_pct": 21.7
+   },
+   "magalu": {
+    "preco": 525.9,
+    "taxa_rs": 105.42,
+    "liquido": 420.48,
+    "acrescimo_pct": 25.2
+   },
+   "shopee": {
+    "preco": 518.9,
+    "taxa_rs": 98.65,
+    "liquido": 420.25,
+    "acrescimo_pct": 23.6
+   }
+  },
+  {
+   "sku": "SF-CJT-007",
+   "nome": "Conjunto Colete Frente Única com Shorts",
+   "categoria": "Conjuntos & Coletes",
+   "preco_site": 679.9,
+   "mercadolivre": {
+    "preco": 819.9,
+    "taxa_rs": 139.93,
+    "liquido": 679.97,
+    "acrescimo_pct": 20.6
+   },
+   "magalu": {
+    "preco": 846.9,
+    "taxa_rs": 166.41,
+    "liquido": 680.49,
+    "acrescimo_pct": 24.6
+   },
+   "shopee": {
+    "preco": 820.9,
+    "taxa_rs": 140.93,
+    "liquido": 679.97,
+    "acrescimo_pct": 20.7
+   }
+  },
+  {
+   "sku": "SF-CJT-008",
+   "nome": "Conjunto Evasê Poá",
+   "categoria": "Conjuntos & Coletes",
+   "preco_site": 609.9,
+   "mercadolivre": {
+    "preco": 736.9,
+    "taxa_rs": 126.65,
+    "liquido": 610.25,
+    "acrescimo_pct": 20.8
+   },
+   "magalu": {
+    "preco": 759.9,
+    "taxa_rs": 149.88,
+    "liquido": 610.02,
+    "acrescimo_pct": 24.6
+   },
+   "shopee": {
+    "preco": 739.9,
+    "taxa_rs": 129.59,
+    "liquido": 610.31,
+    "acrescimo_pct": 21.3
+   }
+  },
+  {
+   "sku": "SF-CJT-009",
+   "nome": "Colete Acreditar Café",
+   "categoria": "Conjuntos & Coletes",
+   "preco_site": 129.9,
+   "mercadolivre": {
+    "preco": 165.9,
+    "taxa_rs": 35.29,
+    "liquido": 130.61,
+    "acrescimo_pct": 27.7
+   },
+   "magalu": {
+    "preco": 167.9,
+    "taxa_rs": 37.4,
+    "liquido": 130.5,
+    "acrescimo_pct": 29.3
+   },
+   "shopee": {
+    "preco": 174.9,
+    "taxa_rs": 44.49,
+    "liquido": 130.41,
+    "acrescimo_pct": 34.6
+   }
+  },
+  {
+   "sku": "SF-CJT-010",
+   "nome": "Macacão Balloon Gianna Natural",
+   "categoria": "Conjuntos & Coletes",
+   "preco_site": 819.0,
+   "mercadolivre": {
+    "preco": 985.9,
+    "taxa_rs": 166.49,
+    "liquido": 819.41,
+    "acrescimo_pct": 20.4
+   },
+   "magalu": {
+    "preco": 1018.9,
+    "taxa_rs": 199.09,
+    "liquido": 819.81,
+    "acrescimo_pct": 24.4
+   },
+   "shopee": {
+    "preco": 982.9,
+    "taxa_rs": 163.61,
+    "liquido": 819.29,
+    "acrescimo_pct": 20.0
+   }
+  },
+  {
+   "sku": "SF-SAI-001",
+   "nome": "Shorts Saia Detalhe Renda",
+   "categoria": "Saias",
+   "preco_site": 259.9,
+   "mercadolivre": {
+    "preco": 319.9,
+    "taxa_rs": 59.93,
+    "liquido": 259.97,
+    "acrescimo_pct": 23.1
+   },
+   "magalu": {
+    "preco": 327.9,
+    "taxa_rs": 67.8,
+    "liquido": 260.1,
+    "acrescimo_pct": 26.2
+   },
+   "shopee": {
+    "preco": 332.9,
+    "taxa_rs": 72.61,
+    "liquido": 260.29,
+    "acrescimo_pct": 28.1
+   }
+  },
+  {
+   "sku": "SF-SAI-002",
+   "nome": "Shorts Beca Rosa",
+   "categoria": "Saias",
+   "preco_site": 408.0,
+   "mercadolivre": {
+    "preco": 496.9,
+    "taxa_rs": 88.25,
+    "liquido": 408.65,
+    "acrescimo_pct": 21.8
+   },
+   "magalu": {
+    "preco": 510.9,
+    "taxa_rs": 102.57,
+    "liquido": 408.33,
+    "acrescimo_pct": 25.2
+   },
+   "shopee": {
+    "preco": 504.9,
+    "taxa_rs": 96.69,
+    "liquido": 408.21,
+    "acrescimo_pct": 23.8
+   }
+  },
+  {
+   "sku": "SF-SAI-004",
+   "nome": "Saia Cargo",
+   "categoria": "Saias",
+   "preco_site": 369.9,
+   "mercadolivre": {
+    "preco": 450.9,
+    "taxa_rs": 80.89,
+    "liquido": 370.01,
+    "acrescimo_pct": 21.9
+   },
+   "magalu": {
+    "preco": 463.9,
+    "taxa_rs": 93.64,
+    "liquido": 370.26,
+    "acrescimo_pct": 25.4
+   },
+   "shopee": {
+    "preco": 460.9,
+    "taxa_rs": 90.53,
+    "liquido": 370.37,
+    "acrescimo_pct": 24.6
+   }
+  },
+  {
+   "sku": "SF-SAI-005",
+   "nome": "Saia Gorgorão Marinho",
+   "categoria": "Saias",
+   "preco_site": 369.9,
+   "mercadolivre": {
+    "preco": 450.9,
+    "taxa_rs": 80.89,
+    "liquido": 370.01,
+    "acrescimo_pct": 21.9
+   },
+   "magalu": {
+    "preco": 463.9,
+    "taxa_rs": 93.64,
+    "liquido": 370.26,
+    "acrescimo_pct": 25.4
+   },
+   "shopee": {
+    "preco": 460.9,
+    "taxa_rs": 90.53,
+    "liquido": 370.37,
+    "acrescimo_pct": 24.6
+   }
+  },
+  {
+   "sku": "SF-TRI-001",
+   "nome": "Tricô Keyla Chumbo",
+   "categoria": "Tricôs",
+   "preco_site": 389.9,
+   "mercadolivre": {
+    "preco": 474.9,
+    "taxa_rs": 84.73,
+    "liquido": 390.17,
+    "acrescimo_pct": 21.8
+   },
+   "magalu": {
+    "preco": 488.9,
+    "taxa_rs": 98.39,
+    "liquido": 390.51,
+    "acrescimo_pct": 25.4
+   },
+   "shopee": {
+    "preco": 483.9,
+    "taxa_rs": 93.75,
+    "liquido": 390.15,
+    "acrescimo_pct": 24.1
+   }
+  },
+  {
+   "sku": "SF-TRI-002",
+   "nome": "Chemise Tricoline Olivia",
+   "categoria": "Vestidos",
+   "preco_site": 299.9,
+   "mercadolivre": {
+    "preco": 367.9,
+    "taxa_rs": 67.61,
+    "liquido": 300.29,
+    "acrescimo_pct": 22.7
+   },
+   "magalu": {
+    "preco": 377.9,
+    "taxa_rs": 77.3,
+    "liquido": 300.6,
+    "acrescimo_pct": 26.0
+   },
+   "shopee": {
+    "preco": 379.9,
+    "taxa_rs": 79.19,
+    "liquido": 300.71,
+    "acrescimo_pct": 26.7
+   }
+  },
+  {
+   "sku": "SF-TRI-003",
+   "nome": "Tricot Stripe",
+   "categoria": "Tricôs",
+   "preco_site": 259.9,
+   "mercadolivre": {
+    "preco": 319.9,
+    "taxa_rs": 59.93,
+    "liquido": 259.97,
+    "acrescimo_pct": 23.1
+   },
+   "magalu": {
+    "preco": 327.9,
+    "taxa_rs": 67.8,
+    "liquido": 260.1,
+    "acrescimo_pct": 26.2
+   },
+   "shopee": {
+    "preco": 332.9,
+    "taxa_rs": 72.61,
+    "liquido": 260.29,
+    "acrescimo_pct": 28.1
+   }
+  },
+  {
+   "sku": "SF-TRI-005",
+   "nome": "Blusa Tricot Hellena",
+   "categoria": "Tricôs",
+   "preco_site": 149.9,
+   "mercadolivre": {
+    "preco": 188.9,
+    "taxa_rs": 38.97,
+    "liquido": 149.93,
+    "acrescimo_pct": 26.0
+   },
+   "magalu": {
+    "preco": 191.9,
+    "taxa_rs": 41.96,
+    "liquido": 149.94,
+    "acrescimo_pct": 28.0
+   },
+   "shopee": {
+    "preco": 197.9,
+    "taxa_rs": 47.71,
+    "liquido": 150.19,
+    "acrescimo_pct": 32.0
+   }
+  },
+  {
+   "sku": "SF-VES-001",
+   "nome": "Vestido Anya",
+   "categoria": "Vestidos",
+   "preco_site": 189.9,
+   "mercadolivre": {
+    "preco": 236.9,
+    "taxa_rs": 46.65,
+    "liquido": 190.25,
+    "acrescimo_pct": 24.7
+   },
+   "magalu": {
+    "preco": 241.9,
+    "taxa_rs": 51.46,
+    "liquido": 190.44,
+    "acrescimo_pct": 27.4
+   },
+   "shopee": {
+    "preco": 251.9,
+    "taxa_rs": 61.27,
+    "liquido": 190.63,
+    "acrescimo_pct": 32.6
+   }
+  },
+  {
+   "sku": "SF-VES-002",
+   "nome": "Vestido Power Francine",
+   "categoria": "Vestidos",
+   "preco_site": 579.9,
+   "mercadolivre": {
+    "preco": 700.9,
+    "taxa_rs": 120.89,
+    "liquido": 580.01,
+    "acrescimo_pct": 20.9
+   },
+   "magalu": {
+    "preco": 722.9,
+    "taxa_rs": 142.85,
+    "liquido": 580.05,
+    "acrescimo_pct": 24.7
+   },
+   "shopee": {
+    "preco": 704.9,
+    "taxa_rs": 124.69,
+    "liquido": 580.21,
+    "acrescimo_pct": 21.6
+   }
+  },
+  {
+   "sku": "SF-VES-003",
+   "nome": "Vestido Melissa",
+   "categoria": "Vestidos",
+   "preco_site": 169.9,
+   "mercadolivre": {
+    "preco": 212.9,
+    "taxa_rs": 42.81,
+    "liquido": 170.09,
+    "acrescimo_pct": 25.3
+   },
+   "magalu": {
+    "preco": 216.9,
+    "taxa_rs": 46.71,
+    "liquido": 170.19,
+    "acrescimo_pct": 27.7
+   },
+   "shopee": {
+    "preco": 227.9,
+    "taxa_rs": 57.91,
+    "liquido": 169.99,
+    "acrescimo_pct": 34.1
+   }
+  },
+  {
+   "sku": "SF-VES-004",
+   "nome": "Vestido Ana",
+   "categoria": "Vestidos",
+   "preco_site": 389.9,
+   "mercadolivre": {
+    "preco": 474.9,
+    "taxa_rs": 84.73,
+    "liquido": 390.17,
+    "acrescimo_pct": 21.8
+   },
+   "magalu": {
+    "preco": 488.9,
+    "taxa_rs": 98.39,
+    "liquido": 390.51,
+    "acrescimo_pct": 25.4
+   },
+   "shopee": {
+    "preco": 483.9,
+    "taxa_rs": 93.75,
+    "liquido": 390.15,
+    "acrescimo_pct": 24.1
+   }
+  },
+  {
+   "sku": "SF-VES-005",
+   "nome": "Vestido Jeans",
+   "categoria": "Vestidos",
+   "preco_site": 289.9,
+   "mercadolivre": {
+    "preco": 355.9,
+    "taxa_rs": 65.69,
+    "liquido": 290.21,
+    "acrescimo_pct": 22.8
+   },
+   "magalu": {
+    "preco": 364.9,
+    "taxa_rs": 74.83,
+    "liquido": 290.07,
+    "acrescimo_pct": 25.9
+   },
+   "shopee": {
+    "preco": 367.9,
+    "taxa_rs": 77.51,
+    "liquido": 290.39,
+    "acrescimo_pct": 26.9
+   }
+  },
+  {
+   "sku": "SF-VES-006",
+   "nome": "Vestido Ella",
+   "categoria": "Vestidos",
+   "preco_site": 557.0,
+   "mercadolivre": {
+    "preco": 673.9,
+    "taxa_rs": 116.57,
+    "liquido": 557.33,
+    "acrescimo_pct": 21.0
+   },
+   "magalu": {
+    "preco": 694.9,
+    "taxa_rs": 137.53,
+    "liquido": 557.37,
+    "acrescimo_pct": 24.8
+   },
+   "shopee": {
+    "preco": 678.9,
+    "taxa_rs": 121.05,
+    "liquido": 557.85,
+    "acrescimo_pct": 21.9
+   }
+  },
+  {
+   "sku": "SF-VES-007",
+   "nome": "Vestido Luna",
+   "categoria": "Vestidos",
+   "preco_site": 469.9,
+   "mercadolivre": {
+    "preco": 569.9,
+    "taxa_rs": 99.93,
+    "liquido": 469.97,
+    "acrescimo_pct": 21.3
+   },
+   "magalu": {
+    "preco": 587.9,
+    "taxa_rs": 117.2,
+    "liquido": 470.7,
+    "acrescimo_pct": 25.1
+   },
+   "shopee": {
+    "preco": 576.9,
+    "taxa_rs": 106.77,
+    "liquido": 470.13,
+    "acrescimo_pct": 22.8
+   }
+  },
+  {
+   "sku": "SF-VES-008",
+   "nome": "Vestido Lara",
+   "categoria": "Vestidos",
+   "preco_site": 339.9,
+   "mercadolivre": {
+    "preco": 415.9,
+    "taxa_rs": 75.29,
+    "liquido": 340.61,
+    "acrescimo_pct": 22.4
+   },
+   "magalu": {
+    "preco": 426.9,
+    "taxa_rs": 86.61,
+    "liquido": 340.29,
+    "acrescimo_pct": 25.6
+   },
+   "shopee": {
+    "preco": 425.9,
+    "taxa_rs": 85.63,
+    "liquido": 340.27,
+    "acrescimo_pct": 25.3
+   }
+  },
+  {
+   "sku": "SF-VES-009",
+   "nome": "Vestido Riviera",
+   "categoria": "Vestidos",
+   "preco_site": 469.9,
+   "mercadolivre": {
+    "preco": 569.9,
+    "taxa_rs": 99.93,
+    "liquido": 469.97,
+    "acrescimo_pct": 21.3
+   },
+   "magalu": {
+    "preco": 587.9,
+    "taxa_rs": 117.2,
+    "liquido": 470.7,
+    "acrescimo_pct": 25.1
+   },
+   "shopee": {
+    "preco": 576.9,
+    "taxa_rs": 106.77,
+    "liquido": 470.13,
+    "acrescimo_pct": 22.8
+   }
+  },
+  {
+   "sku": "SF-VES-011",
+   "nome": "Vestido Malha Texturizada",
+   "categoria": "Vestidos",
+   "preco_site": 199.9,
+   "mercadolivre": {
+    "preco": 248.9,
+    "taxa_rs": 48.57,
+    "liquido": 200.33,
+    "acrescimo_pct": 24.5
+   },
+   "magalu": {
+    "preco": 253.9,
+    "taxa_rs": 53.74,
+    "liquido": 200.16,
+    "acrescimo_pct": 27.0
+   },
+   "shopee": {
+    "preco": 262.9,
+    "taxa_rs": 62.81,
+    "liquido": 200.09,
+    "acrescimo_pct": 31.5
+   }
+  },
+  {
+   "sku": "SF-VES-012",
+   "nome": "Vestido Listrado",
+   "categoria": "Vestidos",
+   "preco_site": 349.9,
+   "mercadolivre": {
+    "preco": 427.9,
+    "taxa_rs": 77.21,
+    "liquido": 350.69,
+    "acrescimo_pct": 22.3
+   },
+   "magalu": {
+    "preco": 438.9,
+    "taxa_rs": 88.89,
+    "liquido": 350.01,
+    "acrescimo_pct": 25.4
+   },
+   "shopee": {
+    "preco": 437.9,
+    "taxa_rs": 87.31,
+    "liquido": 350.59,
+    "acrescimo_pct": 25.2
+   }
+  },
+  {
+   "sku": "SF-VES-013",
+   "nome": "Vestido Preto Midi Assimétrico",
+   "categoria": "Vestidos",
+   "preco_site": 389.9,
+   "mercadolivre": {
+    "preco": 474.9,
+    "taxa_rs": 84.73,
+    "liquido": 390.17,
+    "acrescimo_pct": 21.8
+   },
+   "magalu": {
+    "preco": 488.9,
+    "taxa_rs": 98.39,
+    "liquido": 390.51,
+    "acrescimo_pct": 25.4
+   },
+   "shopee": {
+    "preco": 483.9,
+    "taxa_rs": 93.75,
+    "liquido": 390.15,
+    "acrescimo_pct": 24.1
+   }
+  },
+  {
+   "sku": "SF-VES-014",
+   "nome": "Vestido Amanda Preto",
+   "categoria": "Vestidos",
+   "preco_site": 718.0,
+   "mercadolivre": {
+    "preco": 865.9,
+    "taxa_rs": 147.29,
+    "liquido": 718.61,
+    "acrescimo_pct": 20.6
+   },
+   "magalu": {
+    "preco": 893.9,
+    "taxa_rs": 175.34,
+    "liquido": 718.56,
+    "acrescimo_pct": 24.5
+   },
+   "shopee": {
+    "preco": 865.9,
+    "taxa_rs": 147.23,
+    "liquido": 718.67,
+    "acrescimo_pct": 20.6
+   }
+  },
+  {
+   "sku": "SF-VES-015",
+   "nome": "Vestido Midi com Recorte Busto",
+   "categoria": "Vestidos",
+   "preco_site": 439.9,
+   "mercadolivre": {
+    "preco": 534.9,
+    "taxa_rs": 94.33,
+    "liquido": 440.57,
+    "acrescimo_pct": 21.6
+   },
+   "magalu": {
+    "preco": 549.9,
+    "taxa_rs": 109.98,
+    "liquido": 439.92,
+    "acrescimo_pct": 25.0
+   },
+   "shopee": {
+    "preco": 541.9,
+    "taxa_rs": 101.87,
+    "liquido": 440.03,
+    "acrescimo_pct": 23.2
+   }
+  },
+  {
+   "sku": "SF-VES-016",
+   "nome": "Vestido Helke",
+   "categoria": "Vestidos",
+   "preco_site": 269.9,
+   "mercadolivre": {
+    "preco": 331.9,
+    "taxa_rs": 61.85,
+    "liquido": 270.05,
+    "acrescimo_pct": 23.0
+   },
+   "magalu": {
+    "preco": 340.9,
+    "taxa_rs": 70.27,
+    "liquido": 270.63,
+    "acrescimo_pct": 26.3
+   },
+   "shopee": {
+    "preco": 344.9,
+    "taxa_rs": 74.29,
+    "liquido": 270.61,
+    "acrescimo_pct": 27.8
+   }
+  },
+  {
+   "sku": "SF-VES-017",
+   "nome": "Vestido Longo Vichy Génova",
+   "categoria": "Vestidos",
+   "preco_site": 689.9,
+   "mercadolivre": {
+    "preco": 831.9,
+    "taxa_rs": 141.85,
+    "liquido": 690.05,
+    "acrescimo_pct": 20.6
+   },
+   "magalu": {
+    "preco": 858.9,
+    "taxa_rs": 168.69,
+    "liquido": 690.21,
+    "acrescimo_pct": 24.5
+   },
+   "shopee": {
+    "preco": 832.9,
+    "taxa_rs": 142.61,
+    "liquido": 690.29,
+    "acrescimo_pct": 20.7
+   }
+  },
+  {
+   "sku": "SF-VES-018",
+   "nome": "Vestido Macaquinho",
+   "categoria": "Vestidos",
+   "preco_site": 399.9,
+   "mercadolivre": {
+    "preco": 486.9,
+    "taxa_rs": 86.65,
+    "liquido": 400.25,
+    "acrescimo_pct": 21.8
+   },
+   "magalu": {
+    "preco": 500.9,
+    "taxa_rs": 100.67,
+    "liquido": 400.23,
+    "acrescimo_pct": 25.3
+   },
+   "shopee": {
+    "preco": 495.9,
+    "taxa_rs": 95.43,
+    "liquido": 400.47,
+    "acrescimo_pct": 24.0
+   }
+  },
+  {
+   "sku": "SF-VES-019",
+   "nome": "Vestido Mila Marrom",
+   "categoria": "Vestidos",
+   "preco_site": 209.9,
+   "mercadolivre": {
+    "preco": 260.9,
+    "taxa_rs": 50.49,
+    "liquido": 210.41,
+    "acrescimo_pct": 24.3
+   },
+   "magalu": {
+    "preco": 266.9,
+    "taxa_rs": 56.21,
+    "liquido": 210.69,
+    "acrescimo_pct": 27.2
+   },
+   "shopee": {
+    "preco": 274.9,
+    "taxa_rs": 64.49,
+    "liquido": 210.41,
+    "acrescimo_pct": 31.0
+   }
+  },
+  {
+   "sku": "SF-VES-020",
+   "nome": "Vestido Maje",
+   "categoria": "Vestidos",
+   "preco_site": 189.9,
+   "mercadolivre": {
+    "preco": 236.9,
+    "taxa_rs": 46.65,
+    "liquido": 190.25,
+    "acrescimo_pct": 24.7
+   },
+   "magalu": {
+    "preco": 241.9,
+    "taxa_rs": 51.46,
+    "liquido": 190.44,
+    "acrescimo_pct": 27.4
+   },
+   "shopee": {
+    "preco": 251.9,
+    "taxa_rs": 61.27,
+    "liquido": 190.63,
+    "acrescimo_pct": 32.6
+   }
+  },
+  {
+   "sku": "SF-VES-021",
+   "nome": "Vestido Peplum Bordado",
+   "categoria": "Vestidos",
+   "preco_site": 569.9,
+   "mercadolivre": {
+    "preco": 688.9,
+    "taxa_rs": 118.97,
+    "liquido": 569.93,
+    "acrescimo_pct": 20.9
+   },
+   "magalu": {
+    "preco": 710.9,
+    "taxa_rs": 140.57,
+    "liquido": 570.33,
+    "acrescimo_pct": 24.7
+   },
+   "shopee": {
+    "preco": 693.9,
+    "taxa_rs": 123.15,
+    "liquido": 570.75,
+    "acrescimo_pct": 21.8
+   }
+  },
+  {
+   "sku": "SF-VES-022",
+   "nome": "Vestido Isis Vermelho",
+   "categoria": "Vestidos",
+   "preco_site": 199.9,
+   "mercadolivre": {
+    "preco": 248.9,
+    "taxa_rs": 48.57,
+    "liquido": 200.33,
+    "acrescimo_pct": 24.5
+   },
+   "magalu": {
+    "preco": 253.9,
+    "taxa_rs": 53.74,
+    "liquido": 200.16,
+    "acrescimo_pct": 27.0
+   },
+   "shopee": {
+    "preco": 262.9,
+    "taxa_rs": 62.81,
+    "liquido": 200.09,
+    "acrescimo_pct": 31.5
+   }
+  },
+  {
+   "sku": "SF-VES-023",
+   "nome": "Vestido Tricô",
+   "categoria": "Vestidos",
+   "preco_site": 379.9,
+   "mercadolivre": {
+    "preco": 462.9,
+    "taxa_rs": 82.81,
+    "liquido": 380.09,
+    "acrescimo_pct": 21.8
+   },
+   "magalu": {
+    "preco": 475.9,
+    "taxa_rs": 95.92,
+    "liquido": 379.98,
+    "acrescimo_pct": 25.3
+   },
+   "shopee": {
+    "preco": 472.9,
+    "taxa_rs": 92.21,
+    "liquido": 380.69,
+    "acrescimo_pct": 24.5
+   }
+  },
+  {
+   "sku": "SF-VES-024",
+   "nome": "Vestido Tomara que Caia Verde",
+   "categoria": "Vestidos",
+   "preco_site": 399.9,
+   "mercadolivre": {
+    "preco": 486.9,
+    "taxa_rs": 86.65,
+    "liquido": 400.25,
+    "acrescimo_pct": 21.8
+   },
+   "magalu": {
+    "preco": 500.9,
+    "taxa_rs": 100.67,
+    "liquido": 400.23,
+    "acrescimo_pct": 25.3
+   },
+   "shopee": {
+    "preco": 495.9,
+    "taxa_rs": 95.43,
+    "liquido": 400.47,
+    "acrescimo_pct": 24.0
+   }
+  },
+  {
+   "sku": "SF-VES-025",
+   "nome": "Vestido Midi Marinho Recorte Busto",
+   "categoria": "Vestidos",
+   "preco_site": 399.9,
+   "mercadolivre": {
+    "preco": 486.9,
+    "taxa_rs": 86.65,
+    "liquido": 400.25,
+    "acrescimo_pct": 21.8
+   },
+   "magalu": {
+    "preco": 500.9,
+    "taxa_rs": 100.67,
+    "liquido": 400.23,
+    "acrescimo_pct": 25.3
+   },
+   "shopee": {
+    "preco": 495.9,
+    "taxa_rs": 95.43,
+    "liquido": 400.47,
+    "acrescimo_pct": 24.0
+   }
+  },
+  {
+   "sku": "SF-VES-026",
+   "nome": "Vestido Midi Branco Recorte Busto",
+   "categoria": "Vestidos",
+   "preco_site": 399.9,
+   "mercadolivre": {
+    "preco": 486.9,
+    "taxa_rs": 86.65,
+    "liquido": 400.25,
+    "acrescimo_pct": 21.8
+   },
+   "magalu": {
+    "preco": 500.9,
+    "taxa_rs": 100.67,
+    "liquido": 400.23,
+    "acrescimo_pct": 25.3
+   },
+   "shopee": {
+    "preco": 495.9,
+    "taxa_rs": 95.43,
+    "liquido": 400.47,
+    "acrescimo_pct": 24.0
+   }
+  }
+ ]
+}

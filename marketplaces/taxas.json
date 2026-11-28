@@ -1,0 +1,58 @@
+{
+  "_leia": "Taxas usadas para calcular o preco de cada peca em cada marketplace. Regra: o LIQUIDO que sobra para a loja = preco atual do site (a loja nao absorve taxa). Edite aqui e rode: python -I -X utf8 ferramentas/precos_marketplace.py",
+  "_aviso": "VALORES ESTIMADOS a partir de blogs de terceiros (nov/2026), usando o lado conservador de cada faixa. Confirme no simulador do painel de cada vendedor e troque 'confirmado' para true. Faixa: 'ate' = preco abaixo do qual a faixa vale (null = sem limite); pct = comissao; fixo = R$ por venda.",
+  "arredondamento": "sempre para cima, terminando em ,90",
+  "marketplaces": {
+    "mercadolivre": {
+      "nome": "Mercado Livre",
+      "confirmado": false,
+      "faixas": [
+        {
+          "ate": null,
+          "pct": 0.16,
+          "fixo": 8.75
+        }
+      ],
+      "obs": "Classico 14-16% / Premium 19%; usei 16%. Custo operacional por venda varia de R$ 5,65 a 8,75 (peso/medidas); usei o maior. Frete gratis acima de R$ 79 (custo dividido com o vendedor) NAO esta incluido."
+    },
+    "magalu": {
+      "nome": "Magalu",
+      "confirmado": false,
+      "faixas": [
+        {
+          "ate": null,
+          "pct": 0.19,
+          "fixo": 5.5
+        }
+      ],
+      "obs": "16-19% + R$ 5,50 por pedido (moda). Promocao de 9,9% para novos sellers (90 dias ou R$ 100 mil) NAO foi considerada: e temporaria."
+    },
+    "shopee": {
+      "nome": "Shopee",
+      "confirmado": false,
+      "faixas": [
+        {
+          "ate": 80,
+          "pct": 0.2,
+          "fixo": 4.5
+        },
+        {
+          "ate": 100,
+          "pct": 0.14,
+          "fixo": 16
+        },
+        {
+          "ate": 200,
+          "pct": 0.14,
+          "fixo": 20
+        },
+        {
+          "ate": null,
+          "pct": 0.14,
+          "fixo": 26
+        }
+      ],
+      "obs": "20% + R$ 4,50 ate R$ 79,99; 14% + R$ 16/20/26 acima de R$ 80. Os cortes de R$ 100 e R$ 200 sao SUPOSICAO (as fontes nao dizem onde mudam). Subsidio de Pix e taxas de campanha/frete gratis nao incluidos."
+    }
+  }
+}

@@ -8,8 +8,9 @@ fim=$((SECONDS + DURACAO_MIN * 60))
 while [ "$SECONDS" -lt "$fim" ]; do
   git pull -q --rebase || echo "aviso: git pull falhou (segue com a copia local)"
   python ferramentas/sincronizar_catalogo.py --executar || echo "aviso: sincronizar_catalogo.py retornou erro (segue sem sincronizar)"
+  python ferramentas/precos_marketplace.py || echo "aviso: precos_marketplace.py retornou erro"
   python ferramentas/postar.py --executar || echo "aviso: postar.py retornou erro"
-  git add instagram/status_postagens.json instagram/fila_postagens.json instagram/catalogo_visto.json instagram/midia/feed instagram/midia/stories
+  git add marketplaces/precos_marketplace.csv marketplaces/precos_marketplace.json instagram/status_postagens.json instagram/fila_postagens.json instagram/catalogo_visto.json instagram/midia/feed instagram/midia/stories
   if ! git diff --cached --quiet; then
     git commit -q -m "chore: atualiza status das postagens e sincroniza catalogo"
     for t in 1 2 3; do
