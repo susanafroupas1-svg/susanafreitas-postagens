@@ -207,10 +207,19 @@
   "erro": "catalogo: peca removida do site (SF-TRI-004)",
   "status": "cancelado"
  },
+ "2026-11-28_1300_reel_010": {
+  "status": "perdido"
+ },
  "2026-11-28_1330_story_093": {
   "creation_id": "18652413967045604",
   "ig_media_id": "18151128742604758",
   "publicado_em": "2026-11-28T16:30:11Z",
+  "status": "publicado"
+ },
+ "2026-11-28_1600_story_094": {
+  "creation_id": "18652450609045604",
+  "ig_media_id": "18119166368109985",
+  "publicado_em": "2026-11-28T19:00:57Z",
   "status": "publicado"
  },
  "2026-11-29_1100_story_098": {
