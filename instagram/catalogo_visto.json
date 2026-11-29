@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-29T19:03:27Z",
+ "atualizado_em": "2026-11-29T19:04:29Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -644,7 +644,8 @@
    "preco_de": null,
    "selo": false,
    "cadastro": "2026-10-31",
-   "situacao": "ativa"
+   "situacao": "removida",
+   "removida_em": "2026-11-29"
   },
   "1793449207863-8xe4tjhm7": {
    "sku": "SF-CJT-010",

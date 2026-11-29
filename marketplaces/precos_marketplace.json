@@ -1202,30 +1202,6 @@
    }
   },
   {
-   "sku": "SF-CJT-009",
-   "nome": "Colete Acreditar Café",
-   "categoria": "Conjuntos & Coletes",
-   "preco_site": 129.9,
-   "mercadolivre": {
-    "preco": 165.9,
-    "taxa_rs": 35.29,
-    "liquido": 130.61,
-    "acrescimo_pct": 27.7
-   },
-   "magalu": {
-    "preco": 167.9,
-    "taxa_rs": 37.4,
-    "liquido": 130.5,
-    "acrescimo_pct": 29.3
-   },
-   "shopee": {
-    "preco": 174.9,
-    "taxa_rs": 44.49,
-    "liquido": 130.41,
-    "acrescimo_pct": 34.6
-   }
-  },
-  {
    "sku": "SF-CJT-010",
    "nome": "Macacão Balloon Gianna Natural",
    "categoria": "Conjuntos & Coletes",
