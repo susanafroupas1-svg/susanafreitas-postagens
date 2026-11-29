@@ -170,54 +170,6 @@
    }
   },
   {
-   "sku": "SF-BLU-011",
-   "nome": "Blusa Elis",
-   "categoria": "Blusas",
-   "preco_site": 339.9,
-   "mercadolivre": {
-    "preco": 415.9,
-    "taxa_rs": 75.29,
-    "liquido": 340.61,
-    "acrescimo_pct": 22.4
-   },
-   "magalu": {
-    "preco": 426.9,
-    "taxa_rs": 86.61,
-    "liquido": 340.29,
-    "acrescimo_pct": 25.6
-   },
-   "shopee": {
-    "preco": 425.9,
-    "taxa_rs": 85.63,
-    "liquido": 340.27,
-    "acrescimo_pct": 25.3
-   }
-  },
-  {
-   "sku": "SF-BLU-012",
-   "nome": "Blusa Magriet",
-   "categoria": "Blusas",
-   "preco_site": 359.9,
-   "mercadolivre": {
-    "preco": 438.9,
-    "taxa_rs": 78.97,
-    "liquido": 359.93,
-    "acrescimo_pct": 22.0
-   },
-   "magalu": {
-    "preco": 451.9,
-    "taxa_rs": 91.36,
-    "liquido": 360.54,
-    "acrescimo_pct": 25.6
-   },
-   "shopee": {
-    "preco": 448.9,
-    "taxa_rs": 88.85,
-    "liquido": 360.05,
-    "acrescimo_pct": 24.7
-   }
-  },
-  {
    "sku": "SF-BLU-013",
    "nome": "Blusa Hollyday",
    "categoria": "Blusas",
@@ -1607,30 +1559,6 @@
     "taxa_rs": 85.63,
     "liquido": 340.27,
     "acrescimo_pct": 25.3
-   }
-  },
-  {
-   "sku": "SF-VES-009",
-   "nome": "Vestido Riviera",
-   "categoria": "Vestidos",
-   "preco_site": 469.9,
-   "mercadolivre": {
-    "preco": 569.9,
-    "taxa_rs": 99.93,
-    "liquido": 469.97,
-    "acrescimo_pct": 21.3
-   },
-   "magalu": {
-    "preco": 587.9,
-    "taxa_rs": 117.2,
-    "liquido": 470.7,
-    "acrescimo_pct": 25.1
-   },
-   "shopee": {
-    "preco": 576.9,
-    "taxa_rs": 106.77,
-    "liquido": 470.13,
-    "acrescimo_pct": 22.8
    }
   },
   {

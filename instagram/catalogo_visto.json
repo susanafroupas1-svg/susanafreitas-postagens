@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-29T19:05:31Z",
+ "atualizado_em": "2026-11-29T19:06:33Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -123,7 +123,8 @@
    "preco_de": null,
    "selo": false,
    "cadastro": "2026-06-13",
-   "situacao": "ativa"
+   "situacao": "removida",
+   "removida_em": "2026-11-29"
   },
   "1781369825509-tsgsqb0l7": {
    "sku": "SF-BLU-012",
@@ -134,7 +135,8 @@
    "preco_de": null,
    "selo": false,
    "cadastro": "2026-06-13",
-   "situacao": "ativa"
+   "situacao": "removida",
+   "removida_em": "2026-11-29"
   },
   "1785366808359-qv7bwuwzm": {
    "sku": "SF-BLU-013",
@@ -867,7 +869,8 @@
    "preco_de": null,
    "selo": false,
    "cadastro": "2026-04-21",
-   "situacao": "ativa"
+   "situacao": "removida",
+   "removida_em": "2026-11-29"
   },
   "1781369711107-2p7x45ygs": {
    "sku": "SF-VES-010",

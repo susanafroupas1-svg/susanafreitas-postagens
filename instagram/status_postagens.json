@@ -276,12 +276,28 @@
   "erro": "catalogo: peca removida do site (SF-BLU-008)",
   "status": "cancelado"
  },
+ "2026-12-01_2000_carrossel_015": {
+  "erro": "catalogo: peca removida do site (SF-BLU-012, SF-BLU-011)",
+  "status": "cancelado"
+ },
+ "2026-12-02_1600_story_118": {
+  "erro": "catalogo: peca removida do site (SF-BLU-012)",
+  "status": "cancelado"
+ },
  "2026-12-02_2000_feed_017": {
   "erro": "catalogo: peca removida do site (SF-BLU-008)",
   "status": "cancelado"
  },
+ "2026-12-03_0830_story_121": {
+  "erro": "catalogo: peca removida do site (SF-VES-009)",
+  "status": "cancelado"
+ },
  "2026-12-03_1100_story_122": {
   "erro": "catalogo: peca removida do site (SF-CJT-009)",
+  "status": "cancelado"
+ },
+ "2026-12-03_1330_story_123": {
+  "erro": "catalogo: peca removida do site (SF-BLU-011)",
   "status": "cancelado"
  },
  "2026-12-04_0830_story_127": {
@@ -376,6 +392,10 @@
   "erro": "catalogo: peca removida do site (SF-TRI-004)",
   "status": "cancelado"
  },
+ "2026-12-21_1600_story_232": {
+  "erro": "catalogo: peca removida do site (SF-VES-009)",
+  "status": "cancelado"
+ },
  "2026-12-21_2045_story_234": {
   "erro": "catalogo: peca removida do site (SF-BLU-003)",
   "status": "cancelado"
@@ -394,6 +414,10 @@
  },
  "2026-12-24_1600_story_250": {
   "erro": "catalogo: peca removida do site (SF-CJT-005)",
+  "status": "cancelado"
+ },
+ "2026-12-24_1830_story_251": {
+  "erro": "catalogo: peca removida do site (SF-BLU-012)",
   "status": "cancelado"
  }
 }
