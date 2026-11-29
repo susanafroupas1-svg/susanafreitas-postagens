@@ -1658,30 +1658,6 @@
    }
   },
   {
-   "sku": "SF-VES-012",
-   "nome": "Vestido Listrado",
-   "categoria": "Vestidos",
-   "preco_site": 349.9,
-   "mercadolivre": {
-    "preco": 427.9,
-    "taxa_rs": 77.21,
-    "liquido": 350.69,
-    "acrescimo_pct": 22.3
-   },
-   "magalu": {
-    "preco": 438.9,
-    "taxa_rs": 88.89,
-    "liquido": 350.01,
-    "acrescimo_pct": 25.4
-   },
-   "shopee": {
-    "preco": 437.9,
-    "taxa_rs": 87.31,
-    "liquido": 350.59,
-    "acrescimo_pct": 25.2
-   }
-  },
-  {
    "sku": "SF-VES-013",
    "nome": "Vestido Preto Midi Assimétrico",
    "categoria": "Vestidos",

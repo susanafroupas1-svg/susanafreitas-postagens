@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-29T19:04:29Z",
+ "atualizado_em": "2026-11-29T19:05:31Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -901,7 +901,8 @@
    "preco_de": null,
    "selo": false,
    "cadastro": "2026-09-12",
-   "situacao": "ativa"
+   "situacao": "removida",
+   "removida_em": "2026-11-29"
   },
   "1789231416541-4wapkavd2": {
    "sku": "SF-VES-013",
