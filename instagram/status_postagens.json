@@ -320,6 +320,10 @@
   "erro": "catalogo: peca removida do site (SF-CJT-005)",
   "status": "cancelado"
  },
+ "2026-12-15_1200_feed_050": {
+  "erro": "catalogo: peca removida do site (SF-BLU-035)",
+  "status": "cancelado"
+ },
  "2026-12-17_2000_carrossel_053": {
   "erro": "catalogo: peca removida do site (SF-VES-010)",
   "status": "cancelado"
@@ -334,6 +338,10 @@
  },
  "2026-12-18_1600_story_214": {
   "erro": "catalogo: peca removida do site (SF-SAI-003)",
+  "status": "cancelado"
+ },
+ "2026-12-19_0830_story_217": {
+  "erro": "catalogo: peca removida do site (SF-BLU-035)",
   "status": "cancelado"
  },
  "2026-12-19_1100_story_218": {

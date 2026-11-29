@@ -722,30 +722,6 @@
    }
   },
   {
-   "sku": "SF-BLU-035",
-   "nome": "Blusa Lisete Off-White",
-   "categoria": "Blusas",
-   "preco_site": 109.9,
-   "mercadolivre": {
-    "preco": 141.9,
-    "taxa_rs": 31.45,
-    "liquido": 110.45,
-    "acrescimo_pct": 29.1
-   },
-   "magalu": {
-    "preco": 142.9,
-    "taxa_rs": 32.65,
-    "liquido": 110.25,
-    "acrescimo_pct": 30.0
-   },
-   "shopee": {
-    "preco": 151.9,
-    "taxa_rs": 41.27,
-    "liquido": 110.63,
-    "acrescimo_pct": 38.2
-   }
-  },
-  {
    "sku": "SF-BLU-036",
    "nome": "Blusa Maya",
    "categoria": "Blusas",
