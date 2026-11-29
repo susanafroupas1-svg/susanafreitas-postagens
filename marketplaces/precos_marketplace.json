@@ -26,30 +26,6 @@
    }
   },
   {
-   "sku": "SF-BLU-002",
-   "nome": "Regata Gola Retilínea",
-   "categoria": "Blusas",
-   "preco_site": 169.9,
-   "mercadolivre": {
-    "preco": 212.9,
-    "taxa_rs": 42.81,
-    "liquido": 170.09,
-    "acrescimo_pct": 25.3
-   },
-   "magalu": {
-    "preco": 216.9,
-    "taxa_rs": 46.71,
-    "liquido": 170.19,
-    "acrescimo_pct": 27.7
-   },
-   "shopee": {
-    "preco": 227.9,
-    "taxa_rs": 57.91,
-    "liquido": 169.99,
-    "acrescimo_pct": 34.1
-   }
-  },
-  {
    "sku": "SF-BLU-004",
    "nome": "Blusa Nula Manga",
    "categoria": "Blusas",

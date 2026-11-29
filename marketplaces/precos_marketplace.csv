@@ -1,6 +1,5 @@
 ﻿sku;nome;categoria;preco_site;mercadolivre_preco;mercadolivre_taxa_rs;mercadolivre_liquido;mercadolivre_acresc_pct;magalu_preco;magalu_taxa_rs;magalu_liquido;magalu_acresc_pct;shopee_preco;shopee_taxa_rs;shopee_liquido;shopee_acresc_pct;taxas_confirmadas
 SF-BLU-001;Vestido Estampado Marrom;Vestidos;209,90;260,90;50,49;210,41;24,3;266,90;56,21;210,69;27,2;274,90;64,49;210,41;31,0;NAO (estimativa)
-SF-BLU-002;Regata Gola Retilínea;Blusas;169,90;212,90;42,81;170,09;25,3;216,90;46,71;170,19;27,7;227,90;57,91;169,99;34,1;NAO (estimativa)
 SF-BLU-004;Blusa Nula Manga;Blusas;159,90;200,90;40,89;160,01;25,6;204,90;44,43;160,47;28,1;216,90;56,37;160,53;35,6;NAO (estimativa)
 SF-BLU-005;Blusa Manga Chifon;Blusas;149,90;188,90;38,97;149,93;26,0;191,90;41,96;149,94;28,0;197,90;47,71;150,19;32,0;NAO (estimativa)
 SF-BLU-006;Blusa Amelie;Blusas;318,00;389,90;71,13;318,77;22,6;399,90;81,48;318,42;25,8;400,90;82,13;318,77;26,1;NAO (estimativa)
