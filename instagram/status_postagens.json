@@ -364,12 +364,20 @@
   "erro": "catalogo: peca removida do site (SF-TRI-004)",
   "status": "cancelado"
  },
+ "2026-12-13_0830_story_181": {
+  "erro": "catalogo: peca removida do site (SF-BLU-026)",
+  "status": "cancelado"
+ },
  "2026-12-13_1330_story_183": {
   "erro": "catalogo: peca removida do site (SF-CJT-009)",
   "status": "cancelado"
  },
  "2026-12-14_1330_story_189": {
   "erro": "catalogo: peca removida do site (SF-CJT-005)",
+  "status": "cancelado"
+ },
+ "2026-12-14_2000_feed_047": {
+  "erro": "catalogo: peca removida do site (SF-BLU-026)",
   "status": "cancelado"
  },
  "2026-12-15_1200_feed_050": {
