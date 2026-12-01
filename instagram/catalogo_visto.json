@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-01T11:41:02Z",
+ "atualizado_em": "2026-12-01T11:42:03Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -630,10 +630,10 @@
   },
   "1789231211000-vdefmgq7z": {
    "sku": "SF-CJT-008",
-   "nome": "Conjunto Evasê Poá",
+   "nome": "SAIA Evasê Poá",
    "categoria": "Conjuntos & Coletes",
    "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1789231211000-vdefmgq7z.jpg",
-   "preco_por": 609.9,
+   "preco_por": 419.9,
    "preco_de": null,
    "selo": false,
    "cadastro": "2026-09-12",

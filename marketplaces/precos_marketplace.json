@@ -1083,26 +1083,26 @@
   },
   {
    "sku": "SF-CJT-008",
-   "nome": "Conjunto Evasê Poá",
+   "nome": "SAIA Evasê Poá",
    "categoria": "Conjuntos & Coletes",
-   "preco_site": 609.9,
+   "preco_site": 419.9,
    "mercadolivre": {
-    "preco": 736.9,
-    "taxa_rs": 126.65,
-    "liquido": 610.25,
-    "acrescimo_pct": 20.8
+    "preco": 510.9,
+    "taxa_rs": 90.49,
+    "liquido": 420.41,
+    "acrescimo_pct": 21.7
    },
    "magalu": {
-    "preco": 759.9,
-    "taxa_rs": 149.88,
-    "liquido": 610.02,
-    "acrescimo_pct": 24.6
+    "preco": 525.9,
+    "taxa_rs": 105.42,
+    "liquido": 420.48,
+    "acrescimo_pct": 25.2
    },
    "shopee": {
-    "preco": 739.9,
-    "taxa_rs": 129.59,
-    "liquido": 610.31,
-    "acrescimo_pct": 21.3
+    "preco": 518.9,
+    "taxa_rs": 98.65,
+    "liquido": 420.25,
+    "acrescimo_pct": 23.6
    }
   },
   {
