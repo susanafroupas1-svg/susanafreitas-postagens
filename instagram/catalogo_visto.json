@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T00:46:16Z",
+ "atualizado_em": "2026-12-03T00:47:20Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1195,6 +1195,17 @@
    "selo": false,
    "cadastro": "2026-12-03",
    "sku": "SF-VES-029",
+   "situacao": "ativa"
+  },
+  "1796258790706-l9txv99d4": {
+   "nome": "Blusa Hilary Creme",
+   "categoria": "Blusas",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796258790706-l9txv99d4.jpg",
+   "preco_por": 129.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-03",
+   "sku": "SF-BLU-045",
    "situacao": "ativa"
   }
  }
