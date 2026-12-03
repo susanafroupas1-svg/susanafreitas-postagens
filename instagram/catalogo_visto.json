@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T00:30:10Z",
+ "atualizado_em": "2026-12-03T00:31:14Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1072,6 +1072,17 @@
    "selo": false,
    "cadastro": "2026-12-03",
    "sku": "SF-BLU-038",
+   "situacao": "ativa"
+  },
+  "1796257857601-1siwl4fj0": {
+   "nome": "Blusa Luana",
+   "categoria": "Blusas",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796257857601-1siwl4fj0.jpg",
+   "preco_por": 119.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-03",
+   "sku": "SF-BLU-039",
    "situacao": "ativa"
   }
  }
