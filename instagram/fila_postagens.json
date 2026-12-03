@@ -1852,6 +1852,23 @@
   "status": "pronto"
  },
  {
+  "id": "2026-12-05_0940_story_novo_SF-VES-029",
+  "data": "2026-12-05",
+  "hora_local": "09:40",
+  "publicar_em_utc": "2026-12-05T12:40:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-029"
+  ],
+  "titulo": "Novidade: Vestido de Laise Branco",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-029.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
   "id": "2026-12-05_1100_story_134",
   "data": "2026-12-05",
   "hora_local": "11:00",
@@ -1883,6 +1900,23 @@
    "instagram/midia/feed/SF-BLU-027.jpg"
   ],
   "legenda": "Polo Listrada Gola Tricoline, uma escolha da nossa curadoria ✨\n\nR$ 229,90 ou em até 3x sem juros.\n\nUma escolha pensada para você.\n\nGostou? Chame no WhatsApp (16) 99378-9775 e a gente leva a peça até você. Mais opções em susanafreitasstore.com.br (link na bio). 🤍\n\n#polofeminina #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-05_1240_feed_novo_SF-VES-029",
+  "data": "2026-12-05",
+  "hora_local": "12:40",
+  "publicar_em_utc": "2026-12-05T15:40:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-VES-029"
+  ],
+  "titulo": "Novidade: Vestido de Laise Branco",
+  "arquivos": [
+   "instagram/midia/feed/SF-VES-029.jpg"
+  ],
+  "legenda": "Vestido de Laise Branco ✨\n\nR$ 359,90 ou em até 3x sem juros.\n\nUm vestido para chegar bem em qualquer ocasião.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#vestidofeminino #vestidoselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
   "status": "pronto"
  },
  {

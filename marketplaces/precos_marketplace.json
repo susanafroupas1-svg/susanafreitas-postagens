@@ -2088,6 +2088,30 @@
     "liquido": 489.91,
     "acrescimo_pct": 22.5
    }
+  },
+  {
+   "sku": "SF-VES-029",
+   "nome": "Vestido de Laise Branco",
+   "categoria": "Vestidos",
+   "preco_site": 359.9,
+   "mercadolivre": {
+    "preco": 438.9,
+    "taxa_rs": 78.97,
+    "liquido": 359.93,
+    "acrescimo_pct": 22.0
+   },
+   "magalu": {
+    "preco": 451.9,
+    "taxa_rs": 91.36,
+    "liquido": 360.54,
+    "acrescimo_pct": 25.6
+   },
+   "shopee": {
+    "preco": 448.9,
+    "taxa_rs": 88.85,
+    "liquido": 360.05,
+    "acrescimo_pct": 24.7
+   }
   }
  ]
 }

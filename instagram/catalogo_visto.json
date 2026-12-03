@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T00:44:55Z",
+ "atualizado_em": "2026-12-03T00:46:16Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1184,6 +1184,17 @@
    "selo": false,
    "cadastro": "2026-12-03",
    "sku": "SF-VES-028",
+   "situacao": "ativa"
+  },
+  "1796258768343-gelc97otn": {
+   "nome": "Vestido de Laise Branco",
+   "categoria": "Vestidos",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796258768343-gelc97otn.jpg",
+   "preco_por": 359.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-03",
+   "sku": "SF-VES-029",
    "situacao": "ativa"
   }
  }
