@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T00:34:27Z",
+ "atualizado_em": "2026-12-03T00:35:32Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1105,7 +1105,8 @@
    "selo": false,
    "cadastro": "2026-12-03",
    "sku": "SF-BLU-041",
-   "situacao": "ativa"
+   "situacao": "removida",
+   "removida_em": "2026-12-03"
   },
   "1796257940105-tajc5wb6p": {
    "nome": "Blusa Angélica",
@@ -1116,7 +1117,8 @@
    "selo": false,
    "cadastro": "2026-12-03",
    "sku": "SF-BLU-042",
-   "situacao": "ativa"
+   "situacao": "removida",
+   "removida_em": "2026-12-03"
   },
   "1796258005898-40lyyj9s4": {
    "nome": "Saia Babados",
@@ -1127,6 +1129,28 @@
    "selo": false,
    "cadastro": "2026-12-03",
    "sku": "SF-SAI-006",
+   "situacao": "ativa"
+  },
+  "1796258096662-ha28qyr86": {
+   "nome": "Blusa Angélica",
+   "categoria": "Blusas",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796258096662-ha28qyr86.jpg",
+   "preco_por": 149.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-03",
+   "sku": "SF-BLU-043",
+   "situacao": "ativa"
+  },
+  "1796258122528-iag8h6fle": {
+   "nome": "Regata Peplum",
+   "categoria": "Blusas",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796258122528-iag8h6fle.jpg",
+   "preco_por": 159.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-03",
+   "sku": "SF-BLU-044",
    "situacao": "ativa"
   }
  }

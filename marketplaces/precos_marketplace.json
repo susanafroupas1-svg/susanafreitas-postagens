@@ -746,31 +746,7 @@
    }
   },
   {
-   "sku": "SF-BLU-041",
-   "nome": "Regata Peplum",
-   "categoria": "Blusas",
-   "preco_site": 159.9,
-   "mercadolivre": {
-    "preco": 200.9,
-    "taxa_rs": 40.89,
-    "liquido": 160.01,
-    "acrescimo_pct": 25.6
-   },
-   "magalu": {
-    "preco": 204.9,
-    "taxa_rs": 44.43,
-    "liquido": 160.47,
-    "acrescimo_pct": 28.1
-   },
-   "shopee": {
-    "preco": 216.9,
-    "taxa_rs": 56.37,
-    "liquido": 160.53,
-    "acrescimo_pct": 35.6
-   }
-  },
-  {
-   "sku": "SF-BLU-042",
+   "sku": "SF-BLU-043",
    "nome": "Blusa Angélica",
    "categoria": "Blusas",
    "preco_site": 149.9,
@@ -791,6 +767,30 @@
     "taxa_rs": 47.71,
     "liquido": 150.19,
     "acrescimo_pct": 32.0
+   }
+  },
+  {
+   "sku": "SF-BLU-044",
+   "nome": "Regata Peplum",
+   "categoria": "Blusas",
+   "preco_site": 159.9,
+   "mercadolivre": {
+    "preco": 200.9,
+    "taxa_rs": 40.89,
+    "liquido": 160.01,
+    "acrescimo_pct": 25.6
+   },
+   "magalu": {
+    "preco": 204.9,
+    "taxa_rs": 44.43,
+    "liquido": 160.47,
+    "acrescimo_pct": 28.1
+   },
+   "shopee": {
+    "preco": 216.9,
+    "taxa_rs": 56.37,
+    "liquido": 160.53,
+    "acrescimo_pct": 35.6
    }
   },
   {

@@ -1597,6 +1597,23 @@
   "status": "pronto"
  },
  {
+  "id": "2026-12-04_0940_story_novo_SF-BLU-043",
+  "data": "2026-12-04",
+  "hora_local": "09:40",
+  "publicar_em_utc": "2026-12-04T12:40:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-043"
+  ],
+  "titulo": "Novidade: Blusa Angélica",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-043.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
   "id": "2026-12-04_1100_story_128",
   "data": "2026-12-04",
   "hora_local": "11:00",
@@ -1628,6 +1645,23 @@
    "instagram/midia/feed/SF-VES-022.jpg"
   ],
   "legenda": "Vestido Isis Vermelho ✨\n\nR$ 199,90 ou em até 3x sem juros.\n\nUm vestido para chegar bem em qualquer ocasião.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#vestidofeminino #vestidoselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-04_1240_story_novo_SF-BLU-044",
+  "data": "2026-12-04",
+  "hora_local": "12:40",
+  "publicar_em_utc": "2026-12-04T15:40:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-044"
+  ],
+  "titulo": "Novidade: Regata Peplum",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-044.jpg"
+  ],
+  "legenda": "",
   "status": "pronto"
  },
  {
