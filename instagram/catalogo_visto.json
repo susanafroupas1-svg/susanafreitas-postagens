@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T00:50:36Z",
+ "atualizado_em": "2026-12-03T00:51:42Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1261,6 +1261,39 @@
    "selo": false,
    "cadastro": "2026-12-03",
    "sku": "SF-CJT-011",
+   "situacao": "ativa"
+  },
+  "1796259051309-lxs6s9dhu": {
+   "nome": "Vestido Morgana Marinho",
+   "categoria": "Vestidos",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796259051309-lxs6s9dhu.jpg",
+   "preco_por": 359.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-03",
+   "sku": "SF-VES-031",
+   "situacao": "ativa"
+  },
+  "1796259073608-lg1ugnpod": {
+   "nome": "Blusa Leila",
+   "categoria": "Blusas",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796259073608-lg1ugnpod.jpg",
+   "preco_por": 149.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-03",
+   "sku": "SF-BLU-049",
+   "situacao": "ativa"
+  },
+  "1796259097273-oe3cpnk9k": {
+   "nome": "Blusa Helen",
+   "categoria": "Blusas",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796259097273-oe3cpnk9k.jpg",
+   "preco_por": 229.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-03",
+   "sku": "SF-BLU-050",
    "situacao": "ativa"
   }
  }

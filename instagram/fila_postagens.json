@@ -2311,6 +2311,23 @@
   "status": "pronto"
  },
  {
+  "id": "2026-12-06_2110_story_novo_SF-VES-031",
+  "data": "2026-12-06",
+  "hora_local": "21:10",
+  "publicar_em_utc": "2026-12-07T00:10:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-031"
+  ],
+  "titulo": "Novidade: Vestido Morgana Marinho",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-031.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
   "id": "2026-12-07_0830_story_145",
   "data": "2026-12-07",
   "hora_local": "08:30",
@@ -2323,6 +2340,23 @@
   "titulo": "Story: Top Alças Gorgorão Marinho",
   "arquivos": [
    "instagram/midia/stories/SF-BLU-037.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-07_0940_story_novo_SF-BLU-049",
+  "data": "2026-12-07",
+  "hora_local": "09:40",
+  "publicar_em_utc": "2026-12-07T12:40:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-049"
+  ],
+  "titulo": "Novidade: Blusa Leila",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-049.jpg"
   ],
   "legenda": "",
   "status": "pronto"
@@ -2359,6 +2393,23 @@
    "instagram/midia/feed/SF-CJT-008.jpg"
   ],
   "legenda": "Conjunto Evasê Poá ✨\n\nR$ 609,90 ou em até 3x sem juros.\n\nDois em um: elegância prática.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#conjuntofeminino #conjuntoelegante #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-07_1240_story_novo_SF-BLU-050",
+  "data": "2026-12-07",
+  "hora_local": "12:40",
+  "publicar_em_utc": "2026-12-07T15:40:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-050"
+  ],
+  "titulo": "Novidade: Blusa Helen",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-050.jpg"
+  ],
+  "legenda": "",
   "status": "pronto"
  },
  {

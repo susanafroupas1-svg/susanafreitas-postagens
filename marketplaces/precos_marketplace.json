@@ -890,6 +890,54 @@
    }
   },
   {
+   "sku": "SF-BLU-049",
+   "nome": "Blusa Leila",
+   "categoria": "Blusas",
+   "preco_site": 149.9,
+   "mercadolivre": {
+    "preco": 188.9,
+    "taxa_rs": 38.97,
+    "liquido": 149.93,
+    "acrescimo_pct": 26.0
+   },
+   "magalu": {
+    "preco": 191.9,
+    "taxa_rs": 41.96,
+    "liquido": 149.94,
+    "acrescimo_pct": 28.0
+   },
+   "shopee": {
+    "preco": 197.9,
+    "taxa_rs": 47.71,
+    "liquido": 150.19,
+    "acrescimo_pct": 32.0
+   }
+  },
+  {
+   "sku": "SF-BLU-050",
+   "nome": "Blusa Helen",
+   "categoria": "Blusas",
+   "preco_site": 229.9,
+   "mercadolivre": {
+    "preco": 284.9,
+    "taxa_rs": 54.33,
+    "liquido": 230.57,
+    "acrescimo_pct": 23.9
+   },
+   "magalu": {
+    "preco": 290.9,
+    "taxa_rs": 60.77,
+    "liquido": 230.13,
+    "acrescimo_pct": 26.5
+   },
+   "shopee": {
+    "preco": 297.9,
+    "taxa_rs": 67.71,
+    "liquido": 230.19,
+    "acrescimo_pct": 29.6
+   }
+  },
+  {
    "sku": "SF-CAL-001",
    "nome": "Calça Barrel Alta Lue",
    "categoria": "Calças",
@@ -2255,6 +2303,30 @@
     "taxa_rs": 78.91,
     "liquido": 298.99,
     "acrescimo_pct": 26.4
+   }
+  },
+  {
+   "sku": "SF-VES-031",
+   "nome": "Vestido Morgana Marinho",
+   "categoria": "Vestidos",
+   "preco_site": 359.9,
+   "mercadolivre": {
+    "preco": 438.9,
+    "taxa_rs": 78.97,
+    "liquido": 359.93,
+    "acrescimo_pct": 22.0
+   },
+   "magalu": {
+    "preco": 451.9,
+    "taxa_rs": 91.36,
+    "liquido": 360.54,
+    "acrescimo_pct": 25.6
+   },
+   "shopee": {
+    "preco": 448.9,
+    "taxa_rs": 88.85,
+    "liquido": 360.05,
+    "acrescimo_pct": 24.7
    }
   }
  ]
