@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T22:38:59Z",
+ "atualizado_em": "2026-12-03T22:40:07Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1338,6 +1338,28 @@
    "selo": false,
    "cadastro": "2026-12-03",
    "sku": "SF-BLU-053",
+   "situacao": "ativa"
+  },
+  "1796337548869-w2l1gc3ye": {
+   "nome": "Camisa com Renda na Barra",
+   "categoria": "Blusas",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796337548869-w2l1gc3ye.jpg",
+   "preco_por": 349.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-03",
+   "sku": "SF-BLU-054",
+   "situacao": "ativa"
+  },
+  "1796337578464-4xifpa7cs": {
+   "nome": "Blusa Lenço com Lastex Costas",
+   "categoria": "Blusas",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796337578464-4xifpa7cs.jpg",
+   "preco_por": 209.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-03",
+   "sku": "SF-BLU-055",
    "situacao": "ativa"
   }
  }

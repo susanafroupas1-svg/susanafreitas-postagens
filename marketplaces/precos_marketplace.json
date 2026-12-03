@@ -1010,6 +1010,54 @@
    }
   },
   {
+   "sku": "SF-BLU-054",
+   "nome": "Camisa com Renda na Barra",
+   "categoria": "Blusas",
+   "preco_site": 349.9,
+   "mercadolivre": {
+    "preco": 427.9,
+    "taxa_rs": 77.21,
+    "liquido": 350.69,
+    "acrescimo_pct": 22.3
+   },
+   "magalu": {
+    "preco": 438.9,
+    "taxa_rs": 88.89,
+    "liquido": 350.01,
+    "acrescimo_pct": 25.4
+   },
+   "shopee": {
+    "preco": 437.9,
+    "taxa_rs": 87.31,
+    "liquido": 350.59,
+    "acrescimo_pct": 25.2
+   }
+  },
+  {
+   "sku": "SF-BLU-055",
+   "nome": "Blusa Lenço com Lastex Costas",
+   "categoria": "Blusas",
+   "preco_site": 209.9,
+   "mercadolivre": {
+    "preco": 260.9,
+    "taxa_rs": 50.49,
+    "liquido": 210.41,
+    "acrescimo_pct": 24.3
+   },
+   "magalu": {
+    "preco": 266.9,
+    "taxa_rs": 56.21,
+    "liquido": 210.69,
+    "acrescimo_pct": 27.2
+   },
+   "shopee": {
+    "preco": 274.9,
+    "taxa_rs": 64.49,
+    "liquido": 210.41,
+    "acrescimo_pct": 31.0
+   }
+  },
+  {
    "sku": "SF-CAL-001",
    "nome": "Calça Barrel Alta Lue",
    "categoria": "Calças",
