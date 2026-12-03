@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T00:36:35Z",
+ "atualizado_em": "2026-12-03T00:37:40Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1162,6 +1162,28 @@
    "selo": false,
    "cadastro": "2026-12-03",
    "sku": "SF-SAI-007",
+   "situacao": "ativa"
+  },
+  "1796258202462-7irs5inb0": {
+   "nome": "Vestido Babados Helen",
+   "categoria": "Vestidos",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796258202462-7irs5inb0.jpg",
+   "preco_por": 379.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-03",
+   "sku": "SF-VES-027",
+   "situacao": "ativa"
+  },
+  "1796258225360-hak8oqx14": {
+   "nome": "Vestido Midi com Detalhe Busto",
+   "categoria": "Vestidos",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796258225360-hak8oqx14.jpg",
+   "preco_por": 489.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-03",
+   "sku": "SF-VES-028",
    "situacao": "ativa"
   }
  }

@@ -1733,6 +1733,23 @@
   "status": "pronto"
  },
  {
+  "id": "2026-12-04_1710_story_novo_SF-VES-027",
+  "data": "2026-12-04",
+  "hora_local": "17:10",
+  "publicar_em_utc": "2026-12-04T20:10:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-027"
+  ],
+  "titulo": "Novidade: Vestido Babados Helen",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-027.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
   "id": "2026-12-04_1830_story_131",
   "data": "2026-12-04",
   "hora_local": "18:30",
@@ -1745,6 +1762,23 @@
   "titulo": "Story: Saia Cargo",
   "arquivos": [
    "instagram/midia/stories/SF-SAI-004.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-04_1940_story_novo_SF-VES-028",
+  "data": "2026-12-04",
+  "hora_local": "19:40",
+  "publicar_em_utc": "2026-12-04T22:40:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-028"
+  ],
+  "titulo": "Novidade: Vestido Midi com Detalhe Busto",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-028.jpg"
   ],
   "legenda": "",
   "status": "pronto"
@@ -1781,6 +1815,23 @@
    "instagram/midia/stories/SF-CAL-012.jpg"
   ],
   "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-04_2110_feed_novo_SF-VES-028",
+  "data": "2026-12-04",
+  "hora_local": "21:10",
+  "publicar_em_utc": "2026-12-05T00:10:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-VES-028"
+  ],
+  "titulo": "Novidade: Vestido Midi com Detalhe Busto",
+  "arquivos": [
+   "instagram/midia/feed/SF-VES-028.jpg"
+  ],
+  "legenda": "Vestido Midi com Detalhe Busto ✨\n\nR$ 489,90 ou em até 3x sem juros.\n\nUm vestido para chegar bem em qualquer ocasião.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#vestidofeminino #vestidoselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
   "status": "pronto"
  },
  {

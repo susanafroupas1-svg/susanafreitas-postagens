@@ -2040,6 +2040,54 @@
     "liquido": 400.47,
     "acrescimo_pct": 24.0
    }
+  },
+  {
+   "sku": "SF-VES-027",
+   "nome": "Vestido Babados Helen",
+   "categoria": "Vestidos",
+   "preco_site": 379.9,
+   "mercadolivre": {
+    "preco": 462.9,
+    "taxa_rs": 82.81,
+    "liquido": 380.09,
+    "acrescimo_pct": 21.8
+   },
+   "magalu": {
+    "preco": 475.9,
+    "taxa_rs": 95.92,
+    "liquido": 379.98,
+    "acrescimo_pct": 25.3
+   },
+   "shopee": {
+    "preco": 472.9,
+    "taxa_rs": 92.21,
+    "liquido": 380.69,
+    "acrescimo_pct": 24.5
+   }
+  },
+  {
+   "sku": "SF-VES-028",
+   "nome": "Vestido Midi com Detalhe Busto",
+   "categoria": "Vestidos",
+   "preco_site": 489.9,
+   "mercadolivre": {
+    "preco": 593.9,
+    "taxa_rs": 103.77,
+    "liquido": 490.13,
+    "acrescimo_pct": 21.2
+   },
+   "magalu": {
+    "preco": 611.9,
+    "taxa_rs": 121.76,
+    "liquido": 490.14,
+    "acrescimo_pct": 24.9
+   },
+   "shopee": {
+    "preco": 599.9,
+    "taxa_rs": 109.99,
+    "liquido": 489.91,
+    "acrescimo_pct": 22.5
+   }
   }
  ]
 }
