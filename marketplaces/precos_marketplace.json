@@ -722,6 +722,54 @@
    }
   },
   {
+   "sku": "SF-BLU-040",
+   "nome": "Regata Fresh",
+   "categoria": "Blusas",
+   "preco_site": 119.9,
+   "mercadolivre": {
+    "preco": 153.9,
+    "taxa_rs": 33.37,
+    "liquido": 120.53,
+    "acrescimo_pct": 28.4
+   },
+   "magalu": {
+    "preco": 154.9,
+    "taxa_rs": 34.93,
+    "liquido": 119.97,
+    "acrescimo_pct": 29.2
+   },
+   "shopee": {
+    "preco": 162.9,
+    "taxa_rs": 42.81,
+    "liquido": 120.09,
+    "acrescimo_pct": 35.9
+   }
+  },
+  {
+   "sku": "SF-BLU-041",
+   "nome": "Regata Peplum",
+   "categoria": "Blusas",
+   "preco_site": 159.9,
+   "mercadolivre": {
+    "preco": 200.9,
+    "taxa_rs": 40.89,
+    "liquido": 160.01,
+    "acrescimo_pct": 25.6
+   },
+   "magalu": {
+    "preco": 204.9,
+    "taxa_rs": 44.43,
+    "liquido": 160.47,
+    "acrescimo_pct": 28.1
+   },
+   "shopee": {
+    "preco": 216.9,
+    "taxa_rs": 56.37,
+    "liquido": 160.53,
+    "acrescimo_pct": 35.6
+   }
+  },
+  {
    "sku": "SF-CAL-001",
    "nome": "Calça Barrel Alta Lue",
    "categoria": "Calças",

@@ -1434,6 +1434,23 @@
   "status": "pronto"
  },
  {
+  "id": "2026-12-03_1440_story_novo_SF-BLU-040",
+  "data": "2026-12-03",
+  "hora_local": "14:40",
+  "publicar_em_utc": "2026-12-03T17:40:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-040"
+  ],
+  "titulo": "Novidade: Regata Fresh",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-040.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
   "id": "2026-12-03_1600_story_124",
   "data": "2026-12-03",
   "hora_local": "16:00",
@@ -1446,6 +1463,23 @@
   "titulo": "Story: Vestido Midi com Recorte Busto",
   "arquivos": [
    "instagram/midia/stories/SF-VES-015.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-03_1710_story_novo_SF-BLU-041",
+  "data": "2026-12-03",
+  "hora_local": "17:10",
+  "publicar_em_utc": "2026-12-03T20:10:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-041"
+  ],
+  "titulo": "Novidade: Regata Peplum",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-041.jpg"
   ],
   "legenda": "",
   "status": "pronto"

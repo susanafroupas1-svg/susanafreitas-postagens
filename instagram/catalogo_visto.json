@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T00:31:14Z",
+ "atualizado_em": "2026-12-03T00:32:19Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1083,6 +1083,28 @@
    "selo": false,
    "cadastro": "2026-12-03",
    "sku": "SF-BLU-039",
+   "situacao": "ativa"
+  },
+  "1796257893003-r110n4gvu": {
+   "nome": "Regata Fresh",
+   "categoria": "Blusas",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796257893003-r110n4gvu.jpg",
+   "preco_por": 119.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-03",
+   "sku": "SF-BLU-040",
+   "situacao": "ativa"
+  },
+  "1796257914389-vbutzgpw4": {
+   "nome": "Regata Peplum",
+   "categoria": "Blusas",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796257914389-vbutzgpw4.jpg",
+   "preco_por": 159.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-03",
+   "sku": "SF-BLU-041",
    "situacao": "ativa"
   }
  }
