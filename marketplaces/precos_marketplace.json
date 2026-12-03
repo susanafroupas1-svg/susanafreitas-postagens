@@ -866,6 +866,30 @@
    }
   },
   {
+   "sku": "SF-BLU-048",
+   "nome": "Blusa Isy Marinho",
+   "categoria": "Blusas",
+   "preco_site": 149.9,
+   "mercadolivre": {
+    "preco": 188.9,
+    "taxa_rs": 38.97,
+    "liquido": 149.93,
+    "acrescimo_pct": 26.0
+   },
+   "magalu": {
+    "preco": 191.9,
+    "taxa_rs": 41.96,
+    "liquido": 149.94,
+    "acrescimo_pct": 28.0
+   },
+   "shopee": {
+    "preco": 197.9,
+    "taxa_rs": 47.71,
+    "liquido": 150.19,
+    "acrescimo_pct": 32.0
+   }
+  },
+  {
    "sku": "SF-CAL-001",
    "nome": "Calça Barrel Alta Lue",
    "categoria": "Calças",
@@ -1319,6 +1343,30 @@
     "taxa_rs": 163.61,
     "liquido": 819.29,
     "acrescimo_pct": 20.0
+   }
+  },
+  {
+   "sku": "SF-CJT-011",
+   "nome": "Conjunto Crystal",
+   "categoria": "Conjuntos & Coletes",
+   "preco_site": 349.9,
+   "mercadolivre": {
+    "preco": 427.9,
+    "taxa_rs": 77.21,
+    "liquido": 350.69,
+    "acrescimo_pct": 22.3
+   },
+   "magalu": {
+    "preco": 438.9,
+    "taxa_rs": 88.89,
+    "liquido": 350.01,
+    "acrescimo_pct": 25.4
+   },
+   "shopee": {
+    "preco": 437.9,
+    "taxa_rs": 87.31,
+    "liquido": 350.59,
+    "acrescimo_pct": 25.2
    }
   },
   {
@@ -2183,6 +2231,30 @@
     "taxa_rs": 88.85,
     "liquido": 360.05,
     "acrescimo_pct": 24.7
+   }
+  },
+  {
+   "sku": "SF-VES-030",
+   "nome": "Vestido Jaqueline",
+   "categoria": "Vestidos",
+   "preco_site": 298.9,
+   "mercadolivre": {
+    "preco": 366.9,
+    "taxa_rs": 67.45,
+    "liquido": 299.45,
+    "acrescimo_pct": 22.8
+   },
+   "magalu": {
+    "preco": 375.9,
+    "taxa_rs": 76.92,
+    "liquido": 298.98,
+    "acrescimo_pct": 25.8
+   },
+   "shopee": {
+    "preco": 377.9,
+    "taxa_rs": 78.91,
+    "liquido": 298.99,
+    "acrescimo_pct": 26.4
    }
   }
  ]

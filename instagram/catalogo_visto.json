@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T00:49:28Z",
+ "atualizado_em": "2026-12-03T00:50:36Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1228,6 +1228,39 @@
    "selo": false,
    "cadastro": "2026-12-03",
    "sku": "SF-BLU-047",
+   "situacao": "ativa"
+  },
+  "1796258978286-rie5wtuto": {
+   "nome": "Blusa Isy Marinho",
+   "categoria": "Blusas",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796258978286-rie5wtuto.jpg",
+   "preco_por": 149.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-03",
+   "sku": "SF-BLU-048",
+   "situacao": "ativa"
+  },
+  "1796259002460-dz13y1bej": {
+   "nome": "Vestido Jaqueline",
+   "categoria": "Vestidos",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796259002460-dz13y1bej.jpg",
+   "preco_por": 298.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-03",
+   "sku": "SF-VES-030",
+   "situacao": "ativa"
+  },
+  "1796259028074-qsp0dqu3o": {
+   "nome": "Conjunto Crystal",
+   "categoria": "Conjuntos & Coletes",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796259028074-qsp0dqu3o.jpg",
+   "preco_por": 349.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-03",
+   "sku": "SF-CJT-011",
    "situacao": "ativa"
   }
  }
