@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T00:35:32Z",
+ "atualizado_em": "2026-12-03T00:36:35Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1151,6 +1151,17 @@
    "selo": false,
    "cadastro": "2026-12-03",
    "sku": "SF-BLU-044",
+   "situacao": "ativa"
+  },
+  "1796258178843-posh6ubzo": {
+   "nome": "Saia Enilda",
+   "categoria": "Saias",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796258178843-posh6ubzo.jpg",
+   "preco_por": 239.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-03",
+   "sku": "SF-SAI-007",
    "situacao": "ativa"
   }
  }
