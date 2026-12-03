@@ -770,6 +770,30 @@
    }
   },
   {
+   "sku": "SF-BLU-042",
+   "nome": "Blusa Angélica",
+   "categoria": "Blusas",
+   "preco_site": 149.9,
+   "mercadolivre": {
+    "preco": 188.9,
+    "taxa_rs": 38.97,
+    "liquido": 149.93,
+    "acrescimo_pct": 26.0
+   },
+   "magalu": {
+    "preco": 191.9,
+    "taxa_rs": 41.96,
+    "liquido": 149.94,
+    "acrescimo_pct": 28.0
+   },
+   "shopee": {
+    "preco": 197.9,
+    "taxa_rs": 47.71,
+    "liquido": 150.19,
+    "acrescimo_pct": 32.0
+   }
+  },
+  {
    "sku": "SF-CAL-001",
    "nome": "Calça Barrel Alta Lue",
    "categoria": "Calças",

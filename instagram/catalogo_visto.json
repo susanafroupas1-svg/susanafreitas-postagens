@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T00:32:19Z",
+ "atualizado_em": "2026-12-03T00:33:23Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1105,6 +1105,17 @@
    "selo": false,
    "cadastro": "2026-12-03",
    "sku": "SF-BLU-041",
+   "situacao": "ativa"
+  },
+  "1796257940105-tajc5wb6p": {
+   "nome": "Blusa Angélica",
+   "categoria": "Blusas",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796257940105-tajc5wb6p.jpg",
+   "preco_por": 149.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-03",
+   "sku": "SF-BLU-042",
    "situacao": "ativa"
   }
  }
