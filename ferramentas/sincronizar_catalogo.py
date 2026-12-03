@@ -5,7 +5,7 @@ leitura publica) com a ultima visao guardada em instagram/catalogo_visto.json:
 
   * peca que SAIU do site  -> itens ainda nao publicados dela na fila viram "cancelado" (nunca mais sao postados).
                               O que ja foi postado no Instagram nao e tocado.
-  * peca NOVA no site      -> baixa a foto, gera as artes (story e, se couber, feed) e coloca na fila nos proximos
+  * peca NOVA no site      -> (PRIORIDADE: por 14 dias suas artes ocupam os primeiros horarios de story e feed) baixa a foto, gera as artes (story e, se couber, feed) e coloca na fila nos proximos
                               horarios livres.
   * peca que VOLTOU (mesmo id) -> reativa e libera os itens cancelados por causa da saida.
 
@@ -208,6 +208,49 @@ def publicar_novas(novas, atual, visto, executar):
     return resumo
 
 
+# ---------------------------------------------------------------- prioridade das pecas novas
+DIAS_PRIORIDADE = 14          # peca recem-cadastrada no site tem prioridade na fila por este numero de dias
+MARGEM_MIN = 90               # nao mexe em itens que saem nos proximos N minutos (o robo pode estar publicando)
+
+
+def priorizar_novas(visto, executar):
+    """Pecas novas (cadastradas no site ha <= DIAS_PRIORIDADE dias) ocupam os PRIMEIROS horarios de story e de feed.
+
+    Remaneja so a ordem: o conjunto de horarios nao muda. Em cada tipo (story, feed) os itens ainda nao publicados
+    e sem status ficam em ordem 'pecas novas primeiro, o resto na ordem de antes'. Reels e carrosseis nao mudam.
+    Idempotente: pode rodar a cada ciclo. Roda sempre que `executar`, para valer em todo lote novo.
+    """
+    fila = ler_json(FILA, [])
+    status = ler_json(STATUS, {})
+    corte = (agora_utc() - dt.timedelta(days=DIAS_PRIORIDADE)).strftime("%Y-%m-%d")
+    novos = {v["sku"] for v in visto["pecas"].values()
+             if v.get("situacao", "ativa") == "ativa" and not v.get("pendente") and (v.get("cadastro") or "") >= corte}
+    limite = (agora_utc() + dt.timedelta(minutes=MARGEM_MIN)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    movidos = 0
+    for tipo in ("story", "feed"):
+        livres = [it for it in fila if it["tipo"] == tipo and it["id"] not in status
+                  and it.get("status", "pronto") == "pronto" and it["publicar_em_utc"] > limite]
+        livres.sort(key=lambda it: (it["data"], it["hora_local"]))
+        slots = [(it["data"], it["hora_local"], it["publicar_em_utc"]) for it in livres]
+        ordem = [it for it in livres if it["skus"] and all(sk in novos for sk in it["skus"])] +                 [it for it in livres if not (it["skus"] and all(sk in novos for sk in it["skus"]))]
+        for it, (d, h, u) in zip(ordem, slots):
+            if (it["data"], it["hora_local"]) != (d, h):
+                it.update(data=d, hora_local=h, publicar_em_utc=u)
+                movidos += 1
+    for it in fila:      # o id comeca com data e hora: mantem coerente com o horario novo
+        partes = it["id"].split("_", 2)
+        if len(partes) == 3 and it["id"] not in status:
+            novo = f"{it['data']}_{it['hora_local'].replace(':', '')}_{partes[2]}"
+            if novo != it["id"]:
+                it["id"] = novo
+    ids = [it["id"] for it in fila]
+    assert len(ids) == len(set(ids)), "ids duplicados apos priorizar; nada gravado"
+    if executar and movidos:
+        fila.sort(key=lambda it: (it["data"], it["hora_local"], it["tipo"]))
+        gravar_json(FILA, fila)
+    return movidos
+
+
 # ---------------------------------------------------------------- comandos
 def inicializar():
     mestre = base.carregar()
@@ -247,6 +290,7 @@ def main():
     ap.add_argument("--executar", action="store_true", help="aplica as mudancas (sem isto e so simulacao)")
     ap.add_argument("--inicializar", action="store_true")
     ap.add_argument("--atualizar-mestre", action="store_true")
+    ap.add_argument("--priorizar", action="store_true", help="so remaneja a fila: pecas novas primeiro (ja roda dentro de --executar)")
     ap.add_argument("--forcar-remocoes", action="store_true", help="ignora o teto de remocoes por rodada")
     a = ap.parse_args()
     if a.inicializar:
@@ -254,6 +298,10 @@ def main():
     if a.atualizar_mestre:
         return atualizar_mestre()
 
+    if a.priorizar:
+        visto = ler_json(VISTO, None) or sys.exit("sem catalogo_visto.json")
+        print(f"{priorizar_novas(visto, True)} item(ns) remanejado(s) para dar prioridade as pecas novas")
+        return 0
     visto = ler_json(VISTO, None)
     if not visto:
         print("AVISO: instagram/catalogo_visto.json nao existe; rode --inicializar uma vez. Nada feito.")
@@ -311,6 +359,9 @@ def main():
     if a.executar:
         visto["atualizado_em"] = agora_utc().strftime("%Y-%m-%dT%H:%M:%SZ")
         gravar_json(VISTO, visto)
+        n = priorizar_novas(visto, True)
+        if n:
+            print(f"  PRIORIDADE: {n} item(ns) remanejado(s) para as pecas novas irem primeiro")
     return 0
 
 

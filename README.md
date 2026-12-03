@@ -56,3 +56,6 @@ Antes de cada publicação, `ferramentas/sincronizar_catalogo.py` (chamado pelo 
 - `calendario.py` ignora peças removidas ao gerar novos dias.
 - Teste sem alterar nada: `python -I -X utf8 ferramentas/sincronizar_catalogo.py` (precisa de `SUPABASE_URL` e `SUPABASE_ANON_KEY` no ambiente).
 - No GitHub: criar os secrets `SUPABASE_URL` e `SUPABASE_ANON_KEY` (os mesmos valores públicos que o site usa).
+
+## Prioridade das peças novas
+`sincronizar_catalogo.py` (roda a cada ciclo) mantém as peças cadastradas no site nos últimos 14 dias (`DIAS_PRIORIDADE`) nos primeiros horários de story e de feed: só a ordem muda, o conjunto de horários é o mesmo. Reels e carrosséis não mudam, e itens que saem nos próximos 90 min ou que já têm status não são movidos. Vale para todo lote novo. Para remanejar na hora: `python -I -X utf8 ferramentas/sincronizar_catalogo.py --priorizar`.
