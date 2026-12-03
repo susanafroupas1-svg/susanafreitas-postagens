@@ -818,6 +818,54 @@
    }
   },
   {
+   "sku": "SF-BLU-046",
+   "nome": "Blusa Leoní Rosa",
+   "categoria": "Blusas",
+   "preco_site": 119.9,
+   "mercadolivre": {
+    "preco": 153.9,
+    "taxa_rs": 33.37,
+    "liquido": 120.53,
+    "acrescimo_pct": 28.4
+   },
+   "magalu": {
+    "preco": 154.9,
+    "taxa_rs": 34.93,
+    "liquido": 119.97,
+    "acrescimo_pct": 29.2
+   },
+   "shopee": {
+    "preco": 162.9,
+    "taxa_rs": 42.81,
+    "liquido": 120.09,
+    "acrescimo_pct": 35.9
+   }
+  },
+  {
+   "sku": "SF-BLU-047",
+   "nome": "Blusa Helina Areia",
+   "categoria": "Blusas",
+   "preco_site": 99.9,
+   "mercadolivre": {
+    "preco": 129.9,
+    "taxa_rs": 29.53,
+    "liquido": 100.37,
+    "acrescimo_pct": 30.0
+   },
+   "magalu": {
+    "preco": 130.9,
+    "taxa_rs": 30.37,
+    "liquido": 100.53,
+    "acrescimo_pct": 31.0
+   },
+   "shopee": {
+    "preco": 139.9,
+    "taxa_rs": 39.59,
+    "liquido": 100.31,
+    "acrescimo_pct": 40.0
+   }
+  },
+  {
    "sku": "SF-CAL-001",
    "nome": "Calça Barrel Alta Lue",
    "categoria": "Calças",

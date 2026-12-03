@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T00:48:23Z",
+ "atualizado_em": "2026-12-03T00:49:28Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1206,6 +1206,28 @@
    "selo": false,
    "cadastro": "2026-12-03",
    "sku": "SF-BLU-045",
+   "situacao": "ativa"
+  },
+  "1796258932071-zfenst82f": {
+   "nome": "Blusa Leoní Rosa",
+   "categoria": "Blusas",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796258932071-zfenst82f.jpg",
+   "preco_por": 119.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-03",
+   "sku": "SF-BLU-046",
+   "situacao": "ativa"
+  },
+  "1796258955153-8otzi40a0": {
+   "nome": "Blusa Helina Areia",
+   "categoria": "Blusas",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796258955153-8otzi40a0.jpg",
+   "preco_por": 99.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-03",
+   "sku": "SF-BLU-047",
    "situacao": "ativa"
   }
  }
