@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T22:37:52Z",
+ "atualizado_em": "2026-12-03T22:38:59Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1316,6 +1316,28 @@
    "selo": false,
    "cadastro": "2026-12-03",
    "sku": "SF-BLU-051",
+   "situacao": "ativa"
+  },
+  "1796337488379-x96ezeb2b": {
+   "nome": "Blusa Batinha Amarração Alças Branca",
+   "categoria": "Blusas",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796337488379-x96ezeb2b.jpg",
+   "preco_por": 259.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-03",
+   "sku": "SF-BLU-052",
+   "situacao": "ativa"
+  },
+  "1796337519714-0jfsgm7tp": {
+   "nome": "Blusa Mangas Bufantes",
+   "categoria": "Blusas",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796337519714-0jfsgm7tp.jpg",
+   "preco_por": 419.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-03",
+   "sku": "SF-BLU-053",
    "situacao": "ativa"
   }
  }

@@ -962,6 +962,54 @@
    }
   },
   {
+   "sku": "SF-BLU-052",
+   "nome": "Blusa Batinha Amarração Alças Branca",
+   "categoria": "Blusas",
+   "preco_site": 259.9,
+   "mercadolivre": {
+    "preco": 319.9,
+    "taxa_rs": 59.93,
+    "liquido": 259.97,
+    "acrescimo_pct": 23.1
+   },
+   "magalu": {
+    "preco": 327.9,
+    "taxa_rs": 67.8,
+    "liquido": 260.1,
+    "acrescimo_pct": 26.2
+   },
+   "shopee": {
+    "preco": 332.9,
+    "taxa_rs": 72.61,
+    "liquido": 260.29,
+    "acrescimo_pct": 28.1
+   }
+  },
+  {
+   "sku": "SF-BLU-053",
+   "nome": "Blusa Mangas Bufantes",
+   "categoria": "Blusas",
+   "preco_site": 419.9,
+   "mercadolivre": {
+    "preco": 510.9,
+    "taxa_rs": 90.49,
+    "liquido": 420.41,
+    "acrescimo_pct": 21.7
+   },
+   "magalu": {
+    "preco": 525.9,
+    "taxa_rs": 105.42,
+    "liquido": 420.48,
+    "acrescimo_pct": 25.2
+   },
+   "shopee": {
+    "preco": 518.9,
+    "taxa_rs": 98.65,
+    "liquido": 420.25,
+    "acrescimo_pct": 23.6
+   }
+  },
+  {
    "sku": "SF-CAL-001",
    "nome": "Calça Barrel Alta Lue",
    "categoria": "Calças",
