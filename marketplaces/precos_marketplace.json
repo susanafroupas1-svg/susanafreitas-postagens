@@ -1418,6 +1418,30 @@
    }
   },
   {
+   "sku": "SF-CJT-012",
+   "nome": "Conjunto Candice Preto",
+   "categoria": "Conjuntos & Coletes",
+   "preco_site": 429.9,
+   "mercadolivre": {
+    "preco": 522.9,
+    "taxa_rs": 92.41,
+    "liquido": 430.49,
+    "acrescimo_pct": 21.6
+   },
+   "magalu": {
+    "preco": 537.9,
+    "taxa_rs": 107.7,
+    "liquido": 430.2,
+    "acrescimo_pct": 25.1
+   },
+   "shopee": {
+    "preco": 530.9,
+    "taxa_rs": 100.33,
+    "liquido": 430.57,
+    "acrescimo_pct": 23.5
+   }
+  },
+  {
    "sku": "SF-SAI-001",
    "nome": "Shorts Saia Detalhe Renda",
    "categoria": "Saias",

@@ -2430,6 +2430,23 @@
   "status": "pronto"
  },
  {
+  "id": "2026-12-07_1440_story_novo_SF-CJT-012",
+  "data": "2026-12-07",
+  "hora_local": "14:40",
+  "publicar_em_utc": "2026-12-07T17:40:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CJT-012"
+  ],
+  "titulo": "Novidade: Conjunto Candice Preto",
+  "arquivos": [
+   "instagram/midia/stories/SF-CJT-012.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
   "id": "2026-12-07_1600_story_148",
   "data": "2026-12-07",
   "hora_local": "16:00",

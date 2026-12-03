@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T01:02:06Z",
+ "atualizado_em": "2026-12-03T01:03:10Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1294,6 +1294,17 @@
    "selo": false,
    "cadastro": "2026-12-03",
    "sku": "SF-BLU-050",
+   "situacao": "ativa"
+  },
+  "1796259784766-myl0pdcpv": {
+   "nome": "Conjunto Candice Preto",
+   "categoria": "Conjuntos & Coletes",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796259784766-myl0pdcpv.jpg",
+   "preco_por": 429.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-03",
+   "sku": "SF-CJT-012",
    "situacao": "ativa"
   }
  }
