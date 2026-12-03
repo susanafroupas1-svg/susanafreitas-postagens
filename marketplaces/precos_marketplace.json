@@ -1346,6 +1346,30 @@
    }
   },
   {
+   "sku": "SF-SAI-006",
+   "nome": "Saia Babados",
+   "categoria": "Saias",
+   "preco_site": 239.9,
+   "mercadolivre": {
+    "preco": 296.9,
+    "taxa_rs": 56.25,
+    "liquido": 240.65,
+    "acrescimo_pct": 23.8
+   },
+   "magalu": {
+    "preco": 303.9,
+    "taxa_rs": 63.24,
+    "liquido": 240.66,
+    "acrescimo_pct": 26.7
+   },
+   "shopee": {
+    "preco": 309.9,
+    "taxa_rs": 69.39,
+    "liquido": 240.51,
+    "acrescimo_pct": 29.2
+   }
+  },
+  {
    "sku": "SF-TRI-001",
    "nome": "Tricô Keyla Chumbo",
    "categoria": "Tricôs",

@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T00:33:23Z",
+ "atualizado_em": "2026-12-03T00:34:27Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1116,6 +1116,17 @@
    "selo": false,
    "cadastro": "2026-12-03",
    "sku": "SF-BLU-042",
+   "situacao": "ativa"
+  },
+  "1796258005898-40lyyj9s4": {
+   "nome": "Saia Babados",
+   "categoria": "Saias",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796258005898-40lyyj9s4.jpg",
+   "preco_por": 239.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-03",
+   "sku": "SF-SAI-006",
    "situacao": "ativa"
   }
  }

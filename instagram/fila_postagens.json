@@ -1563,6 +1563,23 @@
   "status": "pronto"
  },
  {
+  "id": "2026-12-03_2110_story_novo_SF-SAI-006",
+  "data": "2026-12-03",
+  "hora_local": "21:10",
+  "publicar_em_utc": "2026-12-04T00:10:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-SAI-006"
+  ],
+  "titulo": "Novidade: Saia Babados",
+  "arquivos": [
+   "instagram/midia/stories/SF-SAI-006.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
   "id": "2026-12-04_0830_story_127",
   "data": "2026-12-04",
   "hora_local": "08:30",
