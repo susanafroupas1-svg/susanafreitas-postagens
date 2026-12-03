@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T00:13:35Z",
+ "atualizado_em": "2026-12-03T00:14:39Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1061,6 +1061,17 @@
    "preco_de": null,
    "selo": false,
    "cadastro": "2026-11-10",
+   "situacao": "ativa"
+  },
+  "1796256835514-adqup51l2": {
+   "nome": "Blusa Lisete Off-White",
+   "categoria": "Blusas",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796256835514-adqup51l2.jpg",
+   "preco_por": 109.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-03",
+   "sku": "SF-BLU-038",
    "situacao": "ativa"
   }
  }
