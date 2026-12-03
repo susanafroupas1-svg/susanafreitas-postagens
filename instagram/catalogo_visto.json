@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T22:36:47Z",
+ "atualizado_em": "2026-12-03T22:37:52Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1305,6 +1305,17 @@
    "selo": false,
    "cadastro": "2026-12-03",
    "sku": "SF-CJT-012",
+   "situacao": "ativa"
+  },
+  "1796337448790-uolp8j233": {
+   "nome": "Blusa Batinha Amarração Alças Poá",
+   "categoria": "Blusas",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796337448790-uolp8j233.jpg",
+   "preco_por": 259.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-03",
+   "sku": "SF-BLU-051",
    "situacao": "ativa"
   }
  }

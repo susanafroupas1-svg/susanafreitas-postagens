@@ -938,6 +938,30 @@
    }
   },
   {
+   "sku": "SF-BLU-051",
+   "nome": "Blusa Batinha Amarração Alças Poá",
+   "categoria": "Blusas",
+   "preco_site": 259.9,
+   "mercadolivre": {
+    "preco": 319.9,
+    "taxa_rs": 59.93,
+    "liquido": 259.97,
+    "acrescimo_pct": 23.1
+   },
+   "magalu": {
+    "preco": 327.9,
+    "taxa_rs": 67.8,
+    "liquido": 260.1,
+    "acrescimo_pct": 26.2
+   },
+   "shopee": {
+    "preco": 332.9,
+    "taxa_rs": 72.61,
+    "liquido": 260.29,
+    "acrescimo_pct": 28.1
+   }
+  },
+  {
    "sku": "SF-CAL-001",
    "nome": "Calça Barrel Alta Lue",
    "categoria": "Calças",

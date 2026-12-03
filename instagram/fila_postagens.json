@@ -1903,20 +1903,20 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-05_1240_feed_020",
+  "id": "2026-12-05_1240_feed_novo_SF-BLU-051",
   "data": "2026-12-05",
   "hora_local": "12:40",
   "publicar_em_utc": "2026-12-05T15:40:00Z",
   "plataforma": "instagram",
   "tipo": "feed",
   "skus": [
-   "SF-TRI-003"
+   "SF-BLU-051"
   ],
-  "titulo": "Peça: Tricot Stripe",
+  "titulo": "Novidade: Blusa Batinha Amarração Alças Poá",
   "arquivos": [
-   "instagram/midia/feed/SF-TRI-003.jpg"
+   "instagram/midia/feed/SF-BLU-051.jpg"
   ],
-  "legenda": "Novidade no nosso catálogo: Tricot Stripe 🤍\n\nR$ 259,90 ou em até 3x sem juros.\n\nTricô com elegância.\n\nProve no conforto da sua casa, em Franca/SP. Agende pelo WhatsApp (16) 99378-9775. Catálogo completo: susanafreitasstore.com.br (link na bio). ✨\n\n#tricot #modainverno #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "legenda": "Blusa Batinha Amarração Alças Poá ✨\n\nR$ 259,90 ou em até 3x sem juros.\n\nA peça que muda o look inteiro.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#blusafeminina #blusaselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
   "status": "pronto"
  },
  {
@@ -1954,10 +1954,27 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-05_1440_story_124",
+  "id": "2026-12-05_1440_story_novo_SF-BLU-051",
   "data": "2026-12-05",
   "hora_local": "14:40",
   "publicar_em_utc": "2026-12-05T17:40:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-051"
+  ],
+  "titulo": "Novidade: Blusa Batinha Amarração Alças Poá",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-051.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-05_1600_story_124",
+  "data": "2026-12-05",
+  "hora_local": "16:00",
+  "publicar_em_utc": "2026-12-05T19:00:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -1971,10 +1988,27 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-05_1600_story_125",
+  "id": "2026-12-05_1710_feed_020",
   "data": "2026-12-05",
-  "hora_local": "16:00",
-  "publicar_em_utc": "2026-12-05T19:00:00Z",
+  "hora_local": "17:10",
+  "publicar_em_utc": "2026-12-05T20:10:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-TRI-003"
+  ],
+  "titulo": "Peça: Tricot Stripe",
+  "arquivos": [
+   "instagram/midia/feed/SF-TRI-003.jpg"
+  ],
+  "legenda": "Novidade no nosso catálogo: Tricot Stripe 🤍\n\nR$ 259,90 ou em até 3x sem juros.\n\nTricô com elegância.\n\nProve no conforto da sua casa, em Franca/SP. Agende pelo WhatsApp (16) 99378-9775. Catálogo completo: susanafreitasstore.com.br (link na bio). ✨\n\n#tricot #modainverno #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-05_1830_story_125",
+  "data": "2026-12-05",
+  "hora_local": "18:30",
+  "publicar_em_utc": "2026-12-05T21:30:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -1988,27 +2022,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-05_1710_feed_023",
+  "id": "2026-12-05_1940_story_126",
   "data": "2026-12-05",
-  "hora_local": "17:10",
-  "publicar_em_utc": "2026-12-05T20:10:00Z",
-  "plataforma": "instagram",
-  "tipo": "feed",
-  "skus": [
-   "SF-VES-022"
-  ],
-  "titulo": "Peça: Vestido Isis Vermelho",
-  "arquivos": [
-   "instagram/midia/feed/SF-VES-022.jpg"
-  ],
-  "legenda": "Vestido Isis Vermelho ✨\n\nR$ 199,90 ou em até 3x sem juros.\n\nUm vestido para chegar bem em qualquer ocasião.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#vestidofeminino #vestidoselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
-  "status": "pronto"
- },
- {
-  "id": "2026-12-05_1830_story_126",
-  "data": "2026-12-05",
-  "hora_local": "18:30",
-  "publicar_em_utc": "2026-12-05T21:30:00Z",
+  "hora_local": "19:40",
+  "publicar_em_utc": "2026-12-05T22:40:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2022,10 +2039,27 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-05_1940_story_129",
+  "id": "2026-12-05_2000_feed_023",
   "data": "2026-12-05",
-  "hora_local": "19:40",
-  "publicar_em_utc": "2026-12-05T22:40:00Z",
+  "hora_local": "20:00",
+  "publicar_em_utc": "2026-12-05T23:00:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-VES-022"
+  ],
+  "titulo": "Peça: Vestido Isis Vermelho",
+  "arquivos": [
+   "instagram/midia/feed/SF-VES-022.jpg"
+  ],
+  "legenda": "Vestido Isis Vermelho ✨\n\nR$ 199,90 ou em até 3x sem juros.\n\nUm vestido para chegar bem em qualquer ocasião.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#vestidofeminino #vestidoselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-05_2045_story_129",
+  "data": "2026-12-05",
+  "hora_local": "20:45",
+  "publicar_em_utc": "2026-12-05T23:45:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2039,10 +2073,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-05_2000_feed_022",
+  "id": "2026-12-05_2110_feed_022",
   "data": "2026-12-05",
-  "hora_local": "20:00",
-  "publicar_em_utc": "2026-12-05T23:00:00Z",
+  "hora_local": "21:10",
+  "publicar_em_utc": "2026-12-06T00:10:00Z",
   "plataforma": "instagram",
   "tipo": "feed",
   "skus": [
@@ -2056,10 +2090,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-05_2045_story_130",
-  "data": "2026-12-05",
-  "hora_local": "20:45",
-  "publicar_em_utc": "2026-12-05T23:45:00Z",
+  "id": "2026-12-06_0830_story_130",
+  "data": "2026-12-06",
+  "hora_local": "08:30",
+  "publicar_em_utc": "2026-12-06T11:30:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2073,27 +2107,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-05_2110_feed_026",
-  "data": "2026-12-05",
-  "hora_local": "21:10",
-  "publicar_em_utc": "2026-12-06T00:10:00Z",
-  "plataforma": "instagram",
-  "tipo": "feed",
-  "skus": [
-   "SF-BLU-027"
-  ],
-  "titulo": "Peça: Polo Listrada Gola Tricoline",
-  "arquivos": [
-   "instagram/midia/feed/SF-BLU-027.jpg"
-  ],
-  "legenda": "Polo Listrada Gola Tricoline, uma escolha da nossa curadoria ✨\n\nR$ 229,90 ou em até 3x sem juros.\n\nUma escolha pensada para você.\n\nGostou? Chame no WhatsApp (16) 99378-9775 e a gente leva a peça até você. Mais opções em susanafreitasstore.com.br (link na bio). 🤍\n\n#polofeminina #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
-  "status": "pronto"
- },
- {
-  "id": "2026-12-06_0830_story_131",
+  "id": "2026-12-06_0940_story_131",
   "data": "2026-12-06",
-  "hora_local": "08:30",
-  "publicar_em_utc": "2026-12-06T11:30:00Z",
+  "hora_local": "09:40",
+  "publicar_em_utc": "2026-12-06T12:40:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2107,10 +2124,27 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-06_0940_story_132",
+  "id": "2026-12-06_1030_feed_026",
   "data": "2026-12-06",
-  "hora_local": "09:40",
-  "publicar_em_utc": "2026-12-06T12:40:00Z",
+  "hora_local": "10:30",
+  "publicar_em_utc": "2026-12-06T13:30:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-BLU-027"
+  ],
+  "titulo": "Peça: Polo Listrada Gola Tricoline",
+  "arquivos": [
+   "instagram/midia/feed/SF-BLU-027.jpg"
+  ],
+  "legenda": "Polo Listrada Gola Tricoline, uma escolha da nossa curadoria ✨\n\nR$ 229,90 ou em até 3x sem juros.\n\nUma escolha pensada para você.\n\nGostou? Chame no WhatsApp (16) 99378-9775 e a gente leva a peça até você. Mais opções em susanafreitasstore.com.br (link na bio). 🤍\n\n#polofeminina #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-06_1100_story_132",
+  "data": "2026-12-06",
+  "hora_local": "11:00",
+  "publicar_em_utc": "2026-12-06T14:00:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2124,10 +2158,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-06_1030_feed_025",
+  "id": "2026-12-06_1240_feed_025",
   "data": "2026-12-06",
-  "hora_local": "10:30",
-  "publicar_em_utc": "2026-12-06T13:30:00Z",
+  "hora_local": "12:40",
+  "publicar_em_utc": "2026-12-06T15:40:00Z",
   "plataforma": "instagram",
   "tipo": "feed",
   "skus": [
@@ -2141,10 +2175,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-06_1100_story_133",
+  "id": "2026-12-06_1330_story_133",
   "data": "2026-12-06",
-  "hora_local": "11:00",
-  "publicar_em_utc": "2026-12-06T14:00:00Z",
+  "hora_local": "13:30",
+  "publicar_em_utc": "2026-12-06T16:30:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2158,27 +2192,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-06_1240_feed_028",
+  "id": "2026-12-06_1440_story_134",
   "data": "2026-12-06",
-  "hora_local": "12:40",
-  "publicar_em_utc": "2026-12-06T15:40:00Z",
-  "plataforma": "instagram",
-  "tipo": "feed",
-  "skus": [
-   "SF-VES-001"
-  ],
-  "titulo": "Destaque: Vestido Anya",
-  "arquivos": [
-   "instagram/midia/feed/SF-VES-001.jpg"
-  ],
-  "legenda": "Vestido Anya ✨\n\nR$ 189,90 ou em até 3x sem juros.\n\nUm vestido para chegar bem em qualquer ocasião.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#vestidofeminino #vestidoselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
-  "status": "pronto"
- },
- {
-  "id": "2026-12-06_1330_story_134",
-  "data": "2026-12-06",
-  "hora_local": "13:30",
-  "publicar_em_utc": "2026-12-06T16:30:00Z",
+  "hora_local": "14:40",
+  "publicar_em_utc": "2026-12-06T17:40:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2192,10 +2209,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-06_1440_story_135",
+  "id": "2026-12-06_1600_story_135",
   "data": "2026-12-06",
-  "hora_local": "14:40",
-  "publicar_em_utc": "2026-12-06T17:40:00Z",
+  "hora_local": "16:00",
+  "publicar_em_utc": "2026-12-06T19:00:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2209,10 +2226,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-06_1600_story_136",
+  "id": "2026-12-06_1710_story_136",
   "data": "2026-12-06",
-  "hora_local": "16:00",
-  "publicar_em_utc": "2026-12-06T19:00:00Z",
+  "hora_local": "17:10",
+  "publicar_em_utc": "2026-12-06T20:10:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2226,10 +2243,27 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-06_1710_story_137",
+  "id": "2026-12-06_1800_feed_028",
   "data": "2026-12-06",
-  "hora_local": "17:10",
-  "publicar_em_utc": "2026-12-06T20:10:00Z",
+  "hora_local": "18:00",
+  "publicar_em_utc": "2026-12-06T21:00:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-VES-001"
+  ],
+  "titulo": "Destaque: Vestido Anya",
+  "arquivos": [
+   "instagram/midia/feed/SF-VES-001.jpg"
+  ],
+  "legenda": "Vestido Anya ✨\n\nR$ 189,90 ou em até 3x sem juros.\n\nUm vestido para chegar bem em qualquer ocasião.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#vestidofeminino #vestidoselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-06_1830_story_137",
+  "data": "2026-12-06",
+  "hora_local": "18:30",
+  "publicar_em_utc": "2026-12-06T21:30:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2243,27 +2277,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-06_1800_feed_029",
+  "id": "2026-12-06_1940_story_138",
   "data": "2026-12-06",
-  "hora_local": "18:00",
-  "publicar_em_utc": "2026-12-06T21:00:00Z",
-  "plataforma": "instagram",
-  "tipo": "feed",
-  "skus": [
-   "SF-CAL-002"
-  ],
-  "titulo": "Peça: Calça Alfaiataria Risca de Giz",
-  "arquivos": [
-   "instagram/midia/feed/SF-CAL-002.jpg"
-  ],
-  "legenda": "Novidade no nosso catálogo: Calça Alfaiataria Risca de Giz 🤍\n\nR$ 319,90 ou em até 3x sem juros.\n\nUma base de look que rende combinações.\n\nProve no conforto da sua casa, em Franca/SP. Agende pelo WhatsApp (16) 99378-9775. Catálogo completo: susanafreitasstore.com.br (link na bio). ✨\n\n#calcafeminina #calcas #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
-  "status": "pronto"
- },
- {
-  "id": "2026-12-06_1830_story_138",
-  "data": "2026-12-06",
-  "hora_local": "18:30",
-  "publicar_em_utc": "2026-12-06T21:30:00Z",
+  "hora_local": "19:40",
+  "publicar_em_utc": "2026-12-06T22:40:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2277,10 +2294,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-06_1940_story_139",
+  "id": "2026-12-06_2045_story_139",
   "data": "2026-12-06",
-  "hora_local": "19:40",
-  "publicar_em_utc": "2026-12-06T22:40:00Z",
+  "hora_local": "20:45",
+  "publicar_em_utc": "2026-12-06T23:45:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2294,10 +2311,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-06_2045_story_140",
+  "id": "2026-12-06_2110_story_140",
   "data": "2026-12-06",
-  "hora_local": "20:45",
-  "publicar_em_utc": "2026-12-06T23:45:00Z",
+  "hora_local": "21:10",
+  "publicar_em_utc": "2026-12-07T00:10:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2311,10 +2328,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-06_2110_story_141",
-  "data": "2026-12-06",
-  "hora_local": "21:10",
-  "publicar_em_utc": "2026-12-07T00:10:00Z",
+  "id": "2026-12-07_0830_story_141",
+  "data": "2026-12-07",
+  "hora_local": "08:30",
+  "publicar_em_utc": "2026-12-07T11:30:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2328,10 +2345,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-07_0830_story_142",
+  "id": "2026-12-07_0940_story_142",
   "data": "2026-12-07",
-  "hora_local": "08:30",
-  "publicar_em_utc": "2026-12-07T11:30:00Z",
+  "hora_local": "09:40",
+  "publicar_em_utc": "2026-12-07T12:40:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2345,10 +2362,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-07_0940_story_143",
+  "id": "2026-12-07_1100_story_143",
   "data": "2026-12-07",
-  "hora_local": "09:40",
-  "publicar_em_utc": "2026-12-07T12:40:00Z",
+  "hora_local": "11:00",
+  "publicar_em_utc": "2026-12-07T14:00:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2362,10 +2379,27 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-07_1100_story_144",
+  "id": "2026-12-07_1200_feed_029",
   "data": "2026-12-07",
-  "hora_local": "11:00",
-  "publicar_em_utc": "2026-12-07T14:00:00Z",
+  "hora_local": "12:00",
+  "publicar_em_utc": "2026-12-07T15:00:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-CAL-002"
+  ],
+  "titulo": "Peça: Calça Alfaiataria Risca de Giz",
+  "arquivos": [
+   "instagram/midia/feed/SF-CAL-002.jpg"
+  ],
+  "legenda": "Novidade no nosso catálogo: Calça Alfaiataria Risca de Giz 🤍\n\nR$ 319,90 ou em até 3x sem juros.\n\nUma base de look que rende combinações.\n\nProve no conforto da sua casa, em Franca/SP. Agende pelo WhatsApp (16) 99378-9775. Catálogo completo: susanafreitasstore.com.br (link na bio). ✨\n\n#calcafeminina #calcas #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-07_1240_story_144",
+  "data": "2026-12-07",
+  "hora_local": "12:40",
+  "publicar_em_utc": "2026-12-07T15:40:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2379,27 +2413,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-07_1200_feed_031",
+  "id": "2026-12-07_1330_story_145",
   "data": "2026-12-07",
-  "hora_local": "12:00",
-  "publicar_em_utc": "2026-12-07T15:00:00Z",
-  "plataforma": "instagram",
-  "tipo": "feed",
-  "skus": [
-   "SF-CJT-008"
-  ],
-  "titulo": "Peça: Conjunto Evasê Poá",
-  "arquivos": [
-   "instagram/midia/feed/SF-CJT-008.jpg"
-  ],
-  "legenda": "Conjunto Evasê Poá ✨\n\nR$ 609,90 ou em até 3x sem juros.\n\nDois em um: elegância prática.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#conjuntofeminino #conjuntoelegante #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
-  "status": "pronto"
- },
- {
-  "id": "2026-12-07_1240_story_145",
-  "data": "2026-12-07",
-  "hora_local": "12:40",
-  "publicar_em_utc": "2026-12-07T15:40:00Z",
+  "hora_local": "13:30",
+  "publicar_em_utc": "2026-12-07T16:30:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2413,10 +2430,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-07_1330_story_146",
+  "id": "2026-12-07_1440_story_146",
   "data": "2026-12-07",
-  "hora_local": "13:30",
-  "publicar_em_utc": "2026-12-07T16:30:00Z",
+  "hora_local": "14:40",
+  "publicar_em_utc": "2026-12-07T17:40:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2425,23 +2442,6 @@
   "titulo": "Story: Vestido Preto Midi Assimétrico",
   "arquivos": [
    "instagram/midia/stories/SF-VES-013.jpg"
-  ],
-  "legenda": "",
-  "status": "pronto"
- },
- {
-  "id": "2026-12-07_1440_story_147",
-  "data": "2026-12-07",
-  "hora_local": "14:40",
-  "publicar_em_utc": "2026-12-07T17:40:00Z",
-  "plataforma": "instagram",
-  "tipo": "story",
-  "skus": [
-   "SF-CAL-008"
-  ],
-  "titulo": "Story: Calça Uxia Preto",
-  "arquivos": [
-   "instagram/midia/stories/SF-CAL-008.jpg"
   ],
   "legenda": "",
   "status": "pronto"
@@ -2464,10 +2464,44 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-07_1710_feed_blusa_SF-BLU-006",
+  "id": "2026-12-07_1710_feed_031",
   "data": "2026-12-07",
   "hora_local": "17:10",
   "publicar_em_utc": "2026-12-07T20:10:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-CJT-008"
+  ],
+  "titulo": "Peça: Conjunto Evasê Poá",
+  "arquivos": [
+   "instagram/midia/feed/SF-CJT-008.jpg"
+  ],
+  "legenda": "Conjunto Evasê Poá ✨\n\nR$ 609,90 ou em até 3x sem juros.\n\nDois em um: elegância prática.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#conjuntofeminino #conjuntoelegante #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-07_1830_story_147",
+  "data": "2026-12-07",
+  "hora_local": "18:30",
+  "publicar_em_utc": "2026-12-07T21:30:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CAL-008"
+  ],
+  "titulo": "Story: Calça Uxia Preto",
+  "arquivos": [
+   "instagram/midia/stories/SF-CAL-008.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-07_1940_feed_blusa_SF-BLU-006",
+  "data": "2026-12-07",
+  "hora_local": "19:40",
+  "publicar_em_utc": "2026-12-07T22:40:00Z",
   "plataforma": "instagram",
   "tipo": "feed",
   "skus": [
@@ -2481,27 +2515,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-07_1830_story_149",
+  "id": "2026-12-07_2000_feed_blusa_SF-BLU-029",
   "data": "2026-12-07",
-  "hora_local": "18:30",
-  "publicar_em_utc": "2026-12-07T21:30:00Z",
-  "plataforma": "instagram",
-  "tipo": "story",
-  "skus": [
-   "SF-VES-023"
-  ],
-  "titulo": "Story: Vestido Tricô",
-  "arquivos": [
-   "instagram/midia/stories/SF-VES-023.jpg"
-  ],
-  "legenda": "",
-  "status": "pronto"
- },
- {
-  "id": "2026-12-07_1940_feed_blusa_SF-BLU-029",
-  "data": "2026-12-07",
-  "hora_local": "19:40",
-  "publicar_em_utc": "2026-12-07T22:40:00Z",
+  "hora_local": "20:00",
+  "publicar_em_utc": "2026-12-07T23:00:00Z",
   "plataforma": "instagram",
   "tipo": "feed",
   "skus": [
@@ -2515,27 +2532,27 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-07_2000_feed_030",
-  "data": "2026-12-07",
-  "hora_local": "20:00",
-  "publicar_em_utc": "2026-12-07T23:00:00Z",
-  "plataforma": "instagram",
-  "tipo": "feed",
-  "skus": [
-   "SF-BLU-018"
-  ],
-  "titulo": "Destaque: Blusa Zoe",
-  "arquivos": [
-   "instagram/midia/feed/SF-BLU-018.jpg"
-  ],
-  "legenda": "Blusa Zoe, uma escolha da nossa curadoria ✨\n\nR$ 228,00 ou em até 3x sem juros.\n\nSimples de usar, difícil de esquecer.\n\nGostou? Chame no WhatsApp (16) 99378-9775 e a gente leva a peça até você. Mais opções em susanafreitasstore.com.br (link na bio). 🤍\n\n#blusafeminina #blusaselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
-  "status": "pronto"
- },
- {
-  "id": "2026-12-07_2045_story_150",
+  "id": "2026-12-07_2045_story_149",
   "data": "2026-12-07",
   "hora_local": "20:45",
   "publicar_em_utc": "2026-12-07T23:45:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-023"
+  ],
+  "titulo": "Story: Vestido Tricô",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-023.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-07_2110_story_150",
+  "data": "2026-12-07",
+  "hora_local": "21:10",
+  "publicar_em_utc": "2026-12-08T00:10:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2563,6 +2580,23 @@
    "instagram/midia/stories/SF-BLU-018.jpg"
   ],
   "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-08_0940_feed_030",
+  "data": "2026-12-08",
+  "hora_local": "09:40",
+  "publicar_em_utc": "2026-12-08T12:40:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-BLU-018"
+  ],
+  "titulo": "Destaque: Blusa Zoe",
+  "arquivos": [
+   "instagram/midia/feed/SF-BLU-018.jpg"
+  ],
+  "legenda": "Blusa Zoe, uma escolha da nossa curadoria ✨\n\nR$ 228,00 ou em até 3x sem juros.\n\nSimples de usar, difícil de esquecer.\n\nGostou? Chame no WhatsApp (16) 99378-9775 e a gente leva a peça até você. Mais opções em susanafreitasstore.com.br (link na bio). 🤍\n\n#blusafeminina #blusaselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
   "status": "pronto"
  },
  {
