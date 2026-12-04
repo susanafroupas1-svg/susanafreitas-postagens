@@ -504,6 +504,12 @@
   "erro": "catalogo: peca removida do site (SF-TRI-004)",
   "status": "cancelado"
  },
+ "2026-12-04_0940_story_novo_SF-VES-027": {
+  "creation_id": "18654015871045604",
+  "ig_media_id": "18000354804052292",
+  "publicado_em": "2026-12-04T12:40:27Z",
+  "status": "publicado"
+ },
  "2026-12-04_1100_story_128": {
   "erro": "catalogo: peca removida do site (SF-CJT-005)",
   "status": "cancelado"
