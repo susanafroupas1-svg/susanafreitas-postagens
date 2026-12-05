@@ -613,6 +613,9 @@
   "publicado_em": "2026-12-05T15:41:09Z",
   "status": "publicado"
  },
+ "2026-12-05_1300_reel_027": {
+  "status": "perdido"
+ },
  "2026-12-05_1330_story_novo_SF-CJT-012": {
   "creation_id": "18654316180045604",
   "ig_media_id": "18361588126171248",
@@ -623,6 +626,12 @@
   "creation_id": "18654330982045604",
   "ig_media_id": "18122155547117253",
   "publicado_em": "2026-12-05T17:40:47Z",
+  "status": "publicado"
+ },
+ "2026-12-05_1600_story_novo_SF-BLU-052": {
+  "creation_id": "18654347287045604",
+  "ig_media_id": "17958750519302036",
+  "publicado_em": "2026-12-05T19:00:21Z",
   "status": "publicado"
  },
  "2026-12-07_1600_story_148": {
