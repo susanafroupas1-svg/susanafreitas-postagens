@@ -774,8 +774,9 @@
  },
  "2026-12-07_1200_feed_026": {
   "creation_id": "18654759229045604",
-  "erro": "HTTP 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"A mídia não está pronta para ser publicada. Aguarde um momento.\",\"error_user_title\":\"Não é possível postar\",\"fbtrace_id\":\"AdWdDs8UuxWP-1tNgnp_g6z\"}}",
-  "status": "erro"
+  "ig_media_id": "17957794812338915",
+  "publicado_em": "2026-12-07T15:01:57Z",
+  "status": "publicado"
  },
  "2026-12-07_1600_story_148": {
   "erro": "catalogo: peca removida do site (SF-BLU-007)",
