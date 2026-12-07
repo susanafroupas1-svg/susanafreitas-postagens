@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07T17:19:35Z",
+ "atualizado_em": "2026-12-07T17:20:37Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -281,7 +281,8 @@
    "preco_de": null,
    "selo": false,
    "cadastro": "2026-09-24",
-   "situacao": "ativa"
+   "situacao": "removida",
+   "removida_em": "2026-12-07"
   },
   "1790287998205-frjhx1q0t": {
    "sku": "SF-BLU-026",
@@ -1261,7 +1262,8 @@
    "selo": false,
    "cadastro": "2026-12-03",
    "sku": "SF-CJT-011",
-   "situacao": "ativa"
+   "situacao": "removida",
+   "removida_em": "2026-12-07"
   },
   "1796259051309-lxs6s9dhu": {
    "nome": "Vestido Morgana Marinho",
@@ -1305,7 +1307,8 @@
    "selo": false,
    "cadastro": "2026-12-03",
    "sku": "SF-CJT-012",
-   "situacao": "ativa"
+   "situacao": "removida",
+   "removida_em": "2026-12-07"
   },
   "1796337448790-uolp8j233": {
    "nome": "Blusa Batinha Amarração Alças Poá",

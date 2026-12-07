@@ -410,30 +410,6 @@
    }
   },
   {
-   "sku": "SF-BLU-025",
-   "nome": "Blusa Siena",
-   "categoria": "Blusas",
-   "preco_site": 379.9,
-   "mercadolivre": {
-    "preco": 462.9,
-    "taxa_rs": 82.81,
-    "liquido": 380.09,
-    "acrescimo_pct": 21.8
-   },
-   "magalu": {
-    "preco": 475.9,
-    "taxa_rs": 95.92,
-    "liquido": 379.98,
-    "acrescimo_pct": 25.3
-   },
-   "shopee": {
-    "preco": 472.9,
-    "taxa_rs": 92.21,
-    "liquido": 380.69,
-    "acrescimo_pct": 24.5
-   }
-  },
-  {
    "sku": "SF-BLU-027",
    "nome": "Polo Listrada Gola Tricoline",
    "categoria": "Blusas",
@@ -1511,54 +1487,6 @@
     "taxa_rs": 163.61,
     "liquido": 819.29,
     "acrescimo_pct": 20.0
-   }
-  },
-  {
-   "sku": "SF-CJT-011",
-   "nome": "Conjunto Crystal",
-   "categoria": "Conjuntos & Coletes",
-   "preco_site": 349.9,
-   "mercadolivre": {
-    "preco": 427.9,
-    "taxa_rs": 77.21,
-    "liquido": 350.69,
-    "acrescimo_pct": 22.3
-   },
-   "magalu": {
-    "preco": 438.9,
-    "taxa_rs": 88.89,
-    "liquido": 350.01,
-    "acrescimo_pct": 25.4
-   },
-   "shopee": {
-    "preco": 437.9,
-    "taxa_rs": 87.31,
-    "liquido": 350.59,
-    "acrescimo_pct": 25.2
-   }
-  },
-  {
-   "sku": "SF-CJT-012",
-   "nome": "Conjunto Candice Preto",
-   "categoria": "Conjuntos & Coletes",
-   "preco_site": 429.9,
-   "mercadolivre": {
-    "preco": 522.9,
-    "taxa_rs": 92.41,
-    "liquido": 430.49,
-    "acrescimo_pct": 21.6
-   },
-   "magalu": {
-    "preco": 537.9,
-    "taxa_rs": 107.7,
-    "liquido": 430.2,
-    "acrescimo_pct": 25.1
-   },
-   "shopee": {
-    "preco": 530.9,
-    "taxa_rs": 100.33,
-    "liquido": 430.57,
-    "acrescimo_pct": 23.5
    }
   },
   {
