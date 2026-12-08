@@ -232,7 +232,9 @@ def priorizar_novas(visto, executar):
                   and it.get("status", "pronto") == "pronto" and it["publicar_em_utc"] > limite]
         livres.sort(key=lambda it: (it["data"], it["hora_local"]))
         slots = [(it["data"], it["hora_local"], it["publicar_em_utc"]) for it in livres]
-        ordem = [it for it in livres if it["skus"] and all(sk in novos for sk in it["skus"])] +                 [it for it in livres if not (it["skus"] and all(sk in novos for sk in it["skus"]))]
+        def eh_novo(it):   # peca recente do site, ou acessorio enfileirado por enfileirar_acessorios.py (id "..._novo_...")
+            return bool(it["skus"]) and (all(sk in novos for sk in it["skus"]) or (it["id"].split("_", 3)[-1].startswith("novo_ACE-")))
+        ordem = [it for it in livres if eh_novo(it)] + [it for it in livres if not eh_novo(it)]
         for it, (d, h, u) in zip(ordem, slots):
             if (it["data"], it["hora_local"]) != (d, h):
                 it.update(data=d, hora_local=h, publicar_em_utc=u)

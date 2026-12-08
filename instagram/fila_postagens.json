@@ -2829,35 +2829,35 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-09_0940_story_155",
+  "id": "2026-12-09_0940_story_novo_ACE-CINTO-001",
   "data": "2026-12-09",
   "hora_local": "09:40",
   "publicar_em_utc": "2026-12-09T12:40:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
-   "SF-TRI-001"
+   "ACE-CINTO-001"
   ],
-  "titulo": "Story: Tricô Keyla Chumbo",
+  "titulo": "Novidade: Cinto com Regulagem e Fecho",
   "arquivos": [
-   "instagram/midia/stories/SF-TRI-001.jpg"
+   "instagram/midia/stories/ACE-CINTO-001.jpg"
   ],
   "legenda": "",
   "status": "pronto"
  },
  {
-  "id": "2026-12-09_1100_story_156",
+  "id": "2026-12-09_1100_story_novo_ACE-CINTO-002",
   "data": "2026-12-09",
   "hora_local": "11:00",
   "publicar_em_utc": "2026-12-09T14:00:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
-   "SF-CJT-008"
+   "ACE-CINTO-002"
   ],
-  "titulo": "Story: Conjunto Evasê Poá",
+  "titulo": "Novidade: Cinto Largo em Couro",
   "arquivos": [
-   "instagram/midia/stories/SF-CJT-008.jpg"
+   "instagram/midia/stories/ACE-CINTO-002.jpg"
   ],
   "legenda": "",
   "status": "pronto"
@@ -2880,27 +2880,95 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-09_1240_feed_030",
+  "id": "2026-12-09_1240_feed_novo_ACE-CINTO-001",
   "data": "2026-12-09",
   "hora_local": "12:40",
   "publicar_em_utc": "2026-12-09T15:40:00Z",
   "plataforma": "instagram",
   "tipo": "feed",
   "skus": [
-   "SF-BLU-018"
+   "ACE-CINTO-001"
   ],
-  "titulo": "Destaque: Blusa Zoe",
+  "titulo": "Novidade: Cinto com Regulagem e Fecho",
   "arquivos": [
-   "instagram/midia/feed/SF-BLU-018.jpg"
+   "instagram/midia/feed/ACE-CINTO-001.jpg"
   ],
-  "legenda": "Blusa Zoe, uma escolha da nossa curadoria ✨\n\nR$ 228,00 ou em até 3x sem juros.\n\nSimples de usar, difícil de esquecer.\n\nGostou? Chame no WhatsApp (16) 99378-9775 e a gente leva a peça até você. Mais opções em susanafreitasstore.com.br (link na bio). 🤍\n\n#blusafeminina #blusaselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "legenda": "Cinto com Regulagem e Fecho ✨\n\nR$ 149,90 ou em até 3x sem juros.\n\nQuatro tons, fecho dourado e regulagem para ajustar na medida certa.\n\nProve no conforto da sua casa, em Franca/SP. Agende pelo WhatsApp (16) 99378-9775. Catálogo completo: susanafreitasstore.com.br (link na bio). ✨\n\n#cintofeminino #cinto #acessoriosfemininos #modafeminina #boutiquefeminina #modadelivery #francasp",
   "status": "pronto"
  },
  {
-  "id": "2026-12-09_1330_story_157",
+  "id": "2026-12-09_1330_story_novo_ACE-CINTO-003",
   "data": "2026-12-09",
   "hora_local": "13:30",
   "publicar_em_utc": "2026-12-09T16:30:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "ACE-CINTO-003"
+  ],
+  "titulo": "Novidade: Cinto Feminino Básico com Fivela Detalhe Couro",
+  "arquivos": [
+   "instagram/midia/stories/ACE-CINTO-003.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-09_1440_story_155",
+  "data": "2026-12-09",
+  "hora_local": "14:40",
+  "publicar_em_utc": "2026-12-09T17:40:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-TRI-001"
+  ],
+  "titulo": "Story: Tricô Keyla Chumbo",
+  "arquivos": [
+   "instagram/midia/stories/SF-TRI-001.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-09_1600_story_156",
+  "data": "2026-12-09",
+  "hora_local": "16:00",
+  "publicar_em_utc": "2026-12-09T19:00:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CJT-008"
+  ],
+  "titulo": "Story: Conjunto Evasê Poá",
+  "arquivos": [
+   "instagram/midia/stories/SF-CJT-008.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-09_1710_feed_novo_ACE-CINTO-002",
+  "data": "2026-12-09",
+  "hora_local": "17:10",
+  "publicar_em_utc": "2026-12-09T20:10:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "ACE-CINTO-002"
+  ],
+  "titulo": "Novidade: Cinto Largo em Couro",
+  "arquivos": [
+   "instagram/midia/feed/ACE-CINTO-002.jpg"
+  ],
+  "legenda": "Cinto Largo em Couro ✨\n\nR$ 199,90 ou em até 3x sem juros.\n\nCouro largo para marcar a cintura de vestidos, blusas longas e conjuntos.\n\nProve no conforto da sua casa, em Franca/SP. Agende pelo WhatsApp (16) 99378-9775. Catálogo completo: susanafreitasstore.com.br (link na bio). ✨\n\n#cintofeminino #cinto #acessoriosfemininos #modafeminina #boutiquefeminina #modadelivery #francasp",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-09_1830_story_157",
+  "data": "2026-12-09",
+  "hora_local": "18:30",
+  "publicar_em_utc": "2026-12-09T21:30:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2914,10 +2982,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-09_1440_story_158",
+  "id": "2026-12-09_1940_story_158",
   "data": "2026-12-09",
-  "hora_local": "14:40",
-  "publicar_em_utc": "2026-12-09T17:40:00Z",
+  "hora_local": "19:40",
+  "publicar_em_utc": "2026-12-09T22:40:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2931,10 +2999,27 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-09_1600_story_159",
+  "id": "2026-12-09_2000_feed_novo_ACE-CINTO-003",
   "data": "2026-12-09",
-  "hora_local": "16:00",
-  "publicar_em_utc": "2026-12-09T19:00:00Z",
+  "hora_local": "20:00",
+  "publicar_em_utc": "2026-12-09T23:00:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "ACE-CINTO-003"
+  ],
+  "titulo": "Novidade: Cinto Feminino Básico com Fivela Detalhe Couro",
+  "arquivos": [
+   "instagram/midia/feed/ACE-CINTO-003.jpg"
+  ],
+  "legenda": "Cinto Feminino Básico com Fivela Detalhe Couro ✨\n\nR$ 79,90 ou em até 3x sem juros.\n\nO básico que combina com tudo, com fivela dourada revestida em couro.\n\nProve no conforto da sua casa, em Franca/SP. Agende pelo WhatsApp (16) 99378-9775. Catálogo completo: susanafreitasstore.com.br (link na bio). ✨\n\n#cintofeminino #cinto #acessoriosfemininos #modafeminina #boutiquefeminina #modadelivery #francasp",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-09_2045_story_159",
+  "data": "2026-12-09",
+  "hora_local": "20:45",
+  "publicar_em_utc": "2026-12-09T23:45:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2948,27 +3033,27 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-09_1710_feed_033",
+  "id": "2026-12-09_2110_feed_030",
   "data": "2026-12-09",
-  "hora_local": "17:10",
-  "publicar_em_utc": "2026-12-09T20:10:00Z",
+  "hora_local": "21:10",
+  "publicar_em_utc": "2026-12-10T00:10:00Z",
   "plataforma": "instagram",
   "tipo": "feed",
   "skus": [
-   "SF-SAI-005"
+   "SF-BLU-018"
   ],
-  "titulo": "Peça: Saia Gorgorão Marinho",
+  "titulo": "Destaque: Blusa Zoe",
   "arquivos": [
-   "instagram/midia/feed/SF-SAI-005.jpg"
+   "instagram/midia/feed/SF-BLU-018.jpg"
   ],
-  "legenda": "Novidade no nosso catálogo: Saia Gorgorão Marinho 🤍\n\nR$ 369,90 ou em até 3x sem juros.\n\nLeveza e elegância para compor o look.\n\nProve no conforto da sua casa, em Franca/SP. Agende pelo WhatsApp (16) 99378-9775. Catálogo completo: susanafreitasstore.com.br (link na bio). ✨\n\n#saiafeminina #saias #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "legenda": "Blusa Zoe, uma escolha da nossa curadoria ✨\n\nR$ 228,00 ou em até 3x sem juros.\n\nSimples de usar, difícil de esquecer.\n\nGostou? Chame no WhatsApp (16) 99378-9775 e a gente leva a peça até você. Mais opções em susanafreitasstore.com.br (link na bio). 🤍\n\n#blusafeminina #blusaselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
   "status": "pronto"
  },
  {
-  "id": "2026-12-09_1830_story_160",
-  "data": "2026-12-09",
-  "hora_local": "18:30",
-  "publicar_em_utc": "2026-12-09T21:30:00Z",
+  "id": "2026-12-10_0830_story_160",
+  "data": "2026-12-10",
+  "hora_local": "08:30",
+  "publicar_em_utc": "2026-12-10T11:30:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2982,10 +3067,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-09_1940_story_161",
-  "data": "2026-12-09",
-  "hora_local": "19:40",
-  "publicar_em_utc": "2026-12-09T22:40:00Z",
+  "id": "2026-12-10_0940_story_161",
+  "data": "2026-12-10",
+  "hora_local": "09:40",
+  "publicar_em_utc": "2026-12-10T12:40:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2999,27 +3084,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-09_2000_feed_035",
-  "data": "2026-12-09",
-  "hora_local": "20:00",
-  "publicar_em_utc": "2026-12-09T23:00:00Z",
-  "plataforma": "instagram",
-  "tipo": "feed",
-  "skus": [
-   "SF-TRI-005"
-  ],
-  "titulo": "Peça: Blusa Tricot Hellena",
-  "arquivos": [
-   "instagram/midia/feed/SF-TRI-005.jpg"
-  ],
-  "legenda": "Blusa Tricot Hellena ✨\n\nR$ 149,90 ou em até 3x sem juros.\n\nA peça que muda o look inteiro.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#blusafeminina #blusaselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
-  "status": "pronto"
- },
- {
-  "id": "2026-12-09_2045_story_162",
-  "data": "2026-12-09",
-  "hora_local": "20:45",
-  "publicar_em_utc": "2026-12-09T23:45:00Z",
+  "id": "2026-12-10_1100_story_162",
+  "data": "2026-12-10",
+  "hora_local": "11:00",
+  "publicar_em_utc": "2026-12-10T14:00:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -3033,71 +3101,37 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-09_2110_feed_034",
-  "data": "2026-12-09",
-  "hora_local": "21:10",
-  "publicar_em_utc": "2026-12-10T00:10:00Z",
-  "plataforma": "instagram",
-  "tipo": "feed",
-  "skus": [
-   "SF-BLU-037"
-  ],
-  "titulo": "Destaque: Top Alças Gorgorão Marinho",
-  "arquivos": [
-   "instagram/midia/feed/SF-BLU-037.jpg"
-  ],
-  "legenda": "Top Alças Gorgorão Marinho, uma escolha da nossa curadoria ✨\n\nR$ 209,90 ou em até 3x sem juros.\n\nUma escolha pensada para você.\n\nGostou? Chame no WhatsApp (16) 99378-9775 e a gente leva a peça até você. Mais opções em susanafreitasstore.com.br (link na bio). 🤍\n\n#topfeminino #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
-  "status": "pronto"
- },
- {
-  "id": "2026-12-10_0830_story_163",
-  "data": "2026-12-10",
-  "hora_local": "08:30",
-  "publicar_em_utc": "2026-12-10T11:30:00Z",
-  "plataforma": "instagram",
-  "tipo": "story",
-  "skus": [
-   "SF-VES-022"
-  ],
-  "titulo": "Story: Vestido Isis Vermelho",
-  "arquivos": [
-   "instagram/midia/stories/SF-VES-022.jpg"
-  ],
-  "legenda": "",
-  "status": "pronto"
- },
- {
-  "id": "2026-12-10_1100_story_164",
-  "data": "2026-12-10",
-  "hora_local": "11:00",
-  "publicar_em_utc": "2026-12-10T14:00:00Z",
-  "plataforma": "instagram",
-  "tipo": "story",
-  "skus": [
-   "SF-SAI-002"
-  ],
-  "titulo": "Story: Shorts Beca Rosa",
-  "arquivos": [
-   "instagram/midia/stories/SF-SAI-002.jpg"
-  ],
-  "legenda": "",
-  "status": "pronto"
- },
- {
-  "id": "2026-12-10_1200_feed_037",
+  "id": "2026-12-10_1200_feed_033",
   "data": "2026-12-10",
   "hora_local": "12:00",
   "publicar_em_utc": "2026-12-10T15:00:00Z",
   "plataforma": "instagram",
   "tipo": "feed",
   "skus": [
-   "SF-CAL-008"
+   "SF-SAI-005"
   ],
-  "titulo": "Peça: Calça Uxia Preto",
+  "titulo": "Peça: Saia Gorgorão Marinho",
   "arquivos": [
-   "instagram/midia/feed/SF-CAL-008.jpg"
+   "instagram/midia/feed/SF-SAI-005.jpg"
   ],
-  "legenda": "Novidade no nosso catálogo: Calça Uxia Preto 🤍\n\nR$ 179,90 ou em até 3x sem juros.\n\nUma base de look que rende combinações.\n\nProve no conforto da sua casa, em Franca/SP. Agende pelo WhatsApp (16) 99378-9775. Catálogo completo: susanafreitasstore.com.br (link na bio). ✨\n\n#calcafeminina #calcas #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "legenda": "Novidade no nosso catálogo: Saia Gorgorão Marinho 🤍\n\nR$ 369,90 ou em até 3x sem juros.\n\nLeveza e elegância para compor o look.\n\nProve no conforto da sua casa, em Franca/SP. Agende pelo WhatsApp (16) 99378-9775. Catálogo completo: susanafreitasstore.com.br (link na bio). ✨\n\n#saiafeminina #saias #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-10_1240_feed_035",
+  "data": "2026-12-10",
+  "hora_local": "12:40",
+  "publicar_em_utc": "2026-12-10T15:40:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-TRI-005"
+  ],
+  "titulo": "Peça: Blusa Tricot Hellena",
+  "arquivos": [
+   "instagram/midia/feed/SF-TRI-005.jpg"
+  ],
+  "legenda": "Blusa Tricot Hellena ✨\n\nR$ 149,90 ou em até 3x sem juros.\n\nA peça que muda o look inteiro.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#blusafeminina #blusaselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
   "status": "pronto"
  },
  {
@@ -3118,10 +3152,44 @@
   "status": "aguardando_midia"
  },
  {
-  "id": "2026-12-10_1330_story_165",
+  "id": "2026-12-10_1330_story_163",
   "data": "2026-12-10",
   "hora_local": "13:30",
   "publicar_em_utc": "2026-12-10T16:30:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-022"
+  ],
+  "titulo": "Story: Vestido Isis Vermelho",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-022.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-10_1440_story_164",
+  "data": "2026-12-10",
+  "hora_local": "14:40",
+  "publicar_em_utc": "2026-12-10T17:40:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-SAI-002"
+  ],
+  "titulo": "Story: Shorts Beca Rosa",
+  "arquivos": [
+   "instagram/midia/stories/SF-SAI-002.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-10_1600_story_165",
+  "data": "2026-12-10",
+  "hora_local": "16:00",
+  "publicar_em_utc": "2026-12-10T19:00:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -3135,10 +3203,27 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-10_1600_story_166",
+  "id": "2026-12-10_1710_feed_034",
   "data": "2026-12-10",
-  "hora_local": "16:00",
-  "publicar_em_utc": "2026-12-10T19:00:00Z",
+  "hora_local": "17:10",
+  "publicar_em_utc": "2026-12-10T20:10:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-BLU-037"
+  ],
+  "titulo": "Destaque: Top Alças Gorgorão Marinho",
+  "arquivos": [
+   "instagram/midia/feed/SF-BLU-037.jpg"
+  ],
+  "legenda": "Top Alças Gorgorão Marinho, uma escolha da nossa curadoria ✨\n\nR$ 209,90 ou em até 3x sem juros.\n\nUma escolha pensada para você.\n\nGostou? Chame no WhatsApp (16) 99378-9775 e a gente leva a peça até você. Mais opções em susanafreitasstore.com.br (link na bio). 🤍\n\n#topfeminino #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-10_1830_story_166",
+  "data": "2026-12-10",
+  "hora_local": "18:30",
+  "publicar_em_utc": "2026-12-10T21:30:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -3152,10 +3237,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-10_1830_story_167",
+  "id": "2026-12-10_1940_story_167",
   "data": "2026-12-10",
-  "hora_local": "18:30",
-  "publicar_em_utc": "2026-12-10T21:30:00Z",
+  "hora_local": "19:40",
+  "publicar_em_utc": "2026-12-10T22:40:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -3210,6 +3295,23 @@
    "instagram/midia/stories/SF-BLU-010.jpg"
   ],
   "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-10_2110_feed_037",
+  "data": "2026-12-10",
+  "hora_local": "21:10",
+  "publicar_em_utc": "2026-12-11T00:10:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-CAL-008"
+  ],
+  "titulo": "Peça: Calça Uxia Preto",
+  "arquivos": [
+   "instagram/midia/feed/SF-CAL-008.jpg"
+  ],
+  "legenda": "Novidade no nosso catálogo: Calça Uxia Preto 🤍\n\nR$ 179,90 ou em até 3x sem juros.\n\nUma base de look que rende combinações.\n\nProve no conforto da sua casa, em Franca/SP. Agende pelo WhatsApp (16) 99378-9775. Catálogo completo: susanafreitasstore.com.br (link na bio). ✨\n\n#calcafeminina #calcas #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
   "status": "pronto"
  },
  {
