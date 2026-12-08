@@ -878,6 +878,12 @@
   "erro": "catalogo: peca removida do site (SF-CAL-010)",
   "status": "cancelado"
  },
+ "2026-12-08_1710_feed_blusa_SF-BLU-029": {
+  "creation_id": "18655085353045604",
+  "ig_media_id": "18133969939868975",
+  "publicado_em": "2026-12-08T20:10:49Z",
+  "status": "publicado"
+ },
  "2026-12-08_2000_carrossel_032": {
   "erro": "catalogo: peca removida do site (SF-CJT-005)",
   "status": "cancelado"
