@@ -1034,6 +1034,30 @@
    }
   },
   {
+   "sku": "SF-BLU-056",
+   "nome": "Blusa Poliane Cinza",
+   "categoria": "Blusas",
+   "preco_site": 89.9,
+   "mercadolivre": {
+    "preco": 117.9,
+    "taxa_rs": 27.61,
+    "liquido": 90.29,
+    "acrescimo_pct": 31.1
+   },
+   "magalu": {
+    "preco": 117.9,
+    "taxa_rs": 27.9,
+    "liquido": 90.0,
+    "acrescimo_pct": 31.1
+   },
+   "shopee": {
+    "preco": 127.9,
+    "taxa_rs": 37.91,
+    "liquido": 89.99,
+    "acrescimo_pct": 42.3
+   }
+  },
+  {
    "sku": "SF-CAL-001",
    "nome": "Calça Barrel Alta Lue",
    "categoria": "Calças",

@@ -2778,10 +2778,44 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-08_2045_story_155",
+  "id": "2026-12-08_2045_story_novo_SF-BLU-056",
   "data": "2026-12-08",
   "hora_local": "20:45",
   "publicar_em_utc": "2026-12-08T23:45:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-056"
+  ],
+  "titulo": "Novidade: Blusa Poliane Cinza",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-056.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-08_2110_feed_novo_SF-BLU-056",
+  "data": "2026-12-08",
+  "hora_local": "21:10",
+  "publicar_em_utc": "2026-12-09T00:10:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-BLU-056"
+  ],
+  "titulo": "Novidade: Blusa Poliane Cinza",
+  "arquivos": [
+   "instagram/midia/feed/SF-BLU-056.jpg"
+  ],
+  "legenda": "Blusa Poliane Cinza ✨\n\nR$ 89,90 ou em até 3x sem juros.\n\nA peça que muda o look inteiro.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#blusafeminina #blusaselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-09_0830_story_155",
+  "data": "2026-12-09",
+  "hora_local": "08:30",
+  "publicar_em_utc": "2026-12-09T11:30:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2795,27 +2829,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-08_2110_feed_030",
-  "data": "2026-12-08",
-  "hora_local": "21:10",
-  "publicar_em_utc": "2026-12-09T00:10:00Z",
-  "plataforma": "instagram",
-  "tipo": "feed",
-  "skus": [
-   "SF-BLU-018"
-  ],
-  "titulo": "Destaque: Blusa Zoe",
-  "arquivos": [
-   "instagram/midia/feed/SF-BLU-018.jpg"
-  ],
-  "legenda": "Blusa Zoe, uma escolha da nossa curadoria ✨\n\nR$ 228,00 ou em até 3x sem juros.\n\nSimples de usar, difícil de esquecer.\n\nGostou? Chame no WhatsApp (16) 99378-9775 e a gente leva a peça até você. Mais opções em susanafreitasstore.com.br (link na bio). 🤍\n\n#blusafeminina #blusaselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
-  "status": "pronto"
- },
- {
-  "id": "2026-12-09_0830_story_156",
+  "id": "2026-12-09_0940_story_156",
   "data": "2026-12-09",
-  "hora_local": "08:30",
-  "publicar_em_utc": "2026-12-09T11:30:00Z",
+  "hora_local": "09:40",
+  "publicar_em_utc": "2026-12-09T12:40:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2829,10 +2846,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-09_0940_story_157",
+  "id": "2026-12-09_1100_story_157",
   "data": "2026-12-09",
-  "hora_local": "09:40",
-  "publicar_em_utc": "2026-12-09T12:40:00Z",
+  "hora_local": "11:00",
+  "publicar_em_utc": "2026-12-09T14:00:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2846,27 +2863,27 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-09_1100_story_158",
-  "data": "2026-12-09",
-  "hora_local": "11:00",
-  "publicar_em_utc": "2026-12-09T14:00:00Z",
-  "plataforma": "instagram",
-  "tipo": "story",
-  "skus": [
-   "SF-CAL-009"
-  ],
-  "titulo": "Story: Calça Jeans Mariah",
-  "arquivos": [
-   "instagram/midia/stories/SF-CAL-009.jpg"
-  ],
-  "legenda": "",
-  "status": "pronto"
- },
- {
-  "id": "2026-12-09_1200_feed_033",
+  "id": "2026-12-09_1200_feed_030",
   "data": "2026-12-09",
   "hora_local": "12:00",
   "publicar_em_utc": "2026-12-09T15:00:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-BLU-018"
+  ],
+  "titulo": "Destaque: Blusa Zoe",
+  "arquivos": [
+   "instagram/midia/feed/SF-BLU-018.jpg"
+  ],
+  "legenda": "Blusa Zoe, uma escolha da nossa curadoria ✨\n\nR$ 228,00 ou em até 3x sem juros.\n\nSimples de usar, difícil de esquecer.\n\nGostou? Chame no WhatsApp (16) 99378-9775 e a gente leva a peça até você. Mais opções em susanafreitasstore.com.br (link na bio). 🤍\n\n#blusafeminina #blusaselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-09_1240_feed_033",
+  "data": "2026-12-09",
+  "hora_local": "12:40",
+  "publicar_em_utc": "2026-12-09T15:40:00Z",
   "plataforma": "instagram",
   "tipo": "feed",
   "skus": [
@@ -2880,27 +2897,27 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-09_1240_feed_035",
-  "data": "2026-12-09",
-  "hora_local": "12:40",
-  "publicar_em_utc": "2026-12-09T15:40:00Z",
-  "plataforma": "instagram",
-  "tipo": "feed",
-  "skus": [
-   "SF-TRI-005"
-  ],
-  "titulo": "Peça: Blusa Tricot Hellena",
-  "arquivos": [
-   "instagram/midia/feed/SF-TRI-005.jpg"
-  ],
-  "legenda": "Blusa Tricot Hellena ✨\n\nR$ 149,90 ou em até 3x sem juros.\n\nA peça que muda o look inteiro.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#blusafeminina #blusaselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
-  "status": "pronto"
- },
- {
-  "id": "2026-12-09_1330_story_159",
+  "id": "2026-12-09_1330_story_158",
   "data": "2026-12-09",
   "hora_local": "13:30",
   "publicar_em_utc": "2026-12-09T16:30:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CAL-009"
+  ],
+  "titulo": "Story: Calça Jeans Mariah",
+  "arquivos": [
+   "instagram/midia/stories/SF-CAL-009.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-09_1440_story_159",
+  "data": "2026-12-09",
+  "hora_local": "14:40",
+  "publicar_em_utc": "2026-12-09T17:40:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -2928,6 +2945,23 @@
    "instagram/midia/stories/SF-VES-019.jpg"
   ],
   "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-09_1710_feed_035",
+  "data": "2026-12-09",
+  "hora_local": "17:10",
+  "publicar_em_utc": "2026-12-09T20:10:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-TRI-005"
+  ],
+  "titulo": "Peça: Blusa Tricot Hellena",
+  "arquivos": [
+   "instagram/midia/feed/SF-TRI-005.jpg"
+  ],
+  "legenda": "Blusa Tricot Hellena ✨\n\nR$ 149,90 ou em até 3x sem juros.\n\nA peça que muda o look inteiro.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#blusafeminina #blusaselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
   "status": "pronto"
  },
  {

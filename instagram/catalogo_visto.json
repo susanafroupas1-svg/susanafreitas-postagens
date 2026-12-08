@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-08T21:47:48Z",
+ "atualizado_em": "2026-12-08T21:49:28Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1363,6 +1363,17 @@
    "selo": false,
    "cadastro": "2026-12-03",
    "sku": "SF-BLU-055",
+   "situacao": "ativa"
+  },
+  "1796766532221-ln7hmlkyr": {
+   "nome": "Blusa Poliane Cinza",
+   "categoria": "Blusas",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796766532221-ln7hmlkyr.jpg",
+   "preco_por": 89.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-08",
+   "sku": "SF-BLU-056",
    "situacao": "ativa"
   }
  }
