@@ -1058,6 +1058,30 @@
    }
   },
   {
+   "sku": "SF-BLU-057",
+   "nome": "Blusa Siena",
+   "categoria": "Blusas",
+   "preco_site": 379.9,
+   "mercadolivre": {
+    "preco": 462.9,
+    "taxa_rs": 82.81,
+    "liquido": 380.09,
+    "acrescimo_pct": 21.8
+   },
+   "magalu": {
+    "preco": 475.9,
+    "taxa_rs": 95.92,
+    "liquido": 379.98,
+    "acrescimo_pct": 25.3
+   },
+   "shopee": {
+    "preco": 472.9,
+    "taxa_rs": 92.21,
+    "liquido": 380.69,
+    "acrescimo_pct": 24.5
+   }
+  },
+  {
    "sku": "SF-CAL-001",
    "nome": "Calça Barrel Alta Lue",
    "categoria": "Calças",

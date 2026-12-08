@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-08T21:54:43Z",
+ "atualizado_em": "2026-12-08T21:55:47Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1374,6 +1374,17 @@
    "selo": false,
    "cadastro": "2026-12-08",
    "sku": "SF-BLU-056",
+   "situacao": "ativa"
+  },
+  "1796766923088-tyn4rkre6": {
+   "nome": "Blusa Siena",
+   "categoria": "Blusas",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1796766923088-tyn4rkre6.jpg",
+   "preco_por": 379.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-08",
+   "sku": "SF-BLU-057",
    "situacao": "ativa"
   }
  }
