@@ -1026,6 +1026,9 @@
   "publicado_em": "2026-12-10T15:40:44Z",
   "status": "publicado"
  },
+ "2026-12-10_1300_reel_038": {
+  "status": "perdido"
+ },
  "2026-12-10_1330_story_163": {
   "creation_id": "18655842406045604",
   "ig_media_id": "17997229503066995",
@@ -1036,6 +1039,12 @@
   "creation_id": "18655865269045604",
   "ig_media_id": "18134893952310387",
   "publicado_em": "2026-12-10T17:40:50Z",
+  "status": "publicado"
+ },
+ "2026-12-10_1600_story_165": {
+  "creation_id": "18655890121045604",
+  "ig_media_id": "18031473908924078",
+  "publicado_em": "2026-12-10T19:01:07Z",
   "status": "publicado"
  },
  "2026-12-10_2000_carrossel_036": {
