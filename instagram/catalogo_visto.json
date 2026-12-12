@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T15:07:33Z",
+ "atualizado_em": "2026-12-12T15:08:36Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1164,7 +1164,8 @@
    "selo": false,
    "cadastro": "2026-12-03",
    "sku": "SF-SAI-007",
-   "situacao": "ativa"
+   "situacao": "removida",
+   "removida_em": "2026-12-12"
   },
   "1796258202462-7irs5inb0": {
    "nome": "Vestido Babados Helen",
@@ -1297,7 +1298,8 @@
    "selo": false,
    "cadastro": "2026-12-03",
    "sku": "SF-BLU-050",
-   "situacao": "ativa"
+   "situacao": "removida",
+   "removida_em": "2026-12-12"
   },
   "1796259784766-myl0pdcpv": {
    "nome": "Conjunto Candice Preto",

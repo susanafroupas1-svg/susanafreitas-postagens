@@ -866,30 +866,6 @@
    }
   },
   {
-   "sku": "SF-BLU-050",
-   "nome": "Blusa Helen",
-   "categoria": "Blusas",
-   "preco_site": 229.9,
-   "mercadolivre": {
-    "preco": 284.9,
-    "taxa_rs": 54.33,
-    "liquido": 230.57,
-    "acrescimo_pct": 23.9
-   },
-   "magalu": {
-    "preco": 290.9,
-    "taxa_rs": 60.77,
-    "liquido": 230.13,
-    "acrescimo_pct": 26.5
-   },
-   "shopee": {
-    "preco": 297.9,
-    "taxa_rs": 67.71,
-    "liquido": 230.19,
-    "acrescimo_pct": 29.6
-   }
-  },
-  {
    "sku": "SF-BLU-051",
    "nome": "Blusa Batinha Amarração Alças Poá",
    "categoria": "Blusas",
@@ -1612,30 +1588,6 @@
   {
    "sku": "SF-SAI-006",
    "nome": "Saia Babados",
-   "categoria": "Saias",
-   "preco_site": 239.9,
-   "mercadolivre": {
-    "preco": 296.9,
-    "taxa_rs": 56.25,
-    "liquido": 240.65,
-    "acrescimo_pct": 23.8
-   },
-   "magalu": {
-    "preco": 303.9,
-    "taxa_rs": 63.24,
-    "liquido": 240.66,
-    "acrescimo_pct": 26.7
-   },
-   "shopee": {
-    "preco": 309.9,
-    "taxa_rs": 69.39,
-    "liquido": 240.51,
-    "acrescimo_pct": 29.2
-   }
-  },
-  {
-   "sku": "SF-SAI-007",
-   "nome": "Saia Enilda",
    "categoria": "Saias",
    "preco_site": 239.9,
    "mercadolivre": {
