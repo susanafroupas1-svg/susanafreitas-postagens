@@ -1151,9 +1151,18 @@
   "publicado_em": "2026-12-12T15:00:18Z",
   "status": "publicado"
  },
+ "2026-12-12_1300_reel_044": {
+  "status": "perdido"
+ },
  "2026-12-12_1330_story_177": {
   "erro": "catalogo: peca removida do site (SF-TRI-004)",
   "status": "cancelado"
+ },
+ "2026-12-12_1600_story_178": {
+  "creation_id": "18657247519045604",
+  "ig_media_id": "18223257064356356",
+  "publicado_em": "2026-12-12T19:00:40Z",
+  "status": "publicado"
  },
  "2026-12-13_0830_story_181": {
   "erro": "catalogo: peca removida do site (SF-BLU-026)",
