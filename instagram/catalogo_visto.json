@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T15:06:31Z",
+ "atualizado_em": "2026-12-12T15:07:33Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -193,7 +193,8 @@
    "preco_de": null,
    "selo": false,
    "cadastro": "2026-08-21",
-   "situacao": "ativa"
+   "situacao": "removida",
+   "removida_em": "2026-12-12"
   },
   "1788307220173-boq0r9046": {
    "sku": "SF-BLU-018",

@@ -1179,6 +1179,10 @@
   "erro": "catalogo: peca removida do site (SF-BLU-002)",
   "status": "cancelado"
  },
+ "2026-12-16_2000_feed_051": {
+  "erro": "catalogo: peca removida do site (SF-BLU-017)",
+  "status": "cancelado"
+ },
  "2026-12-17_2000_carrossel_053": {
   "erro": "catalogo: peca removida do site (SF-VES-010)",
   "status": "cancelado"
@@ -1209,6 +1213,10 @@
  },
  "2026-12-19_1300_reel_061": {
   "erro": "catalogo: peca removida do site (SF-CAL-010)",
+  "status": "cancelado"
+ },
+ "2026-12-19_1600_story_220": {
+  "erro": "catalogo: peca removida do site (SF-BLU-017)",
   "status": "cancelado"
  },
  "2026-12-20_1600_story_226": {
