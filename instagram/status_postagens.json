@@ -1248,6 +1248,12 @@
   "erro": "catalogo: peca removida do site (SF-CJT-005)",
   "status": "cancelado"
  },
+ "2026-12-14_1600_story_190": {
+  "creation_id": "18658330183045604",
+  "ig_media_id": "18102901247449053",
+  "publicado_em": "2026-12-14T19:00:53Z",
+  "status": "publicado"
+ },
  "2026-12-14_2000_feed_047": {
   "erro": "catalogo: peca removida do site (SF-BLU-026)",
   "status": "cancelado"
