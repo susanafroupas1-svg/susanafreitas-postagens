@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14T18:44:02Z",
+ "atualizado_em": "2026-12-14T18:45:04Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1142,7 +1142,8 @@
    "selo": false,
    "cadastro": "2026-12-03",
    "sku": "SF-BLU-043",
-   "situacao": "ativa"
+   "situacao": "removida",
+   "removida_em": "2026-12-14"
   },
   "1796258122528-iag8h6fle": {
    "nome": "Regata Peplum",
@@ -1153,7 +1154,8 @@
    "selo": false,
    "cadastro": "2026-12-03",
    "sku": "SF-BLU-044",
-   "situacao": "ativa"
+   "situacao": "removida",
+   "removida_em": "2026-12-14"
   },
   "1796258178843-posh6ubzo": {
    "nome": "Saia Enilda",
