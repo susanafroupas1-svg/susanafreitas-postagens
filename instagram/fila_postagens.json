@@ -3910,35 +3910,35 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-15_0940_story_193",
+  "id": "2026-12-15_0940_story_novo_SF-CAL-014",
   "data": "2026-12-15",
   "hora_local": "09:40",
   "publicar_em_utc": "2026-12-15T12:40:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
-   "SF-VES-003"
+   "SF-CAL-014"
   ],
-  "titulo": "Story: Vestido Melissa",
+  "titulo": "Novidade: Calça Maria Alfaiataria Marinho",
   "arquivos": [
-   "instagram/midia/stories/SF-VES-003.jpg"
+   "instagram/midia/stories/SF-CAL-014.jpg"
   ],
   "legenda": "",
   "status": "pronto"
  },
  {
-  "id": "2026-12-15_1100_story_194",
+  "id": "2026-12-15_1100_story_novo_SF-CAL-015",
   "data": "2026-12-15",
   "hora_local": "11:00",
   "publicar_em_utc": "2026-12-15T14:00:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
-   "SF-CJT-001"
+   "SF-CAL-015"
   ],
-  "titulo": "Story: Conjunto Branco Lacinho",
+  "titulo": "Novidade: Calça Pala Removível Alfaiataria Cinza",
   "arquivos": [
-   "instagram/midia/stories/SF-CJT-001.jpg"
+   "instagram/midia/stories/SF-CAL-015.jpg"
   ],
   "legenda": "",
   "status": "pronto"
@@ -3978,10 +3978,44 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-15_1330_story_195",
+  "id": "2026-12-15_1330_story_193",
   "data": "2026-12-15",
   "hora_local": "13:30",
   "publicar_em_utc": "2026-12-15T16:30:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-003"
+  ],
+  "titulo": "Story: Vestido Melissa",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-003.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-15_1440_story_194",
+  "data": "2026-12-15",
+  "hora_local": "14:40",
+  "publicar_em_utc": "2026-12-15T17:40:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CJT-001"
+  ],
+  "titulo": "Story: Conjunto Branco Lacinho",
+  "arquivos": [
+   "instagram/midia/stories/SF-CJT-001.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-15_1600_story_195",
+  "data": "2026-12-15",
+  "hora_local": "16:00",
+  "publicar_em_utc": "2026-12-15T19:00:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -3995,10 +4029,27 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-15_1600_story_196",
+  "id": "2026-12-15_1710_feed_novo_SF-CAL-014",
   "data": "2026-12-15",
-  "hora_local": "16:00",
-  "publicar_em_utc": "2026-12-15T19:00:00Z",
+  "hora_local": "17:10",
+  "publicar_em_utc": "2026-12-15T20:10:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-CAL-014"
+  ],
+  "titulo": "Novidade: Calça Maria Alfaiataria Marinho",
+  "arquivos": [
+   "instagram/midia/feed/SF-CAL-014.jpg"
+  ],
+  "legenda": "Calça Maria Alfaiataria Marinho ✨\n\nR$ 429,90 ou em até 3x sem juros.\n\nPara a rotina que não para, sem perder a elegância.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#calcafeminina #calcas #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-15_1830_story_196",
+  "data": "2026-12-15",
+  "hora_local": "18:30",
+  "publicar_em_utc": "2026-12-15T21:30:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -4012,10 +4063,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-15_1830_story_197",
+  "id": "2026-12-15_1940_story_197",
   "data": "2026-12-15",
-  "hora_local": "18:30",
-  "publicar_em_utc": "2026-12-15T21:30:00Z",
+  "hora_local": "19:40",
+  "publicar_em_utc": "2026-12-15T22:40:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -4070,6 +4121,23 @@
    "instagram/midia/stories/SF-BLU-002.jpg"
   ],
   "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-15_2110_feed_novo_SF-CAL-015",
+  "data": "2026-12-15",
+  "hora_local": "21:10",
+  "publicar_em_utc": "2026-12-16T00:10:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-CAL-015"
+  ],
+  "titulo": "Novidade: Calça Pala Removível Alfaiataria Cinza",
+  "arquivos": [
+   "instagram/midia/feed/SF-CAL-015.jpg"
+  ],
+  "legenda": "Calça Pala Removível Alfaiataria Cinza ✨\n\nR$ 389,90 ou em até 3x sem juros.\n\nPara a rotina que não para, sem perder a elegância.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#calcafeminina #calcas #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
   "status": "pronto"
  },
  {

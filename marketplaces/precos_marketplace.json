@@ -1274,6 +1274,54 @@
    }
   },
   {
+   "sku": "SF-CAL-014",
+   "nome": "Calça Maria Alfaiataria Marinho",
+   "categoria": "Calças",
+   "preco_site": 429.9,
+   "mercadolivre": {
+    "preco": 522.9,
+    "taxa_rs": 92.41,
+    "liquido": 430.49,
+    "acrescimo_pct": 21.6
+   },
+   "magalu": {
+    "preco": 537.9,
+    "taxa_rs": 107.7,
+    "liquido": 430.2,
+    "acrescimo_pct": 25.1
+   },
+   "shopee": {
+    "preco": 530.9,
+    "taxa_rs": 100.33,
+    "liquido": 430.57,
+    "acrescimo_pct": 23.5
+   }
+  },
+  {
+   "sku": "SF-CAL-015",
+   "nome": "Calça Pala Removível Alfaiataria Cinza",
+   "categoria": "Calças",
+   "preco_site": 389.9,
+   "mercadolivre": {
+    "preco": 474.9,
+    "taxa_rs": 84.73,
+    "liquido": 390.17,
+    "acrescimo_pct": 21.8
+   },
+   "magalu": {
+    "preco": 488.9,
+    "taxa_rs": 98.39,
+    "liquido": 390.51,
+    "acrescimo_pct": 25.4
+   },
+   "shopee": {
+    "preco": 483.9,
+    "taxa_rs": 93.75,
+    "liquido": 390.15,
+    "acrescimo_pct": 24.1
+   }
+  },
+  {
    "sku": "SF-CJT-001",
    "nome": "Conjunto Branco Lacinho",
    "categoria": "Conjuntos & Coletes",

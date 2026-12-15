@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15T02:09:03Z",
+ "atualizado_em": "2026-12-15T02:10:10Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1401,6 +1401,28 @@
    "selo": false,
    "cadastro": "2026-12-15",
    "sku": "SF-CAL-013",
+   "situacao": "ativa"
+  },
+  "1797300562118-pfac5ck0t": {
+   "nome": "Calça Maria Alfaiataria Marinho",
+   "categoria": "Calças",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1797300562118-pfac5ck0t.jpg",
+   "preco_por": 429.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-15",
+   "sku": "SF-CAL-014",
+   "situacao": "ativa"
+  },
+  "1797300589685-0dxk9paky": {
+   "nome": "Calça Pala Removível Alfaiataria Cinza",
+   "categoria": "Calças",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1797300589685-0dxk9paky.jpg",
+   "preco_por": 389.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-15",
+   "sku": "SF-CAL-015",
    "situacao": "ativa"
   }
  }
