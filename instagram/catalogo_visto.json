@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15T02:10:10Z",
+ "atualizado_em": "2026-12-15T02:11:15Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1423,6 +1423,17 @@
    "selo": false,
    "cadastro": "2026-12-15",
    "sku": "SF-CAL-015",
+   "situacao": "ativa"
+  },
+  "1797300617288-2ndc19avf": {
+   "nome": "Blusa Assimétrica Vivo Contrastante Off White",
+   "categoria": "Blusas",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1797300617288-2ndc19avf.jpg",
+   "preco_por": 199.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-15",
+   "sku": "SF-BLU-058",
    "situacao": "ativa"
   }
  }

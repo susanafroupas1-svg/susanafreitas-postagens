@@ -986,6 +986,30 @@
    }
   },
   {
+   "sku": "SF-BLU-058",
+   "nome": "Blusa Assimétrica Vivo Contrastante Off White",
+   "categoria": "Blusas",
+   "preco_site": 199.9,
+   "mercadolivre": {
+    "preco": 248.9,
+    "taxa_rs": 48.57,
+    "liquido": 200.33,
+    "acrescimo_pct": 24.5
+   },
+   "magalu": {
+    "preco": 253.9,
+    "taxa_rs": 53.74,
+    "liquido": 200.16,
+    "acrescimo_pct": 27.0
+   },
+   "shopee": {
+    "preco": 262.9,
+    "taxa_rs": 62.81,
+    "liquido": 200.09,
+    "acrescimo_pct": 31.5
+   }
+  },
+  {
    "sku": "SF-CAL-001",
    "nome": "Calça Barrel Alta Lue",
    "categoria": "Calças",

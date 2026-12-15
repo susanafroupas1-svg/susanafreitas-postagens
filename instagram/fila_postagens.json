@@ -3978,10 +3978,27 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-15_1330_story_193",
+  "id": "2026-12-15_1330_story_novo_SF-BLU-058",
   "data": "2026-12-15",
   "hora_local": "13:30",
   "publicar_em_utc": "2026-12-15T16:30:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-058"
+  ],
+  "titulo": "Novidade: Blusa Assimétrica Vivo Contrastante Off White",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-058.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-15_1440_story_193",
+  "data": "2026-12-15",
+  "hora_local": "14:40",
+  "publicar_em_utc": "2026-12-15T17:40:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -3995,10 +4012,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-15_1440_story_194",
+  "id": "2026-12-15_1600_story_194",
   "data": "2026-12-15",
-  "hora_local": "14:40",
-  "publicar_em_utc": "2026-12-15T17:40:00Z",
+  "hora_local": "16:00",
+  "publicar_em_utc": "2026-12-15T19:00:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -4007,23 +4024,6 @@
   "titulo": "Story: Conjunto Branco Lacinho",
   "arquivos": [
    "instagram/midia/stories/SF-CJT-001.jpg"
-  ],
-  "legenda": "",
-  "status": "pronto"
- },
- {
-  "id": "2026-12-15_1600_story_195",
-  "data": "2026-12-15",
-  "hora_local": "16:00",
-  "publicar_em_utc": "2026-12-15T19:00:00Z",
-  "plataforma": "instagram",
-  "tipo": "story",
-  "skus": [
-   "SF-BLU-032"
-  ],
-  "titulo": "Story: Blusa Juçara Verde",
-  "arquivos": [
-   "instagram/midia/stories/SF-BLU-032.jpg"
   ],
   "legenda": "",
   "status": "pronto"
@@ -4046,10 +4046,27 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-15_1830_story_196",
+  "id": "2026-12-15_1830_story_195",
   "data": "2026-12-15",
   "hora_local": "18:30",
   "publicar_em_utc": "2026-12-15T21:30:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-032"
+  ],
+  "titulo": "Story: Blusa Juçara Verde",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-032.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-15_1940_story_196",
+  "data": "2026-12-15",
+  "hora_local": "19:40",
+  "publicar_em_utc": "2026-12-15T22:40:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -4058,23 +4075,6 @@
   "titulo": "Story: Vestido Ana",
   "arquivos": [
    "instagram/midia/stories/SF-VES-004.jpg"
-  ],
-  "legenda": "",
-  "status": "pronto"
- },
- {
-  "id": "2026-12-15_1940_story_197",
-  "data": "2026-12-15",
-  "hora_local": "19:40",
-  "publicar_em_utc": "2026-12-15T22:40:00Z",
-  "plataforma": "instagram",
-  "tipo": "story",
-  "skus": [
-   "SF-CAL-002"
-  ],
-  "titulo": "Story: Calça Alfaiataria Risca de Giz",
-  "arquivos": [
-   "instagram/midia/stories/SF-CAL-002.jpg"
   ],
   "legenda": "",
   "status": "pronto"
@@ -4141,10 +4141,27 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-16_0830_story_199",
+  "id": "2026-12-16_0830_story_197",
   "data": "2026-12-16",
   "hora_local": "08:30",
   "publicar_em_utc": "2026-12-16T11:30:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CAL-002"
+  ],
+  "titulo": "Story: Calça Alfaiataria Risca de Giz",
+  "arquivos": [
+   "instagram/midia/stories/SF-CAL-002.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-16_0940_story_199",
+  "data": "2026-12-16",
+  "hora_local": "09:40",
+  "publicar_em_utc": "2026-12-16T12:40:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
