@@ -2042,30 +2042,6 @@
    }
   },
   {
-   "sku": "SF-VES-016",
-   "nome": "Vestido Helke",
-   "categoria": "Vestidos",
-   "preco_site": 269.9,
-   "mercadolivre": {
-    "preco": 331.9,
-    "taxa_rs": 61.85,
-    "liquido": 270.05,
-    "acrescimo_pct": 23.0
-   },
-   "magalu": {
-    "preco": 340.9,
-    "taxa_rs": 70.27,
-    "liquido": 270.63,
-    "acrescimo_pct": 26.3
-   },
-   "shopee": {
-    "preco": 344.9,
-    "taxa_rs": 74.29,
-    "liquido": 270.61,
-    "acrescimo_pct": 27.8
-   }
-  },
-  {
    "sku": "SF-VES-017",
    "nome": "Vestido Longo Vichy Génova",
    "categoria": "Vestidos",
