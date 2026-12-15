@@ -1325,24 +1325,24 @@
    "sku": "SF-CAL-015",
    "nome": "Calça Pala Removível Alfaiataria Cinza",
    "categoria": "Calças",
-   "preco_site": 389.9,
+   "preco_site": 399.9,
    "mercadolivre": {
-    "preco": 474.9,
-    "taxa_rs": 84.73,
-    "liquido": 390.17,
+    "preco": 486.9,
+    "taxa_rs": 86.65,
+    "liquido": 400.25,
     "acrescimo_pct": 21.8
    },
    "magalu": {
-    "preco": 488.9,
-    "taxa_rs": 98.39,
-    "liquido": 390.51,
-    "acrescimo_pct": 25.4
+    "preco": 500.9,
+    "taxa_rs": 100.67,
+    "liquido": 400.23,
+    "acrescimo_pct": 25.3
    },
    "shopee": {
-    "preco": 483.9,
-    "taxa_rs": 93.75,
-    "liquido": 390.15,
-    "acrescimo_pct": 24.1
+    "preco": 495.9,
+    "taxa_rs": 95.43,
+    "liquido": 400.47,
+    "acrescimo_pct": 24.0
    }
   },
   {
