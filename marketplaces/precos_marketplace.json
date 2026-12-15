@@ -1658,30 +1658,6 @@
    }
   },
   {
-   "sku": "SF-TRI-002",
-   "nome": "Chemise Tricoline Olivia",
-   "categoria": "Vestidos",
-   "preco_site": 299.9,
-   "mercadolivre": {
-    "preco": 367.9,
-    "taxa_rs": 67.61,
-    "liquido": 300.29,
-    "acrescimo_pct": 22.7
-   },
-   "magalu": {
-    "preco": 377.9,
-    "taxa_rs": 77.3,
-    "liquido": 300.6,
-    "acrescimo_pct": 26.0
-   },
-   "shopee": {
-    "preco": 379.9,
-    "taxa_rs": 79.19,
-    "liquido": 300.71,
-    "acrescimo_pct": 26.7
-   }
-  },
-  {
    "sku": "SF-TRI-003",
    "nome": "Tricot Stripe",
    "categoria": "Tricôs",

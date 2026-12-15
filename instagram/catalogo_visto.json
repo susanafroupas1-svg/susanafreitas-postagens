@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15T23:31:21Z",
+ "atualizado_em": "2026-12-15T23:32:24Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -741,7 +741,8 @@
    "preco_de": 498.9,
    "selo": true,
    "cadastro": "",
-   "situacao": "ativa"
+   "situacao": "removida",
+   "removida_em": "2026-12-15"
   },
   "1779053845024-cgwkdg7za": {
    "sku": "SF-TRI-003",
