@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15T02:07:58Z",
+ "atualizado_em": "2026-12-15T02:09:03Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1390,6 +1390,17 @@
    "selo": false,
    "cadastro": "2026-12-08",
    "sku": "SF-BLU-057",
+   "situacao": "ativa"
+  },
+  "1797300532903-eqbyhok2p": {
+   "nome": "Calça Maria Alfaiataria Bege",
+   "categoria": "Calças",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1797300532903-eqbyhok2p.jpg",
+   "preco_por": 429.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-15",
+   "sku": "SF-CAL-013",
    "situacao": "ativa"
   }
  }
