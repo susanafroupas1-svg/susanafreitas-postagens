@@ -159,7 +159,7 @@ def completar_linha(r):
         w, h = dimensoes(p)
         r["imagem_largura"], r["imagem_altura"] = w, h
         r["proporcao"] = round(w / h, 3) if h else None
-        r["adequada_feed"] = bool(h and w >= 1000 and 0.75 <= w / h <= 0.82)
+        r["adequada_feed"] = bool(h and w >= 1000 and 0.745 <= w / h <= 0.82)
         r["adequada_story"] = bool(h and w >= 1000 and 0.55 <= w / h <= 0.58)
     r["titulo_marketplace"] = (nome + " Feminino")[:60]
     corr = f" Cor: {r['cor']}." if r["cor"] else ""
