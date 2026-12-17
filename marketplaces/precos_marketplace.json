@@ -1082,30 +1082,6 @@
    }
   },
   {
-   "sku": "SF-CAL-006",
-   "nome": "Shorts Sarja Alana",
-   "categoria": "Calças",
-   "preco_site": 389.9,
-   "mercadolivre": {
-    "preco": 474.9,
-    "taxa_rs": 84.73,
-    "liquido": 390.17,
-    "acrescimo_pct": 21.8
-   },
-   "magalu": {
-    "preco": 488.9,
-    "taxa_rs": 98.39,
-    "liquido": 390.51,
-    "acrescimo_pct": 25.4
-   },
-   "shopee": {
-    "preco": 483.9,
-    "taxa_rs": 93.75,
-    "liquido": 390.15,
-    "acrescimo_pct": 24.1
-   }
-  },
-  {
    "sku": "SF-CAL-007",
    "nome": "Calça Reta Alfaiataria Cannes",
    "categoria": "Calças",

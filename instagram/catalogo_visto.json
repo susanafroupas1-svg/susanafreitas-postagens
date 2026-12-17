@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17T11:05:08Z",
+ "atualizado_em": "2026-12-17T11:06:10Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -484,7 +484,8 @@
    "preco_de": null,
    "selo": false,
    "cadastro": "2026-09-12",
-   "situacao": "ativa"
+   "situacao": "removida",
+   "removida_em": "2026-12-17"
   },
   "1790288064875-gt9wetfjf": {
    "sku": "SF-CAL-007",
