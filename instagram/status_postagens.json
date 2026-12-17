@@ -1458,6 +1458,12 @@
   "erro": "catalogo: peca removida do site (SF-VES-010)",
   "status": "cancelado"
  },
+ "2026-12-17_2045_story_210": {
+  "creation_id": "18660306517045604",
+  "ig_media_id": "18237194758325491",
+  "publicado_em": "2026-12-17T23:45:28Z",
+  "status": "publicado"
+ },
  "2026-12-18_1200_feed_057": {
   "erro": "catalogo: peca removida do site (SF-CAL-010)",
   "status": "cancelado"
