@@ -4805,10 +4805,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-20_0830_story_223",
+  "id": "2026-12-20_0820_story_SF-BLU-020",
   "data": "2026-12-20",
-  "hora_local": "08:30",
-  "publicar_em_utc": "2026-12-20T11:30:00Z",
+  "hora_local": "08:20",
+  "publicar_em_utc": "2026-12-20T11:20:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -4822,27 +4822,10 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-20_1030_feed_062",
+  "id": "2026-12-20_0920_story_SF-VES-006",
   "data": "2026-12-20",
-  "hora_local": "10:30",
-  "publicar_em_utc": "2026-12-20T13:30:00Z",
-  "plataforma": "instagram",
-  "tipo": "feed",
-  "skus": [
-   "SF-CAL-009"
-  ],
-  "titulo": "Destaque: Calça Jeans Mariah",
-  "arquivos": [
-   "instagram/midia/feed/SF-CAL-009.jpg"
-  ],
-  "legenda": "Calça Jeans Mariah ✨\n\nR$ 489,90 ou em até 3x sem juros.\n\nPara a rotina que não para, sem perder a elegância.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#calcafeminina #calcas #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
-  "status": "pronto"
- },
- {
-  "id": "2026-12-20_1100_story_224",
-  "data": "2026-12-20",
-  "hora_local": "11:00",
-  "publicar_em_utc": "2026-12-20T14:00:00Z",
+  "hora_local": "09:20",
+  "publicar_em_utc": "2026-12-20T12:20:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -4856,18 +4839,120 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-20_1330_story_225",
+  "id": "2026-12-20_1020_story_SF-BLU-004",
   "data": "2026-12-20",
-  "hora_local": "13:30",
-  "publicar_em_utc": "2026-12-20T16:30:00Z",
+  "hora_local": "10:20",
+  "publicar_em_utc": "2026-12-20T13:20:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
-   "SF-SAI-002"
+   "SF-BLU-004"
   ],
-  "titulo": "Story: Shorts Beca Rosa",
+  "titulo": "Story: Blusa Nula Manga",
   "arquivos": [
-   "instagram/midia/stories/SF-SAI-002.jpg"
+   "instagram/midia/stories/SF-BLU-004.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-20_1030_feed_SF-BLU-001",
+  "data": "2026-12-20",
+  "hora_local": "10:30",
+  "publicar_em_utc": "2026-12-20T13:30:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-BLU-001"
+  ],
+  "titulo": "Peça: Vestido Estampado Marrom",
+  "arquivos": [
+   "instagram/midia/feed/SF-BLU-001.jpg"
+  ],
+  "legenda": "Vestido Estampado Marrom ✨\n\nDe R$ 339,90 por R$ 209,90. Condição especial enquanto durar o estoque.\n\nUm vestido para chegar bem em qualquer ocasião.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#vestidofeminino #vestidoselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-20_1120_story_SF-VES-007",
+  "data": "2026-12-20",
+  "hora_local": "11:20",
+  "publicar_em_utc": "2026-12-20T14:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-007"
+  ],
+  "titulo": "Story: Vestido Luna",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-007.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-20_1220_story_SF-BLU-005",
+  "data": "2026-12-20",
+  "hora_local": "12:20",
+  "publicar_em_utc": "2026-12-20T15:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-005"
+  ],
+  "titulo": "Story: Blusa Manga Chifon",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-005.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-20_1320_story_SF-VES-027",
+  "data": "2026-12-20",
+  "hora_local": "13:20",
+  "publicar_em_utc": "2026-12-20T16:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-027"
+  ],
+  "titulo": "Story: Vestido Babados Helen",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-027.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-20_1420_story_SF-CAL-009",
+  "data": "2026-12-20",
+  "hora_local": "14:20",
+  "publicar_em_utc": "2026-12-20T17:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CAL-009"
+  ],
+  "titulo": "Story: Calça Jeans Mariah",
+  "arquivos": [
+   "instagram/midia/stories/SF-CAL-009.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-20_1520_story_SF-CJT-003",
+  "data": "2026-12-20",
+  "hora_local": "15:20",
+  "publicar_em_utc": "2026-12-20T18:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CJT-003"
+  ],
+  "titulo": "Story: Conjunto Formentera",
+  "arquivos": [
+   "instagram/midia/stories/SF-CJT-003.jpg"
   ],
   "legenda": "",
   "status": "pronto"
@@ -4890,20 +4975,71 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-20_1800_feed_063",
+  "id": "2026-12-20_1620_story_SF-CAL-001",
+  "data": "2026-12-20",
+  "hora_local": "16:20",
+  "publicar_em_utc": "2026-12-20T19:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CAL-001"
+  ],
+  "titulo": "Story: Calça Barrel Alta Lue",
+  "arquivos": [
+   "instagram/midia/stories/SF-CAL-001.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-20_1720_story_SF-VES-028",
+  "data": "2026-12-20",
+  "hora_local": "17:20",
+  "publicar_em_utc": "2026-12-20T20:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-028"
+  ],
+  "titulo": "Story: Vestido Midi com Detalhe Busto",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-028.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-20_1800_feed_SF-BLU-014",
   "data": "2026-12-20",
   "hora_local": "18:00",
   "publicar_em_utc": "2026-12-20T21:00:00Z",
   "plataforma": "instagram",
   "tipo": "feed",
   "skus": [
-   "SF-CAL-001"
+   "SF-BLU-014"
   ],
-  "titulo": "Peça: Calça Barrel Alta Lue",
+  "titulo": "Peça: Blusa Polo Listrada Manga Curta",
   "arquivos": [
-   "instagram/midia/feed/SF-CAL-001.jpg"
+   "instagram/midia/feed/SF-BLU-014.jpg"
   ],
-  "legenda": "Novidade no nosso catálogo: Calça Barrel Alta Lue 🤍\n\nR$ 489,00 ou em até 3x sem juros.\n\nUma base de look que rende combinações.\n\nProve no conforto da sua casa, em Franca/SP. Agende pelo WhatsApp (16) 99378-9775. Catálogo completo: susanafreitasstore.com.br (link na bio). ✨\n\n#calcafeminina #calcas #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "legenda": "Novidade no nosso catálogo: Blusa Polo Listrada Manga Curta 🤍\n\nDe R$ 239,90 por R$ 189,90. Condição especial enquanto durar o estoque.\n\nPara combinar com o que você já tem no guarda-roupa.\n\nProve no conforto da sua casa, em Franca/SP. Agende pelo WhatsApp (16) 99378-9775. Catálogo completo: susanafreitasstore.com.br (link na bio). ✨\n\n#blusafeminina #blusaselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-20_1820_story_SF-BLU-033",
+  "data": "2026-12-20",
+  "hora_local": "18:20",
+  "publicar_em_utc": "2026-12-20T21:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-033"
+  ],
+  "titulo": "Story: Top Amélia Espresso",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-033.jpg"
+  ],
+  "legenda": "",
   "status": "pronto"
  },
  {
@@ -4924,86 +5060,205 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-20_2045_story_228",
+  "id": "2026-12-20_1920_story_SF-TRI-003",
   "data": "2026-12-20",
-  "hora_local": "20:45",
-  "publicar_em_utc": "2026-12-20T23:45:00Z",
+  "hora_local": "19:20",
+  "publicar_em_utc": "2026-12-20T22:20:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
-   "SF-CJT-003"
+   "SF-TRI-003"
   ],
-  "titulo": "Story: Conjunto Formentera",
+  "titulo": "Story: Tricot Stripe",
   "arquivos": [
-   "instagram/midia/stories/SF-CJT-003.jpg"
+   "instagram/midia/stories/SF-TRI-003.jpg"
   ],
   "legenda": "",
   "status": "pronto"
  },
  {
-  "id": "2026-12-21_0830_story_229",
+  "id": "2026-12-20_2020_story_SF-SAI-006",
+  "data": "2026-12-20",
+  "hora_local": "20:20",
+  "publicar_em_utc": "2026-12-20T23:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-SAI-006"
+  ],
+  "titulo": "Story: Saia Babados",
+  "arquivos": [
+   "instagram/midia/stories/SF-SAI-006.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-20_2120_story_SF-CJT-002",
+  "data": "2026-12-20",
+  "hora_local": "21:20",
+  "publicar_em_utc": "2026-12-21T00:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CJT-002"
+  ],
+  "titulo": "Story: Colete Alongado Risca de Giz",
+  "arquivos": [
+   "instagram/midia/stories/SF-CJT-002.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-21_0820_story_SF-BLU-031",
   "data": "2026-12-21",
-  "hora_local": "08:30",
-  "publicar_em_utc": "2026-12-21T11:30:00Z",
+  "hora_local": "08:20",
+  "publicar_em_utc": "2026-12-21T11:20:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
-   "SF-VES-007"
+   "SF-BLU-031"
   ],
-  "titulo": "Story: Vestido Luna",
+  "titulo": "Story: Blusa Gorgorão",
   "arquivos": [
-   "instagram/midia/stories/SF-VES-007.jpg"
+   "instagram/midia/stories/SF-BLU-031.jpg"
   ],
   "legenda": "",
   "status": "pronto"
  },
  {
-  "id": "2026-12-21_1100_story_230",
+  "id": "2026-12-21_0920_story_SF-VES-029",
   "data": "2026-12-21",
-  "hora_local": "11:00",
-  "publicar_em_utc": "2026-12-21T14:00:00Z",
+  "hora_local": "09:20",
+  "publicar_em_utc": "2026-12-21T12:20:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
-   "SF-CAL-009"
+   "SF-VES-029"
   ],
-  "titulo": "Story: Calça Jeans Mariah",
+  "titulo": "Story: Vestido de Laise Branco",
   "arquivos": [
-   "instagram/midia/stories/SF-CAL-009.jpg"
+   "instagram/midia/stories/SF-VES-029.jpg"
   ],
   "legenda": "",
   "status": "pronto"
  },
  {
-  "id": "2026-12-21_1200_feed_065",
+  "id": "2026-12-21_1020_story_SF-BLU-038",
+  "data": "2026-12-21",
+  "hora_local": "10:20",
+  "publicar_em_utc": "2026-12-21T13:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-038"
+  ],
+  "titulo": "Story: Blusa Lisete Off-White",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-038.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-21_1120_story_SF-VES-030",
+  "data": "2026-12-21",
+  "hora_local": "11:20",
+  "publicar_em_utc": "2026-12-21T14:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-030"
+  ],
+  "titulo": "Story: Vestido Jaqueline",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-030.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-21_1200_feed_SF-CAL-001",
   "data": "2026-12-21",
   "hora_local": "12:00",
   "publicar_em_utc": "2026-12-21T15:00:00Z",
   "plataforma": "instagram",
   "tipo": "feed",
   "skus": [
-   "SF-BLU-033"
+   "SF-CAL-001"
   ],
-  "titulo": "Peça: Top Amélia Espresso",
+  "titulo": "Peça: Calça Barrel Alta Lue",
   "arquivos": [
-   "instagram/midia/feed/SF-BLU-033.jpg"
+   "instagram/midia/feed/SF-CAL-001.jpg"
   ],
-  "legenda": "Top Amélia Espresso ✨\n\nR$ 459,00 ou em até 3x sem juros.\n\nUma escolha pensada para você.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#topfeminino #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "legenda": "Calça Barrel Alta Lue, uma escolha da nossa curadoria ✨\n\nR$ 489,00 ou em até 3x sem juros.\n\nPara a rotina que não para, sem perder a elegância.\n\nGostou? Chame no WhatsApp (16) 99378-9775 e a gente leva a peça até você. Mais opções em susanafreitasstore.com.br (link na bio). 🤍\n\n#calcafeminina #calcas #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
   "status": "pronto"
  },
  {
-  "id": "2026-12-21_1330_story_231",
+  "id": "2026-12-21_1220_story_SF-BLU-039",
   "data": "2026-12-21",
-  "hora_local": "13:30",
-  "publicar_em_utc": "2026-12-21T16:30:00Z",
+  "hora_local": "12:20",
+  "publicar_em_utc": "2026-12-21T15:20:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
-   "SF-BLU-004"
+   "SF-BLU-039"
   ],
-  "titulo": "Story: Blusa Nula Manga",
+  "titulo": "Story: Blusa Luana",
   "arquivos": [
-   "instagram/midia/stories/SF-BLU-004.jpg"
+   "instagram/midia/stories/SF-BLU-039.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-21_1320_story_SF-VES-031",
+  "data": "2026-12-21",
+  "hora_local": "13:20",
+  "publicar_em_utc": "2026-12-21T16:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-031"
+  ],
+  "titulo": "Story: Vestido Morgana Marinho",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-031.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-21_1420_story_SF-CJT-004",
+  "data": "2026-12-21",
+  "hora_local": "14:20",
+  "publicar_em_utc": "2026-12-21T17:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CJT-004"
+  ],
+  "titulo": "Story: Conjunto Málaga",
+  "arquivos": [
+   "instagram/midia/stories/SF-CJT-004.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-21_1520_story_SF-BLU-040",
+  "data": "2026-12-21",
+  "hora_local": "15:20",
+  "publicar_em_utc": "2026-12-21T18:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-040"
+  ],
+  "titulo": "Story: Regata Fresh",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-040.jpg"
   ],
   "legenda": "",
   "status": "pronto"
@@ -5026,37 +5281,105 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-21_1830_story_233",
+  "id": "2026-12-21_1620_story_SF-VES-015",
   "data": "2026-12-21",
-  "hora_local": "18:30",
-  "publicar_em_utc": "2026-12-21T21:30:00Z",
+  "hora_local": "16:20",
+  "publicar_em_utc": "2026-12-21T19:20:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
-   "SF-CJT-002"
+   "SF-VES-015"
   ],
-  "titulo": "Story: Colete Alongado Risca de Giz",
+  "titulo": "Story: Vestido Midi com Recorte Busto",
   "arquivos": [
-   "instagram/midia/stories/SF-CJT-002.jpg"
+   "instagram/midia/stories/SF-VES-015.jpg"
   ],
   "legenda": "",
   "status": "pronto"
  },
  {
-  "id": "2026-12-21_2000_feed_064",
+  "id": "2026-12-21_1720_story_SF-BLU-045",
+  "data": "2026-12-21",
+  "hora_local": "17:20",
+  "publicar_em_utc": "2026-12-21T20:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-045"
+  ],
+  "titulo": "Story: Blusa Hilary Creme",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-045.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-21_1820_story_SF-TRI-001",
+  "data": "2026-12-21",
+  "hora_local": "18:20",
+  "publicar_em_utc": "2026-12-21T21:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-TRI-001"
+  ],
+  "titulo": "Story: Tricô Keyla Chumbo",
+  "arquivos": [
+   "instagram/midia/stories/SF-TRI-001.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-21_1920_story_SF-SAI-002",
+  "data": "2026-12-21",
+  "hora_local": "19:20",
+  "publicar_em_utc": "2026-12-21T22:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-SAI-002"
+  ],
+  "titulo": "Story: Shorts Beca Rosa",
+  "arquivos": [
+   "instagram/midia/stories/SF-SAI-002.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-21_2000_feed_SF-VES-003",
   "data": "2026-12-21",
   "hora_local": "20:00",
   "publicar_em_utc": "2026-12-21T23:00:00Z",
   "plataforma": "instagram",
   "tipo": "feed",
   "skus": [
-   "SF-CAL-011"
+   "SF-VES-003"
   ],
-  "titulo": "Destaque: Calça Jeans Barrel Cropped Rebeca",
+  "titulo": "Peça: Vestido Melissa",
   "arquivos": [
-   "instagram/midia/feed/SF-CAL-011.jpg"
+   "instagram/midia/feed/SF-VES-003.jpg"
   ],
-  "legenda": "Calça Jeans Barrel Cropped Rebeca, uma escolha da nossa curadoria ✨\n\nR$ 489,00 ou em até 3x sem juros.\n\nPara a rotina que não para, sem perder a elegância.\n\nGostou? Chame no WhatsApp (16) 99378-9775 e a gente leva a peça até você. Mais opções em susanafreitasstore.com.br (link na bio). 🤍\n\n#calcafeminina #calcas #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "legenda": "Vestido Melissa ✨\n\nDe R$ 269,90 por R$ 169,90. Condição especial enquanto durar o estoque.\n\nUm vestido para chegar bem em qualquer ocasião.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#vestidofeminino #vestidoselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-21_2020_story_SF-CJT-001",
+  "data": "2026-12-21",
+  "hora_local": "20:20",
+  "publicar_em_utc": "2026-12-21T23:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CJT-001"
+  ],
+  "titulo": "Story: Conjunto Branco Lacinho",
+  "arquivos": [
+   "instagram/midia/stories/SF-CJT-001.jpg"
+  ],
+  "legenda": "",
   "status": "pronto"
  },
  {
@@ -5077,10 +5400,61 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-22_0830_story_235",
+  "id": "2026-12-21_2120_story_SF-CAL-011",
+  "data": "2026-12-21",
+  "hora_local": "21:20",
+  "publicar_em_utc": "2026-12-22T00:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CAL-011"
+  ],
+  "titulo": "Story: Calça Jeans Barrel Cropped Rebeca",
+  "arquivos": [
+   "instagram/midia/stories/SF-CAL-011.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-22_0820_story_SF-VES-024",
   "data": "2026-12-22",
-  "hora_local": "08:30",
-  "publicar_em_utc": "2026-12-22T11:30:00Z",
+  "hora_local": "08:20",
+  "publicar_em_utc": "2026-12-22T11:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-024"
+  ],
+  "titulo": "Story: Vestido Tomara que Caia Verde",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-024.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-22_0920_story_SF-BLU-046",
+  "data": "2026-12-22",
+  "hora_local": "09:20",
+  "publicar_em_utc": "2026-12-22T12:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-046"
+  ],
+  "titulo": "Story: Blusa Leoní Rosa",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-046.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-22_1020_story_SF-VES-018",
+  "data": "2026-12-22",
+  "hora_local": "10:20",
+  "publicar_em_utc": "2026-12-22T13:20:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -5094,10 +5468,146 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-22_1100_story_236",
+  "id": "2026-12-22_1120_story_SF-BLU-047",
   "data": "2026-12-22",
-  "hora_local": "11:00",
-  "publicar_em_utc": "2026-12-22T14:00:00Z",
+  "hora_local": "11:20",
+  "publicar_em_utc": "2026-12-22T14:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-047"
+  ],
+  "titulo": "Story: Blusa Helina Areia",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-047.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-22_1200_feed_SF-CJT-002",
+  "data": "2026-12-22",
+  "hora_local": "12:00",
+  "publicar_em_utc": "2026-12-22T15:00:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-CJT-002"
+  ],
+  "titulo": "Peça: Colete Alongado Risca de Giz",
+  "arquivos": [
+   "instagram/midia/feed/SF-CJT-002.jpg"
+  ],
+  "legenda": "Novidade no nosso catálogo: Colete Alongado Risca de Giz 🤍\n\nR$ 369,90 ou em até 3x sem juros.\n\nO toque final que transforma a produção.\n\nProve no conforto da sua casa, em Franca/SP. Agende pelo WhatsApp (16) 99378-9775. Catálogo completo: susanafreitasstore.com.br (link na bio). ✨\n\n#colete #conjuntoelegante #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-22_1220_story_SF-VES-025",
+  "data": "2026-12-22",
+  "hora_local": "12:20",
+  "publicar_em_utc": "2026-12-22T15:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-025"
+  ],
+  "titulo": "Story: Vestido Midi Marinho Recorte Busto",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-025.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-22_1320_story_SF-BLU-048",
+  "data": "2026-12-22",
+  "hora_local": "13:20",
+  "publicar_em_utc": "2026-12-22T16:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-048"
+  ],
+  "titulo": "Story: Blusa Isy Marinho",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-048.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-22_1420_story_SF-CAL-013",
+  "data": "2026-12-22",
+  "hora_local": "14:20",
+  "publicar_em_utc": "2026-12-22T17:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CAL-013"
+  ],
+  "titulo": "Story: Calça Maria Alfaiataria Bege",
+  "arquivos": [
+   "instagram/midia/stories/SF-CAL-013.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-22_1520_story_SF-VES-026",
+  "data": "2026-12-22",
+  "hora_local": "15:20",
+  "publicar_em_utc": "2026-12-22T18:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-026"
+  ],
+  "titulo": "Story: Vestido Midi Branco Recorte Busto",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-026.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-22_1620_story_SF-BLU-049",
+  "data": "2026-12-22",
+  "hora_local": "16:20",
+  "publicar_em_utc": "2026-12-22T19:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-049"
+  ],
+  "titulo": "Story: Blusa Leila",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-049.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-22_1720_story_SF-TRI-005",
+  "data": "2026-12-22",
+  "hora_local": "17:20",
+  "publicar_em_utc": "2026-12-22T20:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-TRI-005"
+  ],
+  "titulo": "Story: Blusa Tricot Hellena",
+  "arquivos": [
+   "instagram/midia/stories/SF-TRI-005.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-22_1820_story_SF-SAI-004",
+  "data": "2026-12-22",
+  "hora_local": "18:20",
+  "publicar_em_utc": "2026-12-22T21:20:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -5111,69 +5621,18 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-22_1200_feed_067",
+  "id": "2026-12-22_1920_story_SF-CJT-010",
   "data": "2026-12-22",
-  "hora_local": "12:00",
-  "publicar_em_utc": "2026-12-22T15:00:00Z",
-  "plataforma": "instagram",
-  "tipo": "feed",
-  "skus": [
-   "SF-VES-024"
-  ],
-  "titulo": "Peça: Vestido Tomara que Caia Verde",
-  "arquivos": [
-   "instagram/midia/feed/SF-VES-024.jpg"
-  ],
-  "legenda": "Novidade no nosso catálogo: Vestido Tomara que Caia Verde 🤍\n\nR$ 399,90 ou em até 3x sem juros.\n\nFeminilidade com presença, sem esforço.\n\nProve no conforto da sua casa, em Franca/SP. Agende pelo WhatsApp (16) 99378-9775. Catálogo completo: susanafreitasstore.com.br (link na bio). ✨\n\n#vestidofeminino #vestidoselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
-  "status": "pronto"
- },
- {
-  "id": "2026-12-22_1330_story_237",
-  "data": "2026-12-22",
-  "hora_local": "13:30",
-  "publicar_em_utc": "2026-12-22T16:30:00Z",
+  "hora_local": "19:20",
+  "publicar_em_utc": "2026-12-22T22:20:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
-   "SF-CAL-001"
+   "SF-CJT-010"
   ],
-  "titulo": "Story: Calça Barrel Alta Lue",
+  "titulo": "Story: Macacão Balloon Gianna Natural",
   "arquivos": [
-   "instagram/midia/stories/SF-CAL-001.jpg"
-  ],
-  "legenda": "",
-  "status": "pronto"
- },
- {
-  "id": "2026-12-22_1600_story_238",
-  "data": "2026-12-22",
-  "hora_local": "16:00",
-  "publicar_em_utc": "2026-12-22T19:00:00Z",
-  "plataforma": "instagram",
-  "tipo": "story",
-  "skus": [
-   "SF-TRI-003"
-  ],
-  "titulo": "Story: Tricot Stripe",
-  "arquivos": [
-   "instagram/midia/stories/SF-TRI-003.jpg"
-  ],
-  "legenda": "",
-  "status": "pronto"
- },
- {
-  "id": "2026-12-22_1830_story_239",
-  "data": "2026-12-22",
-  "hora_local": "18:30",
-  "publicar_em_utc": "2026-12-22T21:30:00Z",
-  "plataforma": "instagram",
-  "tipo": "story",
-  "skus": [
-   "SF-CJT-004"
-  ],
-  "titulo": "Story: Conjunto Málaga",
-  "arquivos": [
-   "instagram/midia/stories/SF-CJT-004.jpg"
+   "instagram/midia/stories/SF-CJT-010.jpg"
   ],
   "legenda": "",
   "status": "pronto"
@@ -5206,86 +5665,205 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-22_2045_story_240",
+  "id": "2026-12-22_2000_feed_SF-BLU-033",
   "data": "2026-12-22",
-  "hora_local": "20:45",
-  "publicar_em_utc": "2026-12-22T23:45:00Z",
+  "hora_local": "20:00",
+  "publicar_em_utc": "2026-12-22T23:00:00Z",
   "plataforma": "instagram",
-  "tipo": "story",
-  "skus": [
-   "SF-BLU-005"
-  ],
-  "titulo": "Story: Blusa Manga Chifon",
-  "arquivos": [
-   "instagram/midia/stories/SF-BLU-005.jpg"
-  ],
-  "legenda": "",
-  "status": "pronto"
- },
- {
-  "id": "2026-12-23_0830_story_241",
-  "data": "2026-12-23",
-  "hora_local": "08:30",
-  "publicar_em_utc": "2026-12-23T11:30:00Z",
-  "plataforma": "instagram",
-  "tipo": "story",
-  "skus": [
-   "SF-CAL-011"
-  ],
-  "titulo": "Story: Calça Jeans Barrel Cropped Rebeca",
-  "arquivos": [
-   "instagram/midia/stories/SF-CAL-011.jpg"
-  ],
-  "legenda": "",
-  "status": "pronto"
- },
- {
-  "id": "2026-12-23_1100_story_242",
-  "data": "2026-12-23",
-  "hora_local": "11:00",
-  "publicar_em_utc": "2026-12-23T14:00:00Z",
-  "plataforma": "instagram",
-  "tipo": "story",
+  "tipo": "feed",
   "skus": [
    "SF-BLU-033"
   ],
-  "titulo": "Story: Top Amélia Espresso",
+  "titulo": "Peça: Top Amélia Espresso",
   "arquivos": [
-   "instagram/midia/stories/SF-BLU-033.jpg"
+   "instagram/midia/feed/SF-BLU-033.jpg"
+  ],
+  "legenda": "Top Amélia Espresso, uma escolha da nossa curadoria ✨\n\nR$ 459,00 ou em até 3x sem juros.\n\nUma escolha pensada para você.\n\nGostou? Chame no WhatsApp (16) 99378-9775 e a gente leva a peça até você. Mais opções em susanafreitasstore.com.br (link na bio). 🤍\n\n#topfeminino #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-22_2020_story_SF-CAL-014",
+  "data": "2026-12-22",
+  "hora_local": "20:20",
+  "publicar_em_utc": "2026-12-22T23:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CAL-014"
+  ],
+  "titulo": "Story: Calça Maria Alfaiataria Marinho",
+  "arquivos": [
+   "instagram/midia/stories/SF-CAL-014.jpg"
   ],
   "legenda": "",
   "status": "pronto"
  },
  {
-  "id": "2026-12-23_1200_feed_069",
+  "id": "2026-12-22_2120_story_SF-VES-013",
+  "data": "2026-12-22",
+  "hora_local": "21:20",
+  "publicar_em_utc": "2026-12-23T00:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-013"
+  ],
+  "titulo": "Story: Vestido Preto Midi Assimétrico",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-013.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-23_0820_story_SF-BLU-051",
+  "data": "2026-12-23",
+  "hora_local": "08:20",
+  "publicar_em_utc": "2026-12-23T11:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-051"
+  ],
+  "titulo": "Story: Blusa Batinha Amarração Alças Poá",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-051.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-23_0920_story_SF-VES-023",
+  "data": "2026-12-23",
+  "hora_local": "09:20",
+  "publicar_em_utc": "2026-12-23T12:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-023"
+  ],
+  "titulo": "Story: Vestido Tricô",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-023.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-23_1020_story_SF-BLU-052",
+  "data": "2026-12-23",
+  "hora_local": "10:20",
+  "publicar_em_utc": "2026-12-23T13:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-052"
+  ],
+  "titulo": "Story: Blusa Batinha Amarração Alças Branca",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-052.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-23_1120_story_SF-VES-019",
+  "data": "2026-12-23",
+  "hora_local": "11:20",
+  "publicar_em_utc": "2026-12-23T14:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-019"
+  ],
+  "titulo": "Story: Vestido Mila Marrom",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-019.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-23_1200_feed_SF-SAI-001",
   "data": "2026-12-23",
   "hora_local": "12:00",
   "publicar_em_utc": "2026-12-23T15:00:00Z",
   "plataforma": "instagram",
   "tipo": "feed",
   "skus": [
-   "SF-VES-026"
+   "SF-SAI-001"
   ],
-  "titulo": "Peça: Vestido Midi Branco Recorte Busto",
+  "titulo": "Peça: Shorts Saia Detalhe Renda",
   "arquivos": [
-   "instagram/midia/feed/SF-VES-026.jpg"
+   "instagram/midia/feed/SF-SAI-001.jpg"
   ],
-  "legenda": "Vestido Midi Branco Recorte Busto ✨\n\nR$ 399,90 ou em até 3x sem juros.\n\nUm vestido para chegar bem em qualquer ocasião.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#vestidofeminino #vestidoselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "legenda": "Shorts Saia Detalhe Renda ✨\n\nR$ 259,90 ou em até 3x sem juros.\n\nElegância com curadoria.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#shortsfeminino #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
   "status": "pronto"
  },
  {
-  "id": "2026-12-23_1330_story_243",
+  "id": "2026-12-23_1220_story_SF-BLU-053",
   "data": "2026-12-23",
-  "hora_local": "13:30",
-  "publicar_em_utc": "2026-12-23T16:30:00Z",
+  "hora_local": "12:20",
+  "publicar_em_utc": "2026-12-23T15:20:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
-   "SF-VES-015"
+   "SF-BLU-053"
   ],
-  "titulo": "Story: Vestido Midi com Recorte Busto",
+  "titulo": "Story: Blusa Mangas Bufantes",
   "arquivos": [
-   "instagram/midia/stories/SF-VES-015.jpg"
+   "instagram/midia/stories/SF-BLU-053.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-23_1320_story_SF-CAL-004",
+  "data": "2026-12-23",
+  "hora_local": "13:20",
+  "publicar_em_utc": "2026-12-23T16:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CAL-004"
+  ],
+  "titulo": "Story: Calça Reta Alta Jade Ricci",
+  "arquivos": [
+   "instagram/midia/stories/SF-CAL-004.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-23_1420_story_SF-VES-022",
+  "data": "2026-12-23",
+  "hora_local": "14:20",
+  "publicar_em_utc": "2026-12-23T17:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-022"
+  ],
+  "titulo": "Story: Vestido Isis Vermelho",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-022.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-23_1520_story_SF-BLU-054",
+  "data": "2026-12-23",
+  "hora_local": "15:20",
+  "publicar_em_utc": "2026-12-23T18:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-054"
+  ],
+  "titulo": "Story: Camisa com Renda na Barra",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-054.jpg"
   ],
   "legenda": "",
   "status": "pronto"
@@ -5308,6 +5886,57 @@
   "status": "pronto"
  },
  {
+  "id": "2026-12-23_1620_story_SF-CJT-006",
+  "data": "2026-12-23",
+  "hora_local": "16:20",
+  "publicar_em_utc": "2026-12-23T19:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CJT-006"
+  ],
+  "titulo": "Story: Casaco Trench Manga Curta",
+  "arquivos": [
+   "instagram/midia/stories/SF-CJT-006.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-23_1720_story_SF-TRI-003",
+  "data": "2026-12-23",
+  "hora_local": "17:20",
+  "publicar_em_utc": "2026-12-23T20:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-TRI-003"
+  ],
+  "titulo": "Story: Tricot Stripe",
+  "arquivos": [
+   "instagram/midia/stories/SF-TRI-003.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-23_1820_story_SF-CJT-007",
+  "data": "2026-12-23",
+  "hora_local": "18:20",
+  "publicar_em_utc": "2026-12-23T21:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CJT-007"
+  ],
+  "titulo": "Story: Conjunto Colete Frente Única com Shorts",
+  "arquivos": [
+   "instagram/midia/stories/SF-CJT-007.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
   "id": "2026-12-23_1830_story_245",
   "data": "2026-12-23",
   "hora_local": "18:30",
@@ -5325,88 +5954,173 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-23_2000_feed_068",
+  "id": "2026-12-23_1920_story_SF-CAL-007",
+  "data": "2026-12-23",
+  "hora_local": "19:20",
+  "publicar_em_utc": "2026-12-23T22:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CAL-007"
+  ],
+  "titulo": "Story: Calça Reta Alfaiataria Cannes",
+  "arquivos": [
+   "instagram/midia/stories/SF-CAL-007.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-23_2000_feed_SF-VES-008",
   "data": "2026-12-23",
   "hora_local": "20:00",
   "publicar_em_utc": "2026-12-23T23:00:00Z",
   "plataforma": "instagram",
   "tipo": "feed",
   "skus": [
-   "SF-VES-025"
+   "SF-VES-008"
   ],
-  "titulo": "Destaque: Vestido Midi Marinho Recorte Busto",
+  "titulo": "Peça: Vestido Lara",
   "arquivos": [
-   "instagram/midia/feed/SF-VES-025.jpg"
+   "instagram/midia/feed/SF-VES-008.jpg"
   ],
-  "legenda": "Vestido Midi Marinho Recorte Busto, uma escolha da nossa curadoria ✨\n\nR$ 399,90 ou em até 3x sem juros.\n\nPeça-chave para quem gosta de estar elegante com leveza.\n\nGostou? Chame no WhatsApp (16) 99378-9775 e a gente leva a peça até você. Mais opções em susanafreitasstore.com.br (link na bio). 🤍\n\n#vestidofeminino #vestidoselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "legenda": "Novidade no nosso catálogo: Vestido Lara 🤍\n\nDe R$ 557,00 por R$ 339,90. Condição especial enquanto durar o estoque.\n\nFeminilidade com presença, sem esforço.\n\nProve no conforto da sua casa, em Franca/SP. Agende pelo WhatsApp (16) 99378-9775. Catálogo completo: susanafreitasstore.com.br (link na bio). ✨\n\n#vestidofeminino #vestidoselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
   "status": "pronto"
  },
  {
-  "id": "2026-12-23_2045_story_246",
+  "id": "2026-12-23_2020_story_SF-VES-001",
   "data": "2026-12-23",
-  "hora_local": "20:45",
-  "publicar_em_utc": "2026-12-23T23:45:00Z",
+  "hora_local": "20:20",
+  "publicar_em_utc": "2026-12-23T23:20:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
-   "SF-VES-024"
+   "SF-VES-001"
   ],
-  "titulo": "Story: Vestido Tomara que Caia Verde",
+  "titulo": "Story: Vestido Anya",
   "arquivos": [
-   "instagram/midia/stories/SF-VES-024.jpg"
+   "instagram/midia/stories/SF-VES-001.jpg"
   ],
   "legenda": "",
   "status": "pronto"
  },
  {
-  "id": "2026-12-24_0830_story_247",
+  "id": "2026-12-23_2120_story_SF-BLU-055",
+  "data": "2026-12-23",
+  "hora_local": "21:20",
+  "publicar_em_utc": "2026-12-24T00:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-055"
+  ],
+  "titulo": "Story: Blusa Lenço com Lastex Costas",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-055.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-24_0820_story_SF-VES-020",
   "data": "2026-12-24",
-  "hora_local": "08:30",
-  "publicar_em_utc": "2026-12-24T11:30:00Z",
+  "hora_local": "08:20",
+  "publicar_em_utc": "2026-12-24T11:20:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
-   "SF-SAI-005"
+   "SF-VES-020"
   ],
-  "titulo": "Story: Saia Gorgorão Marinho",
+  "titulo": "Story: Vestido Maje",
   "arquivos": [
-   "instagram/midia/stories/SF-SAI-005.jpg"
+   "instagram/midia/stories/SF-VES-020.jpg"
   ],
   "legenda": "",
   "status": "pronto"
  },
  {
-  "id": "2026-12-24_1100_story_248",
+  "id": "2026-12-24_0920_story_SF-BLU-006",
   "data": "2026-12-24",
-  "hora_local": "11:00",
-  "publicar_em_utc": "2026-12-24T14:00:00Z",
+  "hora_local": "09:20",
+  "publicar_em_utc": "2026-12-24T12:20:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
-   "SF-CAL-004"
+   "SF-BLU-006"
   ],
-  "titulo": "Story: Calça Reta Alta Jade Ricci",
+  "titulo": "Story: Blusa Amelie",
   "arquivos": [
-   "instagram/midia/stories/SF-CAL-004.jpg"
+   "instagram/midia/stories/SF-BLU-006.jpg"
   ],
   "legenda": "",
   "status": "pronto"
  },
  {
-  "id": "2026-12-24_1200_feed_071",
+  "id": "2026-12-24_1020_story_SF-VES-008",
+  "data": "2026-12-24",
+  "hora_local": "10:20",
+  "publicar_em_utc": "2026-12-24T13:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-008"
+  ],
+  "titulo": "Story: Vestido Lara",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-008.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-24_1120_story_SF-BLU-029",
+  "data": "2026-12-24",
+  "hora_local": "11:20",
+  "publicar_em_utc": "2026-12-24T14:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-029"
+  ],
+  "titulo": "Story: Blusa de Laise",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-029.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-24_1200_feed_SF-BLU-045",
   "data": "2026-12-24",
   "hora_local": "12:00",
   "publicar_em_utc": "2026-12-24T15:00:00Z",
   "plataforma": "instagram",
   "tipo": "feed",
   "skus": [
-   "SF-CJT-002"
+   "SF-BLU-045"
   ],
-  "titulo": "Peça: Colete Alongado Risca de Giz",
+  "titulo": "Peça: Blusa Hilary Creme",
   "arquivos": [
-   "instagram/midia/feed/SF-CJT-002.jpg"
+   "instagram/midia/feed/SF-BLU-045.jpg"
   ],
-  "legenda": "Novidade no nosso catálogo: Colete Alongado Risca de Giz 🤍\n\nR$ 369,90 ou em até 3x sem juros.\n\nPara dar estrutura ao look.\n\nProve no conforto da sua casa, em Franca/SP. Agende pelo WhatsApp (16) 99378-9775. Catálogo completo: susanafreitasstore.com.br (link na bio). ✨\n\n#colete #conjuntoelegante #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "legenda": "Blusa Hilary Creme, uma escolha da nossa curadoria ✨\n\nR$ 129,90 ou em até 3x sem juros.\n\nSimples de usar, difícil de esquecer.\n\nGostou? Chame no WhatsApp (16) 99378-9775 e a gente leva a peça até você. Mais opções em susanafreitasstore.com.br (link na bio). 🤍\n\n#blusafeminina #blusaselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-24_1220_story_SF-VES-011",
+  "data": "2026-12-24",
+  "hora_local": "12:20",
+  "publicar_em_utc": "2026-12-24T15:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-011"
+  ],
+  "titulo": "Story: Vestido Malha Texturizada",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-011.jpg"
+  ],
+  "legenda": "",
   "status": "pronto"
  },
  {
@@ -5427,18 +6141,52 @@
   "status": "aguardando_midia"
  },
  {
-  "id": "2026-12-24_1330_story_249",
+  "id": "2026-12-24_1320_story_SF-CAL-015",
   "data": "2026-12-24",
-  "hora_local": "13:30",
-  "publicar_em_utc": "2026-12-24T16:30:00Z",
+  "hora_local": "13:20",
+  "publicar_em_utc": "2026-12-24T16:20:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
-   "SF-TRI-001"
+   "SF-CAL-015"
   ],
-  "titulo": "Story: Tricô Keyla Chumbo",
+  "titulo": "Story: Calça Pala Removível Alfaiataria Cinza",
   "arquivos": [
-   "instagram/midia/stories/SF-TRI-001.jpg"
+   "instagram/midia/stories/SF-CAL-015.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-24_1420_story_SF-BLU-019",
+  "data": "2026-12-24",
+  "hora_local": "14:20",
+  "publicar_em_utc": "2026-12-24T17:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-019"
+  ],
+  "titulo": "Story: Blusa Tricoline Karina Azul",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-019.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-24_1520_story_SF-BLU-001",
+  "data": "2026-12-24",
+  "hora_local": "15:20",
+  "publicar_em_utc": "2026-12-24T18:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-001"
+  ],
+  "titulo": "Story: Vestido Estampado Marrom",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-001.jpg"
   ],
   "legenda": "",
   "status": "pronto"
@@ -5461,6 +6209,57 @@
   "status": "pronto"
  },
  {
+  "id": "2026-12-24_1620_story_SF-CJT-008",
+  "data": "2026-12-24",
+  "hora_local": "16:20",
+  "publicar_em_utc": "2026-12-24T19:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CJT-008"
+  ],
+  "titulo": "Story: Saia Evasê Poá",
+  "arquivos": [
+   "instagram/midia/stories/SF-CJT-008.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-24_1720_story_SF-SAI-005",
+  "data": "2026-12-24",
+  "hora_local": "17:20",
+  "publicar_em_utc": "2026-12-24T20:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-SAI-005"
+  ],
+  "titulo": "Story: Saia Gorgorão Marinho",
+  "arquivos": [
+   "instagram/midia/stories/SF-SAI-005.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-24_1820_story_SF-CAL-002",
+  "data": "2026-12-24",
+  "hora_local": "18:20",
+  "publicar_em_utc": "2026-12-24T21:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CAL-002"
+  ],
+  "titulo": "Story: Calça Alfaiataria Risca de Giz",
+  "arquivos": [
+   "instagram/midia/stories/SF-CAL-002.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
   "id": "2026-12-24_1830_story_251",
   "data": "2026-12-24",
   "hora_local": "18:30",
@@ -5473,6 +6272,23 @@
   "titulo": "Story: Blusa Magriet",
   "arquivos": [
    "instagram/midia/stories/SF-BLU-012.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-24_1920_story_SF-VES-003",
+  "data": "2026-12-24",
+  "hora_local": "19:20",
+  "publicar_em_utc": "2026-12-24T22:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-003"
+  ],
+  "titulo": "Story: Vestido Melissa",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-003.jpg"
   ],
   "legenda": "",
   "status": "pronto"
@@ -5505,10 +6321,1132 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-24_2045_story_252",
+  "id": "2026-12-24_2000_feed_SF-TRI-001",
   "data": "2026-12-24",
-  "hora_local": "20:45",
-  "publicar_em_utc": "2026-12-24T23:45:00Z",
+  "hora_local": "20:00",
+  "publicar_em_utc": "2026-12-24T23:00:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-TRI-001"
+  ],
+  "titulo": "Peça: Tricô Keyla Chumbo",
+  "arquivos": [
+   "instagram/midia/feed/SF-TRI-001.jpg"
+  ],
+  "legenda": "Tricô Keyla Chumbo ✨\n\nDe R$ 548,00 por R$ 389,90. Condição especial enquanto durar o estoque.\n\nTricô com elegância.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#tricot #modainverno #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-24_2020_story_SF-BLU-015",
+  "data": "2026-12-24",
+  "hora_local": "20:20",
+  "publicar_em_utc": "2026-12-24T23:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-015"
+  ],
+  "titulo": "Story: Cropped Detalhe Renda",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-015.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-24_2120_story_SF-CJT-002",
+  "data": "2026-12-24",
+  "hora_local": "21:20",
+  "publicar_em_utc": "2026-12-25T00:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CJT-002"
+  ],
+  "titulo": "Story: Colete Alongado Risca de Giz",
+  "arquivos": [
+   "instagram/midia/stories/SF-CJT-002.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-25_0820_story_SF-BLU-027",
+  "data": "2026-12-25",
+  "hora_local": "08:20",
+  "publicar_em_utc": "2026-12-25T11:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-027"
+  ],
+  "titulo": "Story: Polo Listrada Gola Tricoline",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-027.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-25_0920_story_SF-VES-004",
+  "data": "2026-12-25",
+  "hora_local": "09:20",
+  "publicar_em_utc": "2026-12-25T12:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-004"
+  ],
+  "titulo": "Story: Vestido Ana",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-004.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-25_1020_story_SF-BLU-037",
+  "data": "2026-12-25",
+  "hora_local": "10:20",
+  "publicar_em_utc": "2026-12-25T13:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-037"
+  ],
+  "titulo": "Story: Top Alças Gorgorão Marinho",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-037.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-25_1120_story_SF-VES-005",
+  "data": "2026-12-25",
+  "hora_local": "11:20",
+  "publicar_em_utc": "2026-12-25T14:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-005"
+  ],
+  "titulo": "Story: Vestido Jeans",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-005.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-25_1200_feed_SF-VES-013",
+  "data": "2026-12-25",
+  "hora_local": "12:00",
+  "publicar_em_utc": "2026-12-25T15:00:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-VES-013"
+  ],
+  "titulo": "Peça: Vestido Preto Midi Assimétrico",
+  "arquivos": [
+   "instagram/midia/feed/SF-VES-013.jpg"
+  ],
+  "legenda": "Novidade no nosso catálogo: Vestido Preto Midi Assimétrico 🤍\n\nR$ 389,90 ou em até 3x sem juros.\n\nFeminilidade com presença, sem esforço.\n\nProve no conforto da sua casa, em Franca/SP. Agende pelo WhatsApp (16) 99378-9775. Catálogo completo: susanafreitasstore.com.br (link na bio). ✨\n\n#vestidofeminino #vestidoselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-25_1220_story_SF-CAL-012",
+  "data": "2026-12-25",
+  "hora_local": "12:20",
+  "publicar_em_utc": "2026-12-25T15:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CAL-012"
+  ],
+  "titulo": "Story: Calça Jennifer Bege",
+  "arquivos": [
+   "instagram/midia/stories/SF-CAL-012.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-25_1320_story_SF-BLU-018",
+  "data": "2026-12-25",
+  "hora_local": "13:20",
+  "publicar_em_utc": "2026-12-25T16:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-018"
+  ],
+  "titulo": "Story: Blusa Zoe",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-018.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-25_1420_story_SF-VES-021",
+  "data": "2026-12-25",
+  "hora_local": "14:20",
+  "publicar_em_utc": "2026-12-25T17:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-021"
+  ],
+  "titulo": "Story: Vestido Peplum Bordado",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-021.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-25_1520_story_SF-CJT-003",
+  "data": "2026-12-25",
+  "hora_local": "15:20",
+  "publicar_em_utc": "2026-12-25T18:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CJT-003"
+  ],
+  "titulo": "Story: Conjunto Formentera",
+  "arquivos": [
+   "instagram/midia/stories/SF-CJT-003.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-25_1620_story_SF-SAI-001",
+  "data": "2026-12-25",
+  "hora_local": "16:20",
+  "publicar_em_utc": "2026-12-25T19:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-SAI-001"
+  ],
+  "titulo": "Story: Shorts Saia Detalhe Renda",
+  "arquivos": [
+   "instagram/midia/stories/SF-SAI-001.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-25_1720_story_SF-CAL-003",
+  "data": "2026-12-25",
+  "hora_local": "17:20",
+  "publicar_em_utc": "2026-12-25T20:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CAL-003"
+  ],
+  "titulo": "Story: Calça Hermione Marrom",
+  "arquivos": [
+   "instagram/midia/stories/SF-CAL-003.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-25_1820_story_SF-VES-014",
+  "data": "2026-12-25",
+  "hora_local": "18:20",
+  "publicar_em_utc": "2026-12-25T21:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-014"
+  ],
+  "titulo": "Story: Vestido Amanda Preto",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-014.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-25_1920_story_SF-BLU-056",
+  "data": "2026-12-25",
+  "hora_local": "19:20",
+  "publicar_em_utc": "2026-12-25T22:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-056"
+  ],
+  "titulo": "Story: Blusa Poliane Cinza",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-056.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-25_2000_feed_SF-BLU-046",
+  "data": "2026-12-25",
+  "hora_local": "20:00",
+  "publicar_em_utc": "2026-12-25T23:00:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-BLU-046"
+  ],
+  "titulo": "Peça: Blusa Leoní Rosa",
+  "arquivos": [
+   "instagram/midia/feed/SF-BLU-046.jpg"
+  ],
+  "legenda": "Blusa Leoní Rosa, uma escolha da nossa curadoria ✨\n\nR$ 119,90 ou em até 3x sem juros.\n\nSimples de usar, difícil de esquecer.\n\nGostou? Chame no WhatsApp (16) 99378-9775 e a gente leva a peça até você. Mais opções em susanafreitasstore.com.br (link na bio). 🤍\n\n#blusafeminina #blusaselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-25_2020_story_SF-TRI-001",
+  "data": "2026-12-25",
+  "hora_local": "20:20",
+  "publicar_em_utc": "2026-12-25T23:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-TRI-001"
+  ],
+  "titulo": "Story: Tricô Keyla Chumbo",
+  "arquivos": [
+   "instagram/midia/stories/SF-TRI-001.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-25_2120_story_SF-CJT-004",
+  "data": "2026-12-25",
+  "hora_local": "21:20",
+  "publicar_em_utc": "2026-12-26T00:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CJT-004"
+  ],
+  "titulo": "Story: Conjunto Málaga",
+  "arquivos": [
+   "instagram/midia/stories/SF-CJT-004.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-26_0820_story_SF-BLU-024",
+  "data": "2026-12-26",
+  "hora_local": "08:20",
+  "publicar_em_utc": "2026-12-26T11:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-024"
+  ],
+  "titulo": "Story: Blusa June Off White",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-024.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-26_0920_story_SF-VES-017",
+  "data": "2026-12-26",
+  "hora_local": "09:20",
+  "publicar_em_utc": "2026-12-26T12:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-017"
+  ],
+  "titulo": "Story: Vestido Longo Vichy Génova",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-017.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-26_1020_story_SF-BLU-010",
+  "data": "2026-12-26",
+  "hora_local": "10:20",
+  "publicar_em_utc": "2026-12-26T13:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-010"
+  ],
+  "titulo": "Story: Blusa Gloria Marinho",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-010.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-26_1120_story_SF-VES-002",
+  "data": "2026-12-26",
+  "hora_local": "11:20",
+  "publicar_em_utc": "2026-12-26T14:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-002"
+  ],
+  "titulo": "Story: Vestido Power Francine",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-002.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-26_1200_feed_SF-CAL-003",
+  "data": "2026-12-26",
+  "hora_local": "12:00",
+  "publicar_em_utc": "2026-12-26T15:00:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-CAL-003"
+  ],
+  "titulo": "Peça: Calça Hermione Marrom",
+  "arquivos": [
+   "instagram/midia/feed/SF-CAL-003.jpg"
+  ],
+  "legenda": "Calça Hermione Marrom ✨\n\nR$ 199,90 ou em até 3x sem juros.\n\nPara a rotina que não para, sem perder a elegância.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#calcafeminina #calcas #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-26_1220_story_SF-BLU-014",
+  "data": "2026-12-26",
+  "hora_local": "12:20",
+  "publicar_em_utc": "2026-12-26T15:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-014"
+  ],
+  "titulo": "Story: Blusa Polo Listrada Manga Curta",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-014.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-26_1320_story_SF-VES-027",
+  "data": "2026-12-26",
+  "hora_local": "13:20",
+  "publicar_em_utc": "2026-12-26T16:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-027"
+  ],
+  "titulo": "Story: Vestido Babados Helen",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-027.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-26_1420_story_SF-BLU-021",
+  "data": "2026-12-26",
+  "hora_local": "14:20",
+  "publicar_em_utc": "2026-12-26T17:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-021"
+  ],
+  "titulo": "Story: T-Shirt Malha Básica",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-021.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-26_1520_story_SF-CJT-001",
+  "data": "2026-12-26",
+  "hora_local": "15:20",
+  "publicar_em_utc": "2026-12-26T18:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CJT-001"
+  ],
+  "titulo": "Story: Conjunto Branco Lacinho",
+  "arquivos": [
+   "instagram/midia/stories/SF-CJT-001.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-26_1620_story_SF-CAL-005",
+  "data": "2026-12-26",
+  "hora_local": "16:20",
+  "publicar_em_utc": "2026-12-26T19:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CAL-005"
+  ],
+  "titulo": "Story: Calça Hermione",
+  "arquivos": [
+   "instagram/midia/stories/SF-CAL-005.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-26_1720_story_SF-VES-028",
+  "data": "2026-12-26",
+  "hora_local": "17:20",
+  "publicar_em_utc": "2026-12-26T20:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-028"
+  ],
+  "titulo": "Story: Vestido Midi com Detalhe Busto",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-028.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-26_1820_story_SF-BLU-022",
+  "data": "2026-12-26",
+  "hora_local": "18:20",
+  "publicar_em_utc": "2026-12-26T21:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-022"
+  ],
+  "titulo": "Story: Blusa Julie Azul",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-022.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-26_1920_story_SF-TRI-005",
+  "data": "2026-12-26",
+  "hora_local": "19:20",
+  "publicar_em_utc": "2026-12-26T22:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-TRI-005"
+  ],
+  "titulo": "Story: Blusa Tricot Hellena",
+  "arquivos": [
+   "instagram/midia/stories/SF-TRI-005.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-26_2000_feed_SF-VES-015",
+  "data": "2026-12-26",
+  "hora_local": "20:00",
+  "publicar_em_utc": "2026-12-26T23:00:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-VES-015"
+  ],
+  "titulo": "Peça: Vestido Midi com Recorte Busto",
+  "arquivos": [
+   "instagram/midia/feed/SF-VES-015.jpg"
+  ],
+  "legenda": "Novidade no nosso catálogo: Vestido Midi com Recorte Busto 🤍\n\nR$ 439,90 ou em até 3x sem juros.\n\nFeminilidade com presença, sem esforço.\n\nProve no conforto da sua casa, em Franca/SP. Agende pelo WhatsApp (16) 99378-9775. Catálogo completo: susanafreitasstore.com.br (link na bio). ✨\n\n#vestidofeminino #vestidoselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-26_2020_story_SF-SAI-006",
+  "data": "2026-12-26",
+  "hora_local": "20:20",
+  "publicar_em_utc": "2026-12-26T23:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-SAI-006"
+  ],
+  "titulo": "Story: Saia Babados",
+  "arquivos": [
+   "instagram/midia/stories/SF-SAI-006.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-26_2120_story_SF-CJT-010",
+  "data": "2026-12-26",
+  "hora_local": "21:20",
+  "publicar_em_utc": "2026-12-27T00:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CJT-010"
+  ],
+  "titulo": "Story: Macacão Balloon Gianna Natural",
+  "arquivos": [
+   "instagram/midia/stories/SF-CJT-010.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-27_0820_story_SF-VES-006",
+  "data": "2026-12-27",
+  "hora_local": "08:20",
+  "publicar_em_utc": "2026-12-27T11:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-006"
+  ],
+  "titulo": "Story: Vestido Ella",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-006.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-27_0920_story_SF-BLU-023",
+  "data": "2026-12-27",
+  "hora_local": "09:20",
+  "publicar_em_utc": "2026-12-27T12:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-023"
+  ],
+  "titulo": "Story: Blusa Julie Bege",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-023.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-27_1020_story_SF-VES-007",
+  "data": "2026-12-27",
+  "hora_local": "10:20",
+  "publicar_em_utc": "2026-12-27T13:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-007"
+  ],
+  "titulo": "Story: Vestido Luna",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-007.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-27_1030_feed_SF-CJT-003",
+  "data": "2026-12-27",
+  "hora_local": "10:30",
+  "publicar_em_utc": "2026-12-27T13:30:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-CJT-003"
+  ],
+  "titulo": "Peça: Conjunto Formentera",
+  "arquivos": [
+   "instagram/midia/feed/SF-CJT-003.jpg"
+  ],
+  "legenda": "Conjunto Formentera, uma escolha da nossa curadoria ✨\n\nDe R$ 660,00 por R$ 519,90. Condição especial enquanto durar o estoque.\n\nLook pronto, sem precisar pensar muito.\n\nGostou? Chame no WhatsApp (16) 99378-9775 e a gente leva a peça até você. Mais opções em susanafreitasstore.com.br (link na bio). 🤍\n\n#conjuntofeminino #conjuntoelegante #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-27_1120_story_SF-BLU-030",
+  "data": "2026-12-27",
+  "hora_local": "11:20",
+  "publicar_em_utc": "2026-12-27T14:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-030"
+  ],
+  "titulo": "Story: Blusa Ester",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-030.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-27_1220_story_SF-VES-015",
+  "data": "2026-12-27",
+  "hora_local": "12:20",
+  "publicar_em_utc": "2026-12-27T15:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-015"
+  ],
+  "titulo": "Story: Vestido Midi com Recorte Busto",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-015.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-27_1320_story_SF-BLU-034",
+  "data": "2026-12-27",
+  "hora_local": "13:20",
+  "publicar_em_utc": "2026-12-27T16:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-034"
+  ],
+  "titulo": "Story: Blusa Lenir",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-034.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-27_1420_story_SF-VES-029",
+  "data": "2026-12-27",
+  "hora_local": "14:20",
+  "publicar_em_utc": "2026-12-27T17:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-029"
+  ],
+  "titulo": "Story: Vestido de Laise Branco",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-029.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-27_1520_story_SF-CAL-008",
+  "data": "2026-12-27",
+  "hora_local": "15:20",
+  "publicar_em_utc": "2026-12-27T18:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CAL-008"
+  ],
+  "titulo": "Story: Calça Uxia Preto",
+  "arquivos": [
+   "instagram/midia/stories/SF-CAL-008.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-27_1620_story_SF-VES-030",
+  "data": "2026-12-27",
+  "hora_local": "16:20",
+  "publicar_em_utc": "2026-12-27T19:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-030"
+  ],
+  "titulo": "Story: Vestido Jaqueline",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-030.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-27_1720_story_SF-BLU-032",
+  "data": "2026-12-27",
+  "hora_local": "17:20",
+  "publicar_em_utc": "2026-12-27T20:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-032"
+  ],
+  "titulo": "Story: Blusa Juçara Verde",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-032.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-27_1800_feed_SF-BLU-047",
+  "data": "2026-12-27",
+  "hora_local": "18:00",
+  "publicar_em_utc": "2026-12-27T21:00:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-BLU-047"
+  ],
+  "titulo": "Peça: Blusa Helina Areia",
+  "arquivos": [
+   "instagram/midia/feed/SF-BLU-047.jpg"
+  ],
+  "legenda": "Blusa Helina Areia ✨\n\nR$ 99,90 ou em até 3x sem juros.\n\nA peça que muda o look inteiro.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#blusafeminina #blusaselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-27_1820_story_SF-TRI-003",
+  "data": "2026-12-27",
+  "hora_local": "18:20",
+  "publicar_em_utc": "2026-12-27T21:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-TRI-003"
+  ],
+  "titulo": "Story: Tricot Stripe",
+  "arquivos": [
+   "instagram/midia/stories/SF-TRI-003.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-27_1920_story_SF-SAI-002",
+  "data": "2026-12-27",
+  "hora_local": "19:20",
+  "publicar_em_utc": "2026-12-27T22:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-SAI-002"
+  ],
+  "titulo": "Story: Shorts Beca Rosa",
+  "arquivos": [
+   "instagram/midia/stories/SF-SAI-002.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-27_2020_story_SF-CJT-006",
+  "data": "2026-12-27",
+  "hora_local": "20:20",
+  "publicar_em_utc": "2026-12-27T23:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CJT-006"
+  ],
+  "titulo": "Story: Casaco Trench Manga Curta",
+  "arquivos": [
+   "instagram/midia/stories/SF-CJT-006.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-27_2120_story_SF-CAL-001",
+  "data": "2026-12-27",
+  "hora_local": "21:20",
+  "publicar_em_utc": "2026-12-28T00:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CAL-001"
+  ],
+  "titulo": "Story: Calça Barrel Alta Lue",
+  "arquivos": [
+   "instagram/midia/stories/SF-CAL-001.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-28_0820_story_SF-BLU-058",
+  "data": "2026-12-28",
+  "hora_local": "08:20",
+  "publicar_em_utc": "2026-12-28T11:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-058"
+  ],
+  "titulo": "Story: Blusa Assimétrica Vivo Contrastante Off White",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-058.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-28_0920_story_SF-VES-031",
+  "data": "2026-12-28",
+  "hora_local": "09:20",
+  "publicar_em_utc": "2026-12-28T12:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-031"
+  ],
+  "titulo": "Story: Vestido Morgana Marinho",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-031.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-28_1020_story_SF-BLU-036",
+  "data": "2026-12-28",
+  "hora_local": "10:20",
+  "publicar_em_utc": "2026-12-28T13:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-036"
+  ],
+  "titulo": "Story: Blusa Maya",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-036.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-28_1120_story_SF-VES-013",
+  "data": "2026-12-28",
+  "hora_local": "11:20",
+  "publicar_em_utc": "2026-12-28T14:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-013"
+  ],
+  "titulo": "Story: Vestido Preto Midi Assimétrico",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-013.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-28_1200_feed_SF-SAI-004",
+  "data": "2026-12-28",
+  "hora_local": "12:00",
+  "publicar_em_utc": "2026-12-28T15:00:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-SAI-004"
+  ],
+  "titulo": "Peça: Saia Cargo",
+  "arquivos": [
+   "instagram/midia/feed/SF-SAI-004.jpg"
+  ],
+  "legenda": "Novidade no nosso catálogo: Saia Cargo 🤍\n\nR$ 369,90 ou em até 3x sem juros.\n\nLeveza e elegância para compor o look.\n\nProve no conforto da sua casa, em Franca/SP. Agende pelo WhatsApp (16) 99378-9775. Catálogo completo: susanafreitasstore.com.br (link na bio). ✨\n\n#saiafeminina #saias #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-28_1220_story_SF-BLU-009",
+  "data": "2026-12-28",
+  "hora_local": "12:20",
+  "publicar_em_utc": "2026-12-28T15:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-009"
+  ],
+  "titulo": "Story: Blusa Edwina Marinho",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-009.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-28_1320_story_SF-CJT-007",
+  "data": "2026-12-28",
+  "hora_local": "13:20",
+  "publicar_em_utc": "2026-12-28T16:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CJT-007"
+  ],
+  "titulo": "Story: Conjunto Colete Frente Única com Shorts",
+  "arquivos": [
+   "instagram/midia/stories/SF-CJT-007.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-28_1420_story_SF-CAL-009",
+  "data": "2026-12-28",
+  "hora_local": "14:20",
+  "publicar_em_utc": "2026-12-28T17:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CAL-009"
+  ],
+  "titulo": "Story: Calça Jeans Mariah",
+  "arquivos": [
+   "instagram/midia/stories/SF-CAL-009.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-28_1520_story_SF-VES-024",
+  "data": "2026-12-28",
+  "hora_local": "15:20",
+  "publicar_em_utc": "2026-12-28T18:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-024"
+  ],
+  "titulo": "Story: Vestido Tomara que Caia Verde",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-024.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-28_1620_story_SF-BLU-028",
+  "data": "2026-12-28",
+  "hora_local": "16:20",
+  "publicar_em_utc": "2026-12-28T19:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-028"
+  ],
+  "titulo": "Story: Blusa Ursa Azul",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-028.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-28_1720_story_SF-TRI-001",
+  "data": "2026-12-28",
+  "hora_local": "17:20",
+  "publicar_em_utc": "2026-12-28T20:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-TRI-001"
+  ],
+  "titulo": "Story: Tricô Keyla Chumbo",
+  "arquivos": [
+   "instagram/midia/stories/SF-TRI-001.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-28_1820_story_SF-BLU-020",
+  "data": "2026-12-28",
+  "hora_local": "18:20",
+  "publicar_em_utc": "2026-12-28T21:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-020"
+  ],
+  "titulo": "Story: Regata Decote V",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-020.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-28_1920_story_SF-CJT-002",
+  "data": "2026-12-28",
+  "hora_local": "19:20",
+  "publicar_em_utc": "2026-12-28T22:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CJT-002"
+  ],
+  "titulo": "Story: Colete Alongado Risca de Giz",
+  "arquivos": [
+   "instagram/midia/stories/SF-CJT-002.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-28_2000_feed_SF-VES-020",
+  "data": "2026-12-28",
+  "hora_local": "20:00",
+  "publicar_em_utc": "2026-12-28T23:00:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-VES-020"
+  ],
+  "titulo": "Peça: Vestido Maje",
+  "arquivos": [
+   "instagram/midia/feed/SF-VES-020.jpg"
+  ],
+  "legenda": "Vestido Maje, uma escolha da nossa curadoria ✨\n\nR$ 189,90 ou em até 3x sem juros.\n\nPeça-chave para quem gosta de estar elegante com leveza.\n\nGostou? Chame no WhatsApp (16) 99378-9775 e a gente leva a peça até você. Mais opções em susanafreitasstore.com.br (link na bio). 🤍\n\n#vestidofeminino #vestidoselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-28_2020_story_SF-CAL-011",
+  "data": "2026-12-28",
+  "hora_local": "20:20",
+  "publicar_em_utc": "2026-12-28T23:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CAL-011"
+  ],
+  "titulo": "Story: Calça Jeans Barrel Cropped Rebeca",
+  "arquivos": [
+   "instagram/midia/stories/SF-CAL-011.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-28_2120_story_SF-VES-025",
+  "data": "2026-12-28",
+  "hora_local": "21:20",
+  "publicar_em_utc": "2026-12-29T00:20:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
@@ -5517,6 +7455,822 @@
   "titulo": "Story: Vestido Midi Marinho Recorte Busto",
   "arquivos": [
    "instagram/midia/stories/SF-VES-025.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-29_0820_story_SF-VES-026",
+  "data": "2026-12-29",
+  "hora_local": "08:20",
+  "publicar_em_utc": "2026-12-29T11:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-026"
+  ],
+  "titulo": "Story: Vestido Midi Branco Recorte Busto",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-026.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-29_0920_story_SF-BLU-004",
+  "data": "2026-12-29",
+  "hora_local": "09:20",
+  "publicar_em_utc": "2026-12-29T12:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-004"
+  ],
+  "titulo": "Story: Blusa Nula Manga",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-004.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-29_1020_story_SF-VES-018",
+  "data": "2026-12-29",
+  "hora_local": "10:20",
+  "publicar_em_utc": "2026-12-29T13:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-018"
+  ],
+  "titulo": "Story: Vestido Macaquinho",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-018.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-29_1120_story_SF-BLU-005",
+  "data": "2026-12-29",
+  "hora_local": "11:20",
+  "publicar_em_utc": "2026-12-29T14:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-005"
+  ],
+  "titulo": "Story: Blusa Manga Chifon",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-005.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-29_1200_feed_SF-BLU-051",
+  "data": "2026-12-29",
+  "hora_local": "12:00",
+  "publicar_em_utc": "2026-12-29T15:00:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-BLU-051"
+  ],
+  "titulo": "Peça: Blusa Batinha Amarração Alças Poá",
+  "arquivos": [
+   "instagram/midia/feed/SF-BLU-051.jpg"
+  ],
+  "legenda": "Blusa Batinha Amarração Alças Poá ✨\n\nR$ 259,90 ou em até 3x sem juros.\n\nA peça que muda o look inteiro.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#blusafeminina #blusaselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-29_1220_story_SF-VES-001",
+  "data": "2026-12-29",
+  "hora_local": "12:20",
+  "publicar_em_utc": "2026-12-29T15:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-001"
+  ],
+  "titulo": "Story: Vestido Anya",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-001.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-29_1320_story_SF-CAL-013",
+  "data": "2026-12-29",
+  "hora_local": "13:20",
+  "publicar_em_utc": "2026-12-29T16:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CAL-013"
+  ],
+  "titulo": "Story: Calça Maria Alfaiataria Bege",
+  "arquivos": [
+   "instagram/midia/stories/SF-CAL-013.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-29_1420_story_SF-VES-019",
+  "data": "2026-12-29",
+  "hora_local": "14:20",
+  "publicar_em_utc": "2026-12-29T17:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-019"
+  ],
+  "titulo": "Story: Vestido Mila Marrom",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-019.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-29_1520_story_SF-BLU-033",
+  "data": "2026-12-29",
+  "hora_local": "15:20",
+  "publicar_em_utc": "2026-12-29T18:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-033"
+  ],
+  "titulo": "Story: Top Amélia Espresso",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-033.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-29_1620_story_SF-CJT-008",
+  "data": "2026-12-29",
+  "hora_local": "16:20",
+  "publicar_em_utc": "2026-12-29T19:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CJT-008"
+  ],
+  "titulo": "Story: Saia Evasê Poá",
+  "arquivos": [
+   "instagram/midia/stories/SF-CJT-008.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-29_1720_story_SF-SAI-004",
+  "data": "2026-12-29",
+  "hora_local": "17:20",
+  "publicar_em_utc": "2026-12-29T20:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-SAI-004"
+  ],
+  "titulo": "Story: Saia Cargo",
+  "arquivos": [
+   "instagram/midia/stories/SF-SAI-004.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-29_1820_story_SF-CJT-003",
+  "data": "2026-12-29",
+  "hora_local": "18:20",
+  "publicar_em_utc": "2026-12-29T21:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CJT-003"
+  ],
+  "titulo": "Story: Conjunto Formentera",
+  "arquivos": [
+   "instagram/midia/stories/SF-CJT-003.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-29_1920_story_SF-CAL-014",
+  "data": "2026-12-29",
+  "hora_local": "19:20",
+  "publicar_em_utc": "2026-12-29T22:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CAL-014"
+  ],
+  "titulo": "Story: Calça Maria Alfaiataria Marinho",
+  "arquivos": [
+   "instagram/midia/stories/SF-CAL-014.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-29_2000_feed_SF-TRI-003",
+  "data": "2026-12-29",
+  "hora_local": "20:00",
+  "publicar_em_utc": "2026-12-29T23:00:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-TRI-003"
+  ],
+  "titulo": "Peça: Tricot Stripe",
+  "arquivos": [
+   "instagram/midia/feed/SF-TRI-003.jpg"
+  ],
+  "legenda": "Novidade no nosso catálogo: Tricot Stripe 🤍\n\nR$ 259,90 ou em até 3x sem juros.\n\nTricô com elegância.\n\nProve no conforto da sua casa, em Franca/SP. Agende pelo WhatsApp (16) 99378-9775. Catálogo completo: susanafreitasstore.com.br (link na bio). ✨\n\n#tricot #modainverno #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-29_2020_story_SF-VES-022",
+  "data": "2026-12-29",
+  "hora_local": "20:20",
+  "publicar_em_utc": "2026-12-29T23:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-022"
+  ],
+  "titulo": "Story: Vestido Isis Vermelho",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-022.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-29_2120_story_SF-BLU-038",
+  "data": "2026-12-29",
+  "hora_local": "21:20",
+  "publicar_em_utc": "2026-12-30T00:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-038"
+  ],
+  "titulo": "Story: Blusa Lisete Off-White",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-038.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-30_0820_story_SF-BLU-039",
+  "data": "2026-12-30",
+  "hora_local": "08:20",
+  "publicar_em_utc": "2026-12-30T11:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-039"
+  ],
+  "titulo": "Story: Blusa Luana",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-039.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-30_0920_story_SF-VES-011",
+  "data": "2026-12-30",
+  "hora_local": "09:20",
+  "publicar_em_utc": "2026-12-30T12:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-011"
+  ],
+  "titulo": "Story: Vestido Malha Texturizada",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-011.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-30_1020_story_SF-BLU-040",
+  "data": "2026-12-30",
+  "hora_local": "10:20",
+  "publicar_em_utc": "2026-12-30T13:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-040"
+  ],
+  "titulo": "Story: Regata Fresh",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-040.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-30_1120_story_SF-VES-020",
+  "data": "2026-12-30",
+  "hora_local": "11:20",
+  "publicar_em_utc": "2026-12-30T14:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-020"
+  ],
+  "titulo": "Story: Vestido Maje",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-020.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-30_1200_feed_SF-VES-023",
+  "data": "2026-12-30",
+  "hora_local": "12:00",
+  "publicar_em_utc": "2026-12-30T15:00:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-VES-023"
+  ],
+  "titulo": "Peça: Vestido Tricô",
+  "arquivos": [
+   "instagram/midia/feed/SF-VES-023.jpg"
+  ],
+  "legenda": "Vestido Tricô, uma escolha da nossa curadoria ✨\n\nR$ 379,90 ou em até 3x sem juros.\n\nPeça-chave para quem gosta de estar elegante com leveza.\n\nGostou? Chame no WhatsApp (16) 99378-9775 e a gente leva a peça até você. Mais opções em susanafreitasstore.com.br (link na bio). 🤍\n\n#vestidofeminino #vestidoselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-30_1220_story_SF-CAL-004",
+  "data": "2026-12-30",
+  "hora_local": "12:20",
+  "publicar_em_utc": "2026-12-30T15:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CAL-004"
+  ],
+  "titulo": "Story: Calça Reta Alta Jade Ricci",
+  "arquivos": [
+   "instagram/midia/stories/SF-CAL-004.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-30_1320_story_SF-BLU-001",
+  "data": "2026-12-30",
+  "hora_local": "13:20",
+  "publicar_em_utc": "2026-12-30T16:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-001"
+  ],
+  "titulo": "Story: Vestido Estampado Marrom",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-001.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-30_1420_story_SF-BLU-045",
+  "data": "2026-12-30",
+  "hora_local": "14:20",
+  "publicar_em_utc": "2026-12-30T17:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-045"
+  ],
+  "titulo": "Story: Blusa Hilary Creme",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-045.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-30_1520_story_SF-CJT-004",
+  "data": "2026-12-30",
+  "hora_local": "15:20",
+  "publicar_em_utc": "2026-12-30T18:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CJT-004"
+  ],
+  "titulo": "Story: Conjunto Málaga",
+  "arquivos": [
+   "instagram/midia/stories/SF-CJT-004.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-30_1620_story_SF-SAI-005",
+  "data": "2026-12-30",
+  "hora_local": "16:20",
+  "publicar_em_utc": "2026-12-30T19:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-SAI-005"
+  ],
+  "titulo": "Story: Saia Gorgorão Marinho",
+  "arquivos": [
+   "instagram/midia/stories/SF-SAI-005.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-30_1720_story_SF-CJT-001",
+  "data": "2026-12-30",
+  "hora_local": "17:20",
+  "publicar_em_utc": "2026-12-30T20:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CJT-001"
+  ],
+  "titulo": "Story: Conjunto Branco Lacinho",
+  "arquivos": [
+   "instagram/midia/stories/SF-CJT-001.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-30_1820_story_SF-CAL-007",
+  "data": "2026-12-30",
+  "hora_local": "18:20",
+  "publicar_em_utc": "2026-12-30T21:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CAL-007"
+  ],
+  "titulo": "Story: Calça Reta Alfaiataria Cannes",
+  "arquivos": [
+   "instagram/midia/stories/SF-CAL-007.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-30_1920_story_SF-VES-003",
+  "data": "2026-12-30",
+  "hora_local": "19:20",
+  "publicar_em_utc": "2026-12-30T22:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-003"
+  ],
+  "titulo": "Story: Vestido Melissa",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-003.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-30_2000_feed_SF-BLU-053",
+  "data": "2026-12-30",
+  "hora_local": "20:00",
+  "publicar_em_utc": "2026-12-30T23:00:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-BLU-053"
+  ],
+  "titulo": "Peça: Blusa Mangas Bufantes",
+  "arquivos": [
+   "instagram/midia/feed/SF-BLU-053.jpg"
+  ],
+  "legenda": "Blusa Mangas Bufantes ✨\n\nR$ 419,90 ou em até 3x sem juros.\n\nA peça que muda o look inteiro.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#blusafeminina #blusaselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-30_2020_story_SF-BLU-031",
+  "data": "2026-12-30",
+  "hora_local": "20:20",
+  "publicar_em_utc": "2026-12-30T23:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-031"
+  ],
+  "titulo": "Story: Blusa Gorgorão",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-031.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-30_2120_story_SF-TRI-005",
+  "data": "2026-12-30",
+  "hora_local": "21:20",
+  "publicar_em_utc": "2026-12-31T00:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-TRI-005"
+  ],
+  "titulo": "Story: Blusa Tricot Hellena",
+  "arquivos": [
+   "instagram/midia/stories/SF-TRI-005.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-31_0820_story_SF-BLU-046",
+  "data": "2026-12-31",
+  "hora_local": "08:20",
+  "publicar_em_utc": "2026-12-31T11:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-046"
+  ],
+  "titulo": "Story: Blusa Leoní Rosa",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-046.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-31_0920_story_SF-VES-023",
+  "data": "2026-12-31",
+  "hora_local": "09:20",
+  "publicar_em_utc": "2026-12-31T12:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-023"
+  ],
+  "titulo": "Story: Vestido Tricô",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-023.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-31_1020_story_SF-BLU-047",
+  "data": "2026-12-31",
+  "hora_local": "10:20",
+  "publicar_em_utc": "2026-12-31T13:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-047"
+  ],
+  "titulo": "Story: Blusa Helina Areia",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-047.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-31_1120_story_SF-VES-008",
+  "data": "2026-12-31",
+  "hora_local": "11:20",
+  "publicar_em_utc": "2026-12-31T14:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-008"
+  ],
+  "titulo": "Story: Vestido Lara",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-008.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-31_1200_feed_SF-CAL-004",
+  "data": "2026-12-31",
+  "hora_local": "12:00",
+  "publicar_em_utc": "2026-12-31T15:00:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-CAL-004"
+  ],
+  "titulo": "Peça: Calça Reta Alta Jade Ricci",
+  "arquivos": [
+   "instagram/midia/feed/SF-CAL-004.jpg"
+  ],
+  "legenda": "Novidade no nosso catálogo: Calça Reta Alta Jade Ricci 🤍\n\nR$ 439,00 ou em até 3x sem juros.\n\nPara a rotina que não para, sem perder a elegância.\n\nProve no conforto da sua casa, em Franca/SP. Agende pelo WhatsApp (16) 99378-9775. Catálogo completo: susanafreitasstore.com.br (link na bio). ✨\n\n#calcafeminina #calcas #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-31_1220_story_SF-BLU-048",
+  "data": "2026-12-31",
+  "hora_local": "12:20",
+  "publicar_em_utc": "2026-12-31T15:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-048"
+  ],
+  "titulo": "Story: Blusa Isy Marinho",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-048.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-31_1320_story_SF-VES-004",
+  "data": "2026-12-31",
+  "hora_local": "13:20",
+  "publicar_em_utc": "2026-12-31T16:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-004"
+  ],
+  "titulo": "Story: Vestido Ana",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-004.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-31_1420_story_SF-BLU-049",
+  "data": "2026-12-31",
+  "hora_local": "14:20",
+  "publicar_em_utc": "2026-12-31T17:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-049"
+  ],
+  "titulo": "Story: Blusa Leila",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-049.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-31_1520_story_SF-CJT-010",
+  "data": "2026-12-31",
+  "hora_local": "15:20",
+  "publicar_em_utc": "2026-12-31T18:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CJT-010"
+  ],
+  "titulo": "Story: Macacão Balloon Gianna Natural",
+  "arquivos": [
+   "instagram/midia/stories/SF-CJT-010.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-31_1620_story_SF-SAI-001",
+  "data": "2026-12-31",
+  "hora_local": "16:20",
+  "publicar_em_utc": "2026-12-31T19:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-SAI-001"
+  ],
+  "titulo": "Story: Shorts Saia Detalhe Renda",
+  "arquivos": [
+   "instagram/midia/stories/SF-SAI-001.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-31_1720_story_SF-CAL-015",
+  "data": "2026-12-31",
+  "hora_local": "17:20",
+  "publicar_em_utc": "2026-12-31T20:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CAL-015"
+  ],
+  "titulo": "Story: Calça Pala Removível Alfaiataria Cinza",
+  "arquivos": [
+   "instagram/midia/stories/SF-CAL-015.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-31_1820_story_SF-VES-005",
+  "data": "2026-12-31",
+  "hora_local": "18:20",
+  "publicar_em_utc": "2026-12-31T21:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-005"
+  ],
+  "titulo": "Story: Vestido Jeans",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-005.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-31_1920_story_SF-BLU-051",
+  "data": "2026-12-31",
+  "hora_local": "19:20",
+  "publicar_em_utc": "2026-12-31T22:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-BLU-051"
+  ],
+  "titulo": "Story: Blusa Batinha Amarração Alças Poá",
+  "arquivos": [
+   "instagram/midia/stories/SF-BLU-051.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-31_2000_feed_SF-VES-024",
+  "data": "2026-12-31",
+  "hora_local": "20:00",
+  "publicar_em_utc": "2026-12-31T23:00:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-VES-024"
+  ],
+  "titulo": "Peça: Vestido Tomara que Caia Verde",
+  "arquivos": [
+   "instagram/midia/feed/SF-VES-024.jpg"
+  ],
+  "legenda": "Vestido Tomara que Caia Verde, uma escolha da nossa curadoria ✨\n\nR$ 399,90 ou em até 3x sem juros.\n\nPeça-chave para quem gosta de estar elegante com leveza.\n\nGostou? Chame no WhatsApp (16) 99378-9775 e a gente leva a peça até você. Mais opções em susanafreitasstore.com.br (link na bio). 🤍\n\n#vestidofeminino #vestidoselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-31_2020_story_SF-TRI-003",
+  "data": "2026-12-31",
+  "hora_local": "20:20",
+  "publicar_em_utc": "2026-12-31T23:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-TRI-003"
+  ],
+  "titulo": "Story: Tricot Stripe",
+  "arquivos": [
+   "instagram/midia/stories/SF-TRI-003.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-31_2120_story_SF-CJT-006",
+  "data": "2026-12-31",
+  "hora_local": "21:20",
+  "publicar_em_utc": "2027-01-01T00:20:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-CJT-006"
+  ],
+  "titulo": "Story: Casaco Trench Manga Curta",
+  "arquivos": [
+   "instagram/midia/stories/SF-CJT-006.jpg"
   ],
   "legenda": "",
   "status": "pronto"
