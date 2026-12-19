@@ -192,16 +192,16 @@ def publicar_novas(novas, atual, visto, executar):
         arquivos = [(("story", arte_story))]
         if r["adequada_feed"] and not r["margem_critica"]:
             arquivos.append(("feed", midia.arte_feed(r)))
-        slots = horarios_livres(fila_pub, len(arquivos), agora_utc())
-        for (tipo, arq), (dia, hora) in zip(arquivos, slots):
-            fila_pub.append(dict(
-                id=f"{dia}_{hora.replace(':', '')}_{tipo}_novo_{sku}", data=str(dia), hora_local=hora,
-                publicar_em_utc=cal.utc_str(dia, hora), plataforma="instagram", tipo=tipo, skus=[sku],
-                titulo=f"Novidade: {peca['nome']}", arquivos=[str(arq.relative_to(ROOT)).replace("\\", "/")],
-                legenda="" if tipo == "story" else cal.legenda_single(r, 0), status="pronto"))
+        # um post por hora (agenda_diaria.py): a peca nova ocupa o 1o horario livre da mesma categoria, no lugar da que estava la
+        import agenda_diaria
+        itens = [(tipo, str(arq.relative_to(ROOT)).replace("\\", "/"), "" if tipo == "story" else cal.legenda_single(r, 0))
+                 for tipo, arq in arquivos]
+        visto["pecas"][idp] = dict(peca, sku=sku, situacao="ativa")      # agenda_diaria le a categoria daqui
+        feitos = agenda_diaria.inserir_nova(fila_pub, ler_json(STATUS, {}), sku, peca["categoria"], itens, agora_utc(), nome=peca["nome"])
+        slots = [(d, h) for _, d, h in feitos]
         visto["pecas"][idp] = dict(peca, sku=sku, situacao="ativa")
         resumo.append((idp, peca, sku, f"{len(slots)} post(s) enfileirado(s): " +
-                       ", ".join(f"{t} {d} {h}" for (t, _), (d, h) in zip(arquivos, slots))))
+                       ", ".join(f"{t} {d} {h}" for t, d, h in feitos)))
     if executar and novas:
         fila_pub.sort(key=lambda it: (it["data"], it["hora_local"], it["tipo"]))
         gravar_json(FILA, fila_pub)
@@ -210,6 +210,7 @@ def publicar_novas(novas, atual, visto, executar):
 
 # ---------------------------------------------------------------- prioridade das pecas novas
 DIAS_PRIORIDADE = 14          # peca recem-cadastrada no site tem prioridade na fila por este numero de dias
+PRIORIZAR_REORDENA = False   # ver priorizar_novas
 MARGEM_MIN = 90               # nao mexe em itens que saem nos proximos N minutos (o robo pode estar publicando)
 
 
@@ -220,6 +221,8 @@ def priorizar_novas(visto, executar):
     e sem status ficam em ordem 'pecas novas primeiro, o resto na ordem de antes'. Reels e carrosseis nao mudam.
     Idempotente: pode rodar a cada ciclo. Roda sempre que `executar`, para valer em todo lote novo.
     """
+    if not PRIORIZAR_REORDENA:
+        return 0     # agenda_diaria.py ja poe a peca nova no 1o horario da categoria; reordenar aqui desmontaria a quantidade por categoria
     fila = ler_json(FILA, [])
     status = ler_json(STATUS, {})
     corte = (agora_utc() - dt.timedelta(days=DIAS_PRIORIDADE)).strftime("%Y-%m-%d")
