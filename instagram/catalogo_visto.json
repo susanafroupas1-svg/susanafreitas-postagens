@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T12:24:39Z",
+ "atualizado_em": "2026-12-19T12:25:46Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1439,6 +1439,28 @@
    "selo": false,
    "cadastro": "2026-12-15",
    "sku": "SF-BLU-058",
+   "situacao": "ativa"
+  },
+  "1797683108659-8mmgvpex5": {
+   "nome": "Blusa Helena",
+   "categoria": "Blusas",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1797683108659-8mmgvpex5.jpg",
+   "preco_por": 119.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-19",
+   "sku": "SF-BLU-059",
+   "situacao": "ativa"
+  },
+  "1797683133839-56fkp40ln": {
+   "nome": "Regata Peplum",
+   "categoria": "Blusas",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1797683133839-56fkp40ln.jpg",
+   "preco_por": 159.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-19",
+   "sku": "SF-BLU-060",
    "situacao": "ativa"
   }
  }
