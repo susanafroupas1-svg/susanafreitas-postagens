@@ -6508,18 +6508,18 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-25_2100_story_SF-CJT-008",
+  "id": "2026-12-25_2100_story_SF-CJT-006",
   "data": "2026-12-25",
   "hora_local": "21:00",
   "publicar_em_utc": "2026-12-26T00:00:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
-   "SF-CJT-008"
+   "SF-CJT-006"
   ],
-  "titulo": "Story: Saia Evasê Poá",
+  "titulo": "Story: Casaco Trench Manga Curta",
   "arquivos": [
-   "instagram/midia/stories/SF-CJT-008.jpg"
+   "instagram/midia/stories/SF-CJT-006.jpg"
   ],
   "legenda": "",
   "status": "pronto"
@@ -7613,18 +7613,18 @@
   "status": "pronto"
  },
  {
-  "id": "2026-12-30_1600_story_SF-CJT-008",
+  "id": "2026-12-30_1600_story_SF-CJT-006",
   "data": "2026-12-30",
   "hora_local": "16:00",
   "publicar_em_utc": "2026-12-30T19:00:00Z",
   "plataforma": "instagram",
   "tipo": "story",
   "skus": [
-   "SF-CJT-008"
+   "SF-CJT-006"
   ],
-  "titulo": "Story: Saia Evasê Poá",
+  "titulo": "Story: Casaco Trench Manga Curta",
   "arquivos": [
-   "instagram/midia/stories/SF-CJT-008.jpg"
+   "instagram/midia/stories/SF-CJT-006.jpg"
   ],
   "legenda": "",
   "status": "pronto"

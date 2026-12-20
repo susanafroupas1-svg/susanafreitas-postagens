@@ -208,6 +208,31 @@ def publicar_novas(novas, atual, visto, executar):
     return resumo
 
 
+# ---------------------------------------------------------------- peca alterada no site (nome, preco, foto)
+def refazer_pecas(visto, skus):
+    """Refaz story/feed da peca com o nome e o preco atuais e atualiza as legendas dos posts ainda nao publicados."""
+    import midia, re
+    cal = base_calendario()
+    fila, status = ler_json(FILA, []), ler_json(STATUS, {})
+    por_sku = {v["sku"]: (idp, v) for idp, v in visto["pecas"].items()}
+    for sku in skus:
+        idp, peca = por_sku[sku]
+        r = montar_linha(sku, peca, idp)
+        midia.arte_story(r, forcar=True)
+        if (midia.FEED_DIR / f"{sku}.jpg").exists():
+            midia.arte_feed(r, forcar=True)
+        for it in fila:
+            if sku not in it["skus"] or status.get(it["id"], {}).get("status") in FINAIS:
+                continue
+            if it["tipo"] == "feed" and len(it["skus"]) == 1:
+                it["legenda"] = cal.legenda_single(r, 0); it["titulo"] = f"Peça: {peca['nome']}"
+            elif it["tipo"] == "reel":
+                it["legenda"] = cal.legenda_reel(r, 0); it["titulo"] = f"Reel: {peca['nome']}"
+            elif it["tipo"] == "story":
+                it["titulo"] = f"Story: {peca['nome']}"
+    gravar_json(FILA, fila)
+
+
 # ---------------------------------------------------------------- prioridade das pecas novas
 DIAS_PRIORIDADE = 14          # peca recem-cadastrada no site tem prioridade na fila por este numero de dias
 PRIORIZAR_REORDENA = False   # ver priorizar_novas
@@ -335,8 +360,12 @@ def main():
     for i in voltaram:
         visto["pecas"][i].update(situacao="ativa")
         visto["pecas"][i].pop("removida_em", None)
-    for i in set(atual) & ativas:   # mantem nome/preco/foto atualizados
-        visto["pecas"][i].update({k: atual[i][k] for k in ("nome", "preco_por", "preco_de", "selo", "image_url")})
+    alteradas = []
+    for i in set(atual) & ativas:   # mantem nome/preco/categoria/foto atualizados; se mudou o que aparece na arte, refaz arte e legendas
+        v = visto["pecas"][i]
+        if any(v.get(k) != atual[i][k] for k in ("nome", "preco_por", "preco_de", "image_url")):
+            alteradas.append(i)
+        v.update({k: atual[i][k] for k in ("nome", "categoria", "preco_por", "preco_de", "selo", "image_url")})
 
     for i in removidas:
         v = visto["pecas"][i]
@@ -357,6 +386,11 @@ def main():
             ja_postados.append(it)
     if ja_postados:
         print(f"  (mantidos no Instagram, ja publicados: {len(ja_postados)} -> " + ", ".join(it["id"] for it in ja_postados) + ")")
+
+    if a.executar and alteradas:
+        for i in alteradas:
+            print(f"  ALTEROU {visto['pecas'][i]['sku']}  {visto['pecas'][i]['nome']}  R$ {visto['pecas'][i]['preco_por']}: refazendo artes e legendas")
+        refazer_pecas(visto, [visto["pecas"][i]["sku"] for i in alteradas])
 
     for idp, peca, sku, msg in publicar_novas(novas, atual, visto, a.executar):
         print(f"  NOVA   {sku or '-':11s} {peca['nome']}  R$ {peca['preco_por']}  [{peca['categoria']}]  -> {msg}")
