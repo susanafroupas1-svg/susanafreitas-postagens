@@ -2306,30 +2306,6 @@
    }
   },
   {
-   "sku": "SF-VES-029",
-   "nome": "Vestido de Laise Branco",
-   "categoria": "Vestidos",
-   "preco_site": 459.9,
-   "mercadolivre": {
-    "preco": 558.9,
-    "taxa_rs": 98.17,
-    "liquido": 460.73,
-    "acrescimo_pct": 21.5
-   },
-   "magalu": {
-    "preco": 574.9,
-    "taxa_rs": 114.73,
-    "liquido": 460.17,
-    "acrescimo_pct": 25.0
-   },
-   "shopee": {
-    "preco": 565.9,
-    "taxa_rs": 105.23,
-    "liquido": 460.67,
-    "acrescimo_pct": 23.0
-   }
-  },
-  {
    "sku": "SF-VES-030",
    "nome": "Vestido Jaqueline",
    "categoria": "Vestidos",

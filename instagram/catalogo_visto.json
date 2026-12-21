@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-21T11:37:27Z",
+ "atualizado_em": "2026-12-21T11:38:29Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1204,7 +1204,8 @@
    "selo": false,
    "cadastro": "2026-12-03",
    "sku": "SF-VES-029",
-   "situacao": "ativa"
+   "situacao": "removida",
+   "removida_em": "2026-12-21"
   },
   "1796258790706-l9txv99d4": {
    "nome": "Blusa Hilary Creme",

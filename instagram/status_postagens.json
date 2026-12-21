@@ -1715,5 +1715,9 @@
  "2026-12-24_2000_carrossel_070": {
   "erro": "catalogo: peca removida do site (SF-BLU-025)",
   "status": "cancelado"
+ },
+ "2026-12-28_1100_story_SF-VES-029": {
+  "erro": "catalogo: peca removida do site (SF-VES-029)",
+  "status": "cancelado"
  }
 }
