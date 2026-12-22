@@ -7171,6 +7171,23 @@
   "status": "pronto"
  },
  {
+  "id": "2026-12-28_1600_story_SF-VES-020",
+  "data": "2026-12-28",
+  "hora_local": "16:00",
+  "publicar_em_utc": "2026-12-28T19:00:00Z",
+  "plataforma": "instagram",
+  "tipo": "story",
+  "skus": [
+   "SF-VES-020"
+  ],
+  "titulo": "Story: Vestido Maje",
+  "arquivos": [
+   "instagram/midia/stories/SF-VES-020.jpg"
+  ],
+  "legenda": "",
+  "status": "pronto"
+ },
+ {
   "id": "2026-12-28_1700_story_SF-BLU-020",
   "data": "2026-12-28",
   "hora_local": "17:00",
@@ -7474,6 +7491,23 @@
    "instagram/midia/feed/SF-VES-015.jpg"
   ],
   "legenda": "Vestido Midi com Recorte Busto, uma escolha da nossa curadoria ✨\n\nR$ 439,90 ou em até 3x sem juros.\n\nPeça-chave para quem gosta de estar elegante com leveza.\n\nGostou? Chame no WhatsApp (16) 99378-9775 e a gente leva a peça até você. Mais opções em susanafreitasstore.com.br (link na bio). 🤍\n\n#vestidofeminino #vestidoselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
+  "status": "pronto"
+ },
+ {
+  "id": "2026-12-29_2000_feed_SF-VES-020",
+  "data": "2026-12-29",
+  "hora_local": "20:00",
+  "publicar_em_utc": "2026-12-29T23:00:00Z",
+  "plataforma": "instagram",
+  "tipo": "feed",
+  "skus": [
+   "SF-VES-020"
+  ],
+  "titulo": "Peça: Vestido Maje",
+  "arquivos": [
+   "instagram/midia/feed/SF-VES-020.jpg"
+  ],
+  "legenda": "Vestido Maje ✨\n\nR$ 189,90 ou em até 3x sem juros.\n\nUm vestido para chegar bem em qualquer ocasião.\n\nQuer ver de perto? Atendemos em Franca/SP e levamos até você para experimentar com calma. Chame no WhatsApp (16) 99378-9775 ou veja o catálogo completo em susanafreitasstore.com.br (link na bio). 🤍\n\n#vestidofeminino #vestidoselegantes #modafeminina #modaelegante #boutiquefeminina #modadelivery #francasp #lookdodia",
   "status": "pronto"
  },
  {

@@ -1851,5 +1851,13 @@
  "2026-12-28_1100_story_SF-VES-029": {
   "erro": "catalogo: peca removida do site (SF-VES-029)",
   "status": "cancelado"
+ },
+ "2026-12-28_1600_story_SF-VES-015": {
+  "erro": "catalogo: peca removida do site (SF-VES-015)",
+  "status": "cancelado"
+ },
+ "2026-12-29_2000_feed_SF-VES-015": {
+  "erro": "catalogo: peca removida do site (SF-VES-015)",
+  "status": "cancelado"
  }
 }

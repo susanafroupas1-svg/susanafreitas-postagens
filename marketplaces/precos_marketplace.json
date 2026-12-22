@@ -1994,30 +1994,6 @@
    }
   },
   {
-   "sku": "SF-VES-015",
-   "nome": "Vestido Midi com Recorte Busto",
-   "categoria": "Vestidos",
-   "preco_site": 439.9,
-   "mercadolivre": {
-    "preco": 534.9,
-    "taxa_rs": 94.33,
-    "liquido": 440.57,
-    "acrescimo_pct": 21.6
-   },
-   "magalu": {
-    "preco": 549.9,
-    "taxa_rs": 109.98,
-    "liquido": 439.92,
-    "acrescimo_pct": 25.0
-   },
-   "shopee": {
-    "preco": 541.9,
-    "taxa_rs": 101.87,
-    "liquido": 440.03,
-    "acrescimo_pct": 23.2
-   }
-  },
-  {
    "sku": "SF-VES-017",
    "nome": "Vestido Longo Vichy Génova",
    "categoria": "Vestidos",
