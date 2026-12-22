@@ -1846,6 +1846,11 @@
   "erro": "catalogo: peca removida do site (SF-BLU-016)",
   "status": "cancelado"
  },
+ "2026-12-22_2000_feed_SF-BLU-060": {
+  "creation_id": "18662199643045604",
+  "erro": "HTTP 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"A mídia não está pronta para ser publicada. Aguarde um momento.\",\"error_user_title\":\"Não é possível postar\",\"fbtrace_id\":\"A1Zpja_oedbUlZllfUCc2PJ\"}}",
+  "status": "erro"
+ },
  "2026-12-23_1600_story_244": {
   "erro": "catalogo: peca removida do site (SF-CJT-009)",
   "status": "cancelado"
