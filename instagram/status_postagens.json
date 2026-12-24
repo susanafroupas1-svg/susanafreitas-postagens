@@ -1974,6 +1974,9 @@
   "publicado_em": "2026-12-24T16:42:11Z",
   "status": "publicado"
  },
+ "2026-12-24_1300_reel_072": {
+  "status": "perdido"
+ },
  "2026-12-24_1300_story_SF-VES-008": {
   "creation_id": "18662885881045604",
   "ig_media_id": "17962323057298935",
@@ -1995,6 +1998,12 @@
  "2026-12-24_1600_story_250": {
   "erro": "catalogo: peca removida do site (SF-CJT-005)",
   "status": "cancelado"
+ },
+ "2026-12-24_1600_story_SF-CJT-006": {
+  "creation_id": "18662935507045604",
+  "ig_media_id": "18113356286638036",
+  "publicado_em": "2026-12-24T19:00:26Z",
+  "status": "publicado"
  },
  "2026-12-24_1830_story_251": {
   "erro": "catalogo: peca removida do site (SF-BLU-012)",
