@@ -6192,6 +6192,36 @@
   "status": "pronto"
  },
  {
+  "data": "2026-12-24",
+  "hora_local": "18:00",
+  "publicar_em_utc": "2026-12-24T21:00:00Z",
+  "plataforma": "instagram",
+  "skus": [],
+  "status": "pronto",
+  "id": "2026-12-24_1800_feed_natal",
+  "tipo": "feed",
+  "titulo": "Feed: Feliz Natal 2026",
+  "arquivos": [
+   "instagram/midia/feed/natal_2026.jpg"
+  ],
+  "legenda": "Em Belém, Deus se fez família. ✨\n\nQue nesta noite santa o Menino Jesus nasça em cada lar e em cada coração, trazendo paz, esperança e o acolhimento de quem sabe que nunca caminha sozinho: Deus está conosco.\n\n“Eis que a virgem conceberá e dará à luz um filho, e ele será chamado pelo nome de Emanuel, que quer dizer: Deus conosco.” (Mateus 1,23)\n\nDesejamos a você e à sua família um Natal abençoado, cheio de amor e de união.\n\nCom carinho,\nSusana Freitas Store\n\nImagem: A Adoração dos Pastores, Gerard van Honthorst, 1622.\n\n#natal #feliznatal #natalabençoado #meninojesus #susanafreitasstore"
+ },
+ {
+  "data": "2026-12-24",
+  "hora_local": "18:00",
+  "publicar_em_utc": "2026-12-24T21:00:00Z",
+  "plataforma": "instagram",
+  "skus": [],
+  "status": "pronto",
+  "id": "2026-12-24_1800_story_natal",
+  "tipo": "story",
+  "titulo": "Story: Feliz Natal 2026",
+  "arquivos": [
+   "instagram/midia/stories/natal_2026.jpg"
+  ],
+  "legenda": ""
+ },
+ {
   "id": "2026-12-24_1830_story_251",
   "data": "2026-12-24",
   "hora_local": "18:30",
