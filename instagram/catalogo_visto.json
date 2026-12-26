@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-26T16:30:23Z",
+ "atualizado_em": "2026-12-26T17:02:23Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1475,6 +1475,17 @@
    "selo": false,
    "cadastro": "2026-12-19",
    "sku": "SF-SAI-008",
+   "situacao": "ativa"
+  },
+  "1798304369763-etw5z4brh": {
+   "nome": "Colete Acreditar Branco",
+   "categoria": "Conjuntos & Coletes",
+   "image_url": "https://eedhxjxfhwbemqvyvlmm.supabase.co/storage/v1/object/public/produtos/1798304369763-etw5z4brh.jpg",
+   "preco_por": 129.9,
+   "preco_de": null,
+   "selo": false,
+   "cadastro": "2026-12-26",
+   "sku": "SF-CJT-013",
    "situacao": "ativa"
   }
  }
