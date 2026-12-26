@@ -2133,6 +2133,24 @@
   "publicado_em": "2026-12-26T00:45:07Z",
   "status": "publicado"
  },
+ "2026-12-26_0800_story_SF-BLU-010": {
+  "creation_id": "18663951424045604",
+  "ig_media_id": "17923990230499936",
+  "publicado_em": "2026-12-26T13:46:29Z",
+  "status": "publicado"
+ },
+ "2026-12-26_0900_story_SF-VES-005": {
+  "creation_id": "18663951550045604",
+  "ig_media_id": "18666128767014989",
+  "publicado_em": "2026-12-26T13:46:38Z",
+  "status": "publicado"
+ },
+ "2026-12-26_1000_story_SF-BLU-014": {
+  "creation_id": "18663951625045604",
+  "ig_media_id": "18128943059075283",
+  "publicado_em": "2026-12-26T13:46:46Z",
+  "status": "publicado"
+ },
  "2026-12-28_1100_story_SF-VES-029": {
   "erro": "catalogo: peca removida do site (SF-VES-029)",
   "status": "cancelado"
@@ -2143,6 +2161,10 @@
  },
  "2026-12-29_2000_feed_SF-VES-015": {
   "erro": "catalogo: peca removida do site (SF-VES-015)",
+  "status": "cancelado"
+ },
+ "2026-12-30_1400_story_SF-BLU-040": {
+  "erro": "catalogo: peca removida do site (SF-BLU-040)",
   "status": "cancelado"
  }
 }
