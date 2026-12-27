@@ -2256,6 +2256,18 @@
   "publicado_em": "2026-12-27T17:00:31Z",
   "status": "publicado"
  },
+ "2026-12-27_1500_story_SF-CAL-008": {
+  "creation_id": "18664489840045604",
+  "ig_media_id": "18445597633177287",
+  "publicado_em": "2026-12-27T19:13:11Z",
+  "status": "publicado"
+ },
+ "2026-12-27_1600_story_SF-BLU-058": {
+  "creation_id": "18664489939045604",
+  "ig_media_id": "18038409380911812",
+  "publicado_em": "2026-12-27T19:13:26Z",
+  "status": "publicado"
+ },
  "2026-12-28_1100_story_SF-VES-029": {
   "erro": "catalogo: peca removida do site (SF-VES-029)",
   "status": "cancelado"
