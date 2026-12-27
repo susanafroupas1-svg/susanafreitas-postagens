@@ -2268,6 +2268,11 @@
   "publicado_em": "2026-12-27T19:13:26Z",
   "status": "publicado"
  },
+ "2026-12-27_1700_story_SF-VES-027": {
+  "creation_id": "18664501018045604",
+  "erro": "HTTP 400: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"Não foi possível encontrar a mídia com 18.664.501.018.045.604.\",\"error_user_title\":\"Mídia não encontrada\",\"fbtrace_id\":\"A_Y-VGUCtLWD4qBf8F5Y3Pp\"}}",
+  "status": "erro"
+ },
  "2026-12-28_1100_story_SF-VES-029": {
   "erro": "catalogo: peca removida do site (SF-VES-029)",
   "status": "cancelado"
