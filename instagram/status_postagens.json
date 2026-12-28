@@ -2366,6 +2366,11 @@
   "publicado_em": "2026-12-28T22:00:36Z",
   "status": "publicado"
  },
+ "2026-12-28_2000_feed_SF-CAL-004": {
+  "creation_id": "18664935163045604",
+  "erro": "HTTP 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"A mídia não está pronta para ser publicada. Aguarde um momento.\",\"error_user_title\":\"Não é possível postar\",\"fbtrace_id\":\"AmSxuIheZuooiwD79jl_Pky\"}}",
+  "status": "erro"
+ },
  "2026-12-29_2000_feed_SF-VES-015": {
   "erro": "catalogo: peca removida do site (SF-VES-015)",
   "status": "cancelado"
