@@ -2375,6 +2375,12 @@
  "2026-12-28_2100_story_SF-BLU-059": {
   "status": "perdido"
  },
+ "2026-12-29_0800_story_SF-BLU-060": {
+  "creation_id": "18665102698045604",
+  "ig_media_id": "18182464393457940",
+  "publicado_em": "2026-12-29T11:18:05Z",
+  "status": "publicado"
+ },
  "2026-12-29_2000_feed_SF-VES-015": {
   "erro": "catalogo: peca removida do site (SF-VES-015)",
   "status": "cancelado"
