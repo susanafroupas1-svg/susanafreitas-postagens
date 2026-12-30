@@ -2496,5 +2496,26 @@
  "2026-12-30_1400_story_SF-BLU-040": {
   "erro": "catalogo: peca removida do site (SF-BLU-040)",
   "status": "cancelado"
+ },
+ "2026-12-30_1400_story_SF-BLU-052": {
+  "status": "perdido"
+ },
+ "2026-12-30_1500_story_SF-CAL-007": {
+  "creation_id": "18665629201045604",
+  "ig_media_id": "18023112977964335",
+  "publicado_em": "2026-12-30T20:42:10Z",
+  "status": "publicado"
+ },
+ "2026-12-30_1600_story_SF-CJT-006": {
+  "creation_id": "18665629327045604",
+  "ig_media_id": "18491868280113450",
+  "publicado_em": "2026-12-30T20:42:24Z",
+  "status": "publicado"
+ },
+ "2026-12-30_1700_story_SF-SAI-004": {
+  "creation_id": "18665629381045604",
+  "ig_media_id": "18005760036043735",
+  "publicado_em": "2026-12-30T20:42:40Z",
+  "status": "publicado"
  }
 }
