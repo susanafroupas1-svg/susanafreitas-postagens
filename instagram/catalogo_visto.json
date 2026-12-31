@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-31T17:59:53Z",
+ "atualizado_em": "2026-12-31T18:00:55Z",
  "pecas": {
   "site-7": {
    "sku": "SF-BLU-001",
@@ -1285,7 +1285,8 @@
    "selo": false,
    "cadastro": "2026-12-03",
    "sku": "SF-VES-031",
-   "situacao": "ativa"
+   "situacao": "removida",
+   "removida_em": "2026-12-31"
   },
   "1796259073608-lg1ugnpod": {
    "nome": "Blusa Leila",
