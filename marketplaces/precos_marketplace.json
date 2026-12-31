@@ -2018,30 +2018,6 @@
    }
   },
   {
-   "sku": "SF-VES-018",
-   "nome": "Vestido Macaquinho",
-   "categoria": "Vestidos",
-   "preco_site": 399.9,
-   "mercadolivre": {
-    "preco": 486.9,
-    "taxa_rs": 86.65,
-    "liquido": 400.25,
-    "acrescimo_pct": 21.8
-   },
-   "magalu": {
-    "preco": 500.9,
-    "taxa_rs": 100.67,
-    "liquido": 400.23,
-    "acrescimo_pct": 25.3
-   },
-   "shopee": {
-    "preco": 495.9,
-    "taxa_rs": 95.43,
-    "liquido": 400.47,
-    "acrescimo_pct": 24.0
-   }
-  },
-  {
    "sku": "SF-VES-019",
    "nome": "Vestido Mila Marrom",
    "categoria": "Vestidos",
