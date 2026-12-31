@@ -2541,5 +2541,32 @@
   "ig_media_id": "18238807990334392",
   "publicado_em": "2026-12-31T01:20:54Z",
   "status": "publicado"
+ },
+ "2026-12-31_0800_story_SF-BLU-045": {
+  "status": "perdido"
+ },
+ "2026-12-31_0900_story_SF-VES-019": {
+  "status": "perdido"
+ },
+ "2026-12-31_1000_story_SF-BLU-046": {
+  "status": "perdido"
+ },
+ "2026-12-31_1100_story_SF-VES-022": {
+  "creation_id": "18666046984045604",
+  "ig_media_id": "18396237205231839",
+  "publicado_em": "2026-12-31T16:20:16Z",
+  "status": "publicado"
+ },
+ "2026-12-31_1200_feed_SF-CAL-007": {
+  "creation_id": "18666047092045604",
+  "ig_media_id": "18034605509866643",
+  "publicado_em": "2026-12-31T16:20:23Z",
+  "status": "publicado"
+ },
+ "2026-12-31_1300_story_SF-BLU-047": {
+  "creation_id": "18666047170045604",
+  "ig_media_id": "18663548779038656",
+  "publicado_em": "2026-12-31T16:20:38Z",
+  "status": "publicado"
  }
 }
