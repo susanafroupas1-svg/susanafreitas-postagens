@@ -202,6 +202,8 @@ def baixar(url, destino):
     destino.parent.mkdir(parents=True, exist_ok=True)
     if destino.exists() and destino.stat().st_size > 0:
         return True
+    if url.startswith("/"):                       # fotos antigas do site vem com caminho relativo (/images/catalog/N.png)
+        url = SITE.rstrip("/") + url
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req, timeout=60) as resp, open(destino, "wb") as f:
         f.write(resp.read())

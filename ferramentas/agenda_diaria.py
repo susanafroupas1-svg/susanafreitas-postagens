@@ -134,12 +134,18 @@ def preencher(inicio, fim, executar, remontar=False):
                 p = pecas[sku]
                 arq = (midia.FEED_DIR if tipo == "feed" else midia.STORY_DIR) / f"{sku}.jpg"
                 leg = ""
-                if not arq.exists() or tipo == "feed":
-                    r = sc.montar_linha(sku, p, p["idp"])
-                    if not arq.exists():
-                        arq = midia.arte_feed(r) if tipo == "feed" else midia.arte_story(r)
-                    if tipo == "feed":
-                        leg = cal.legenda_single(r, n_feed); n_feed += 1
+                try:
+                    if not arq.exists() or tipo == "feed":
+                        r = sc.montar_linha(sku, p, p["idp"])
+                        if not arq.exists():
+                            arq = midia.arte_feed(r) if tipo == "feed" else midia.arte_story(r)
+                        if tipo == "feed":
+                            leg = cal.legenda_single(r, n_feed); n_feed += 1
+                except Exception as e:      # uma peca com problema nao pode travar a fila inteira: pula e usa outra
+                    print(f"agenda_diaria: AVISO peca {sku} pulada ({type(e).__name__}: {e})")
+                    por_cat[p["categoria"]] = [x for x in por_cat.get(p["categoria"], []) if x != sku]
+                    tem_feed.discard(sku)
+                    continue
                 hora = f"{h:02d}:00"
                 novos.append(dict(
                     id=f"{dia}_{h:02d}00_{tipo}_{sku}", data=str(dia), hora_local=hora, publicar_em_utc=cal.utc_str(dia, hora),
